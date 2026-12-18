@@ -1,0 +1,83 @@
+{
+  "id": "phase12-v1",
+  "news_tone_status": "deferred to protocol_tone.json: GDELT API returned HTTP 429 during fetch",
+  "purpose": "Test seven approaches not yet tried (Phase 6-11 used price-only direction): event reaction, session drift, HAR vol forecast, cross-asset LightGBM, CFTC COT, meta-labeling, GDELT news tone.",
+  "splits": {
+    "event": [
+      2018,
+      2022,
+      2023,
+      2026
+    ],
+    "session": [
+      2018,
+      2022,
+      2023,
+      2026
+    ],
+    "har_vol": [
+      2001,
+      2014,
+      2015,
+      2026
+    ],
+    "cross_ml": [
+      2005,
+      2014,
+      2015,
+      2026
+    ],
+    "cot": [
+      2009,
+      2016,
+      2017,
+      2026
+    ],
+    "meta_label": [
+      2020,
+      2022,
+      2023,
+      2026
+    ],
+    "news_tone": [
+      2017,
+      2020,
+      2021,
+      2026
+    ]
+  },
+  "arms": {
+    "event_follow": "Trade the direction of the M15 bar that opens at the CPI/NFP/FOMC statement time, enter next bar; SL 2 ATR(M15), TP 4 ATR, max 4h; cost x2 for news spread",
+    "event_fade": "Same entry, opposite direction; SL 2 ATR, TP 2 ATR, max 4h",
+    "session_drift": "UTC sessions asia 0-7, london 7-12, new_york 12-17, late 17-23 on H1; trade a session only if development-period daily t-stat |t|>2, in its sign; SL 2 ATR(H1), exit at session end",
+    "har_vol": "HAR-style OLS on |r| (1/5/22d) refit each January; long gold sized 5% vol target / forecast; benchmark = constant exposure equal to prior years' mean exposure",
+    "cross_ml": "LightGBM (fixed params) on gold, silver, DXY, S&P 500, USDJPY returns, 10Y yield changes, T-bill, gold/silver ratio z; predicts 5-day forward sign; refit each January; exposure (p-0.5)*10 clipped, 5% vol target",
+    "cot_contrarian": "CFTC disaggregated managed-money net/OI, 156-week percentile: long <10%, short >90%, exit when it crosses 50%; data used from Friday release",
+    "cot_follow": "sign of 13-week change in managed-money net/OI",
+    "meta_label": "LightGBM filters Phase 10 H1 engine trades; train on trades closed before each January; take a trade when P(win) > training win rate",
+    "news_tone": "GDELT daily average tone of 'gold price' news, lagged one day; sign of 5-day mean of 60-day z-score; 5% vol target"
+  },
+  "execution": "Daily arms reuse Phase 11 returns (weekly rebalance, decided at close t, filled t+1, T-bill+2.5% swap long, 2.5% short). Trade arms reuse Phase 10 bar simulator (SL before TP, 25 USD risk, 10,000 USD account).",
+  "gates": "Per split: Sharpe>=0.4; net>0 in base, stress (2x cost), delay (+1 bar/day); beats benchmark when defined (vol-targeted buy&hold for daily arms, constant exposure for har_vol); beats null P95 (circular shift for daily arms, random side for event/session, random same-size subset for meta_label; 500 sims); >=60% of years positive; every year max DD<=5% and worst day<=2%. A method must pass both splits. Then compare; no promotion or EA change either way.",
+  "code": {
+    "phase12.py": "75fbb3699137495acd1a58086ee6966a5de4829ab5d9b733f7e4d49cced27f29",
+    "phase10.py": "cbca733549ad2a2842d08d9a906014755333ce3a67cb0e4ceb1fc8bc17f47ba6",
+    "phase10_sim.py": "37249e21768f93409ddfaf3b1fc53eec0565f4aac921903133b1140071d524e1",
+    "phase11.py": "970aeabbe0e22f9426efd6bf9eab4651696f8a696578b6286ace0e11bf718cbe",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba"
+  },
+  "data": {
+    "silver.csv": "d13cf8bbad4b12200ba62eae9d7cb12cc7ab1c96dfa97b389fc8be6fb2fbd2de",
+    "jpy.csv": "3802bf249d96f7737477eb065b64ead22a6a701839e5dc5faabf70ace696b7f0",
+    "spx.csv": "f2738a146c95809ccc1438c312f6050608db1a2be9cb9b997c8434f2e185d7f9",
+    "cot.csv": "bf7000c19b13e7295cda2ffed57f3b4986f4872431bab640e1bbbce705a0521f",
+    "gold.csv": "02047f7b7efffca6737db57aeacc9abbafa96cbc5052f91041516a843d42c0b5",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4",
+    "ten.csv": "6bb0d27a171b364e52fbc044b638285568029b0bf0c0bb428d5044275358613d",
+    "dxy.csv": "426ee879eb8ae74240249cef95b91c2aedc1b01532fa3f36da1c98079d10a17b",
+    "XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "bars.parquet": "028b31b6b895110cc5be8fd78e92481291a1f484877be0fe14ba44ad459e9a19",
+    "events.csv": "bfc89e2721deda8cf65ad2c307544853856a610eb649e33d5250096b792f7bd1"
+  }
+}

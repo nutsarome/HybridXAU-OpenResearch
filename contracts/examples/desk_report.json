@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "account_ref": "demo-lab",
+  "valid_until_utc": "2026-12-15T09:45:00Z",
+  "macro": {
+    "role": "MACRO",
+    "recommendation": "REDUCE",
+    "reason": "Simulated calendar event."
+  },
+  "higher_tf": {
+    "role": "HIGHER_TF",
+    "recommendation": "ALLOW",
+    "reason": "Simulated range on H4 and D1."
+  },
+  "risk_officer": {
+    "risk_mode": "REDUCE",
+    "lot_multiplier": 0.5,
+    "veto_until_utc": null,
+    "reason": "Simulated macro event within 45 minutes."
+  }
+}

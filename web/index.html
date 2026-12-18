@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HybridXAU · ศูนย์ควบคุม</title><link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/style.css">
+<script defer src="/assets/icons.js"></script><script defer src="/assets/app.js"></script></head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#overview"><span data-icon="layers"></span>Hybrid<b>XAU</b></a>
+<nav><a href="#overview">ภาพรวม</a><a href="#performance">ประสิทธิภาพ</a><a href="#model">โมเดล ML</a><a href="#journal">บันทึกระบบ</a></nav>
+<div class="topright"><span id="env" class="tag gold">กำลังเชื่อมต่อ</span><time id="clock">--:--:--</time><button class="icon" id="settings" aria-label="รายละเอียดระบบ" data-icon="settings"></button></div>
+</div></header>
+<main class="wrap">
+<div class="health"><div id="lights"></div><div class="row"><span id="manual" aria-live="polite">ตรวจสอบสถานะ</span><button class="danger" id="veto" disabled>หยุดเปิดไม้</button><button id="resume" disabled>Resume</button></div></div>
+<div id="alert" role="alert" hidden></div>
+<div id="guards" class="note" hidden></div>
+<section id="overview">
+<div class="metrics" id="metrics"></div>
+<div class="grid">
+<article class="chart" id="chartBox">
+<div class="padded row between">
+<div class="instrument"><span class="tile" data-icon="chart"></span><div><h1 id="symbol">XAUUSD</h1><small>Gold / US Dollar</small></div></div>
+<div class="row"><div class="tabs" id="frames"><button class="active">M15</button><button>H1</button><button>H4</button><button>D1</button></div>
+<button id="expand" class="icon" data-icon="expand" aria-label="ขยายกราฟ"></button></div></div>
+<div class="quotes"><strong id="price">—</strong><b id="change"></b><span class="spacer"></span><button class="legend" id="ema">EMA 20</button></div>
+<div id="ohlc" class="muted"></div>
+<div id="plot"><canvas id="candles" aria-label="กราฟราคาแท่งเทียน XAUUSD"></canvas></div>
+<div class="chartfooter"><div class="row"><span data-icon="clock"></span><span id="cursor"></span></div><div class="row" id="replay"><button id="pause" class="icon" data-icon="pause" aria-label="หยุดเล่นชั่วคราว"></button><select id="speed" aria-label="ความเร็ว"><option value="8">0.5×</option><option value="4" selected>1×</option><option value="2">2×</option><option value="1">4×</option></select></div></div>
+</article>
+<aside>
+<article class="padded"><h2><span data-icon="brain"></span>สภาวะตลาด<span class="spacer"></span><small>LightGBM</small></h2>
+<div class="regime"><div><strong id="regime">—</strong><div id="bias"></div></div><div id="gauge"><b id="confidence">—</b></div></div>
+<div class="row between"><small>Confidence · เกณฑ์ 60%</small><small id="threshold"></small></div>
+</article>
+<article class="padded desk"><h2><span data-icon="shield"></span>Agent Desk <span class="spacer"></span><small id="provider"></small></h2>
+<div id="agents"></div><div id="lot"></div></article>
+</aside>
+</div>
+<article class="padded"><h2><span data-icon="wallet"></span>สถานะเปิด <small id="num"></small><span class="spacer"></span><small id="spread"></small></h2><div class="scroll" id="positions"></div></article>
+</section>
+<section id="performance">
+<div class="heading"><h2>ผลการทดลอง</h2><small id="period"></small></div>
+<article class="padded"><h2>Equity Curve <small id="unit">USD</small><span class="spacer"></span><select id="series" aria-label="ชุดข้อมูล"><option value="OOS">Walk-forward · OOS</option><option value="DEMO">MT5 Demo</option></select></h2>
+<div id="lines"></div><div id="perfPlot"><canvas id="equity"></canvas></div>
+<div class="scroll" id="comparison"></div><p class="note" id="cost"></p></article></section>
+<section id="model"><div class="heading" style="flex-wrap:wrap"><h2>การประเมินโมเดล</h2><div class="row" style="flex-wrap:wrap"><a class="muted" href="/assets/phase6.html">Phase 6 · 2024</a><a class="muted" href="/assets/phase7.html">Phase 7 · 2025</a><a class="gold" href="/assets/phase8.html">Phase 8 · 2026 →</a></div></div>
+<article class="padded"><h2><span data-icon="bar-chart"></span><span id="modelId"></span><span class="spacer"></span><span id="stage"></span></h2>
+<p class="note" id="evidence"></p><div class="scroll" id="folds"></div><p class="note" id="gate"></p></article></section>
+<section id="journal"><div class="heading"><h2>บันทึกการตัดสินใจ</h2><select id="filter" aria-label="กรองข้อมูล"><option value="">ทุกแหล่งข้อมูล</option><option>EA</option><option>ML</option><option>DESK</option><option>CONTROL</option><option>BRIDGE</option><option>TRAINER</option></select></div>
+<article class="scroll" id="history"></article></section>
+<footer><span>HybridXAU · Demo research only</span><span>Icons by IconSaga · iconsaga.com</span></footer>
+</main>
+<dialog id="modal"><form id="confirm"><h2 id="title"></h2><p id="message"></p><input id="reason" placeholder="เหตุผลที่ต้องการปลดการหยุด" maxlength="220"><div class="row"><button type="button" id="cancel">ปิด</button><button class="primary" id="ok">ยืนยัน Resume</button></div></form></dialog>
+</body></html>

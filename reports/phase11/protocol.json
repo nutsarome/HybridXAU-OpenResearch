@@ -1,0 +1,53 @@
+{
+  "id": "phase11-v1",
+  "purpose": "Daily time-series momentum on gold with volatility targeting; first test of a multi-week horizon after Phase 6-10 intraday failures.",
+  "data": {
+    "source": "Yahoo Finance via yfinance (FRED unreachable from this machine)",
+    "tickers": {
+      "gold": "GC=F",
+      "bill": "^IRX",
+      "ten": "^TNX",
+      "dxy": "DX-Y.NYB"
+    },
+    "note": "GC=F is an unadjusted front-month futures series used as a spot proxy; checked against own M15 spot 2018-2026."
+  },
+  "arms": {
+    "buy_hold": "always long (benchmark, same vol targeting)",
+    "tsmom_12m": "sign of 252-day return, long or short",
+    "tsmom_long": "long when 252-day return > 0, else flat",
+    "blend": "mean sign of 21/63/126/252-day returns",
+    "blend_macro": "blend, halved when DXY and 10Y yield 63-day changes point the other way"
+  },
+  "sizing": {
+    "target_vol": 0.05,
+    "vol": "EWMA span 63 daily log returns",
+    "leverage_cap": 1.0,
+    "rebalance": "last trading day of each week"
+  },
+  "costs": {
+    "half_spread_slip_commission_usd_per_oz": 0.23500000000000001,
+    "financing": "long pays 13-week T-bill + 2.5%/yr; short pays 2.5%/yr",
+    "stress": "2x trading cost and markup",
+    "delay": "one extra day before the fill"
+  },
+  "splits": {
+    "development": [
+      2001,
+      2014
+    ],
+    "validation": [
+      2015,
+      2026
+    ]
+  },
+  "gates": "Per split, each non-benchmark arm: Sharpe>=0.4 base; net>0 in base, stress, delay; Sharpe beats vol-targeted buy_hold; beats circular-shift null P95 (500 sims); >=60% of calendar years positive; every calendar year max DD<=5% and worst day<=2%. Both splits must pass. No promotion or EA change either way.",
+  "code": {
+    "phase11.py": "970aeabbe0e22f9426efd6bf9eab4651696f8a696578b6286ace0e11bf718cbe",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "gold.csv": "02047f7b7efffca6737db57aeacc9abbafa96cbc5052f91041516a843d42c0b5",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4",
+    "ten.csv": "6bb0d27a171b364e52fbc044b638285568029b0bf0c0bb428d5044275358613d",
+    "dxy.csv": "426ee879eb8ae74240249cef95b91c2aedc1b01532fa3f36da1c98079d10a17b"
+  }
+}

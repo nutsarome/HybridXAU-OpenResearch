@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "account_ref": "demo-lab",
+  "account_mode": "DEMO",
+  "currency": "USD",
+  "connected": true,
+  "balance": 10000,
+  "equity": 9950,
+  "floating_pnl": -50,
+  "day_peak_equity": 10000,
+  "daily_dd_pct": 0.5,
+  "dd_limit_pct": 2,
+  "bid": 2600,
+  "ask": 2600.25,
+  "point": 0.01,
+  "spread_points": 25,
+  "open_positions": [
+    {
+      "ticket": "9007199254740993",
+      "symbol": "XAUUSD",
+      "side": "BUY",
+      "lots": 0.1,
+      "entry_price": 2605,
+      "sl": 2595,
+      "tp": 2620,
+      "floating_pnl": -50,
+      "managed": true
+    }
+  ],
+  "kill_switch": false,
+  "reduce_only": true,
+  "block_reasons": [
+    "MANUAL_VETO"
+  ],
+  "signal_timestamp_utc": "2026-12-15T09:15:00Z",
+  "control_revision": 1
+}

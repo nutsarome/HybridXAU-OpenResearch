@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/Jakeschincariol/day-trader-skill/tree/3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "purpose": "Research only. Previously examined XAUUSD periods, no new holdout or promotion.",
+  "windows": [["2024-01-01", "2025-01-01"], ["2025-01-01", "2025-07-01"], ["2026-06-01", "2026-12-01"]],
+  "rules": "NYSE 09:30 ET first 15 min bid range. First strictly higher 5 min close (long) or first close outside either edge (both). No retry. Decision before 16 UTC, at least 30 min before earlier NYSE/CME Gold close. Flat 5 min before that close or after 4h.",
+  "regime": "Phase 6 walk-forward, last closed M15, forecast agrees with state, confidence >= 0.60. Trend aligned or Sideway, no unstable. Skip blocked events.",
+  "risk": "Reset USD 10000 per period per arm. One trade per session. 0.25% planned, 0.01 lot step up to 0.10. SL farther of midpoint and 2 ATR14 M15. TP 2x stop distance. Halt at 5% drawdown.",
+  "fills": "First positive size spread <=0.40 within 1-30s after close. Bid/ask ticks, adverse slip 0.05/leg, 7 USD/lot round trip, 100 oz/lot. Stress adds half each spread plus another 0.05 per leg, fixed fills and lots.",
+  "uncertainty": "10000 resamples of traded weeks, seed 19, 5th percentile mean net R.",
+  "pass_each_arm": "All periods each >=30 trades and >=10 per regime, positive base and stress overall and per regime, weekly bootstrap p05 >0, max tick DD <=5%, daily <=2%, no late close, gap >60s or fill >10% indicative size. Verified broker fills and fresh evidence still required for deployment."
+}

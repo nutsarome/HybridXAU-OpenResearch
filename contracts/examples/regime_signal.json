@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "ttl_seconds": 300,
+  "ml_layer": {
+    "regime": "SIDEWAY",
+    "direction_bias": "NEUTRAL",
+    "confidence": 0.78
+  },
+  "agent_layer": {
+    "risk_mode": "REDUCE",
+    "lot_multiplier": 0.5,
+    "veto_until_utc": null,
+    "reason": "Simulated macro event within 45 minutes."
+  }
+}

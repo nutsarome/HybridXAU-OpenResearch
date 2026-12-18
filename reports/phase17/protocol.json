@@ -1,0 +1,36 @@
+{
+  "id": "phase17-daily-equity-lock-guard-v1",
+  "purpose": "True bar-by-bar H4 multi-asset state-machine test of a Daily Equity Lock Guard (3.0%, 3.5%, 4.0% from 00:00 UTC start-of-day equity + 0.25% conservative forced-flatten slippage) vs unguarded baseline on XAUUSD+BTC+SOL and XAUUSD+BTC at 0.50% and 0.75% risk/trade.",
+  "portfolios": {
+    "xau_btc_sol": [
+      "XAUUSD",
+      "BTC",
+      "SOL"
+    ],
+    "xau_btc": [
+      "XAUUSD",
+      "BTC"
+    ]
+  },
+  "risk_levels": [
+    0.5,
+    0.75
+  ],
+  "guard_levels": [
+    null,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "forced_flatten_slip_pct": 0.25,
+  "go_gate": "FTMO 2-Step daily-checked combined pass rate >= 90%, median total months <= 9.5, positive in both halves.",
+  "code": {
+    "phase17.py": "638e780ca0fa4bece0401acd237f9431916c7bde46a7beddafc4805b56278174",
+    "phase16.py": "efb8d6adfeceee6aefc196956a59039a134a9cbf3a958e1ba75f5140ade846f5",
+    "phase13.py": "60287f6d9abd0f87bc9b720551c571088c7cc4450f62a756f1230574063a3fbe",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "manifest.json": "8965cec21cc6c452ef4d68de47027a4226303f7ac9e85dd02c160c70bc197646",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4"
+  }
+}

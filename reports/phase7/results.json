@@ -1,0 +1,931 @@
+{
+  "protocol": "ff8418814fff1eea183143832f931e648ae129aad2e33262d8811003f18c6f21",
+  "processed_ticks": 89457534,
+  "test_ticks": 33249023,
+  "bars": 35385,
+  "folds": [
+    {
+      "train": "2024-07-01T00:00:00Z",
+      "last_label": "2024-12-31T19:45:00Z",
+      "test": "2025-01-01T00:00:00Z",
+      "stop": "2025-03-01T00:00:00Z",
+      "training": 11453,
+      "bars": 3844,
+      "accuracy": 0.925734494015234,
+      "persistence": 0.9004352557127312,
+      "net_labels": 3274,
+      "last_exit": "2024-12-31T15:32:01Z",
+      "positive_rate": 0.39492974954184484,
+      "accepted_intents": 185
+    },
+    {
+      "train": "2024-09-01T00:00:00Z",
+      "last_label": "2025-02-28T19:45:00Z",
+      "test": "2025-03-01T00:00:00Z",
+      "stop": "2025-05-01T00:00:00Z",
+      "training": 11186,
+      "bars": 3871,
+      "accuracy": 0.9464720194647201,
+      "persistence": 0.92808867261422,
+      "net_labels": 2170,
+      "last_exit": "2025-02-27T09:12:40Z",
+      "positive_rate": 0.40506912442396314,
+      "accepted_intents": 479
+    },
+    {
+      "train": "2024-11-01T00:00:00Z",
+      "last_label": "2025-04-30T19:45:00Z",
+      "test": "2025-05-01T00:00:00Z",
+      "stop": "2025-07-01T00:00:00Z",
+      "training": 11024,
+      "bars": 3936,
+      "accuracy": 0.926595744680851,
+      "persistence": 0.9045212765957447,
+      "net_labels": 1045,
+      "last_exit": "2025-04-22T05:31:55Z",
+      "positive_rate": 0.41148325358851673,
+      "accepted_intents": 500
+    }
+  ],
+  "causality": [
+    {
+      "cut": "2025-02-13T12:00:00Z",
+      "rows": 2802,
+      "changed_signals": 0,
+      "changed_features": 0,
+      "checked_entries": 5,
+      "altered_until": "2025-07-01T00:00:00Z",
+      "checks": [
+        "truncate",
+        "randomize OHLC, spread and volume"
+      ]
+    },
+    {
+      "cut": "2025-04-13T12:00:00Z",
+      "rows": 2760,
+      "changed_signals": 0,
+      "changed_features": 0,
+      "checked_entries": 12,
+      "altered_until": "2025-07-01T00:00:00Z",
+      "checks": [
+        "truncate",
+        "randomize OHLC, spread and volume"
+      ]
+    },
+    {
+      "cut": "2025-06-13T12:00:00Z",
+      "rows": 2891,
+      "changed_signals": 0,
+      "changed_features": 0,
+      "checked_entries": 1,
+      "altered_until": "2025-07-01T00:00:00Z",
+      "checks": [
+        "truncate",
+        "randomize OHLC, spread and volume"
+      ]
+    }
+  ],
+  "broker_verified": false,
+  "promoted": false,
+  "oos": {
+    "unfiltered": {
+      "portfolio": {
+        "trades": 132,
+        "net_pnl": -388.7549076951982,
+        "sharpe": -2.2229325339859116,
+        "profit_factor": 0.700205278560597,
+        "win_rate": 0.3712121212121212,
+        "gaps_over_60s": 1,
+        "max_dd_pct": 5.033959986208994,
+        "day_dd_pct": 1.0120755479063301,
+        "rejections": {
+          "spread": 2979,
+          "stale": 0,
+          "size": 1,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": -106.44249999999602,
+        "spread_cost": 201.80550000001017,
+        "slippage": 43.900000000000006,
+        "commission": 30.73,
+        "additional_stress": 0.0,
+        "limit_cap": 5.876907695192026,
+        "interval95": [
+          -923.8580322978532,
+          89.23724648745049
+        ],
+        "mean_p_win": 0.40897311468132097,
+        "brier": 0.23316016927297556,
+        "mean_expected_r": -0.059720924676662214,
+        "mean_realized_r": -0.14669029247146362,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": -395.65034840846727,
+          "2025-03-01T00:00:00Z": 6.895440713269004
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 69,
+            "net": -138.20056473166412
+          },
+          "SIDEWAY": {
+            "trades": 63,
+            "net": -250.55434296353417
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 77,
+            "net": -217.51371606512947
+          },
+          "SELL": {
+            "trades": 55,
+            "net": -171.24119163006878
+          }
+        },
+        "gap_entries": [
+          "2025-03-07T01:30:00Z"
+        ],
+        "pass": false
+      }
+    },
+    "base": {
+      "portfolio": {
+        "trades": 20,
+        "net_pnl": 43.99617450929804,
+        "sharpe": 0.7759297874890803,
+        "profit_factor": 1.2945192860586199,
+        "win_rate": 0.5,
+        "gaps_over_60s": 1,
+        "max_dd_pct": 0.5190932026217089,
+        "day_dd_pct": 0.33949167092045474,
+        "rejections": {
+          "spread": 569,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 80.858500000003,
+        "spread_cost": 25.582500000003392,
+        "slippage": 5.700000000000001,
+        "commission": 3.99,
+        "additional_stress": 0.0,
+        "limit_cap": 1.5898254907015645,
+        "interval95": [
+          -123.17061592306057,
+          227.25951459163326
+        ],
+        "mean_p_win": 0.4831241910531632,
+        "brier": 0.2685960646641159,
+        "mean_expected_r": 0.14627208201039338,
+        "mean_realized_r": 0.09354231404987486,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 20.459945521352815,
+          "2025-03-01T00:00:00Z": 23.536228987945226
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 14,
+            "net": 39.07041881155676
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net": 4.925755697741276
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 14,
+            "net": 34.63231132020855
+          },
+          "SELL": {
+            "trades": 6,
+            "net": 9.363863189089493
+          }
+        },
+        "gap_entries": [
+          "2025-03-07T01:30:00Z"
+        ],
+        "pass": false
+      },
+      "TREND": {
+        "trades": 14,
+        "net_pnl": 39.07041881155676,
+        "sharpe": 0.7465444436473181,
+        "profit_factor": 1.3414828501018654,
+        "win_rate": 0.5714285714285714,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.5848677118189952,
+        "day_dd_pct": 0.33949167092045474,
+        "rejections": {
+          "spread": 368,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 63.699500000003354,
+        "spread_cost": 16.822500000002947,
+        "slippage": 3.8000000000000003,
+        "commission": 2.66,
+        "additional_stress": 0.0,
+        "limit_cap": 1.3465811884436367,
+        "interval95": [
+          -123.49520238178177,
+          212.91067202575013
+        ],
+        "mean_p_win": 0.4572750741836701,
+        "brier": 0.26405805151445744,
+        "mean_expected_r": 0.14145403869318338,
+        "mean_realized_r": 0.12102289964849253,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 20.459945521352815,
+          "2025-03-01T00:00:00Z": 18.61047329020395
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 14,
+            "net": 39.07041881155676
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 9,
+            "net": 48.995121193332864
+          },
+          "SELL": {
+            "trades": 5,
+            "net": -9.9247023817761
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "SIDEWAY": {
+        "trades": 6,
+        "net_pnl": 4.925755697741273,
+        "sharpe": 0.22550476973124728,
+        "profit_factor": 1.1408606393588756,
+        "win_rate": 0.3333333333333333,
+        "gaps_over_60s": 1,
+        "max_dd_pct": 0.34792515329239465,
+        "day_dd_pct": 0.2895052257791073,
+        "rejections": {
+          "spread": 201,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 17.15899999999965,
+        "spread_cost": 8.760000000000446,
+        "slippage": 1.9000000000000001,
+        "commission": 1.33,
+        "additional_stress": 0.0,
+        "limit_cap": 0.2432443022579278,
+        "interval95": [
+          -39.82659049366332,
+          55.97488683947516
+        ],
+        "mean_p_win": 0.5434387970819804,
+        "brier": 0.27918476201331893,
+        "mean_expected_r": 0.15751418308388332,
+        "mean_realized_r": 0.02942094765310029,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 0.0,
+          "2025-03-01T00:00:00Z": 4.925755697741275
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 0,
+            "net": 0
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net": 4.925755697741276
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 5,
+            "net": -14.362809873124316
+          },
+          "SELL": {
+            "trades": 1,
+            "net": 19.288565570865593
+          }
+        },
+        "gap_entries": [
+          "2025-03-07T01:30:00Z"
+        ],
+        "pass": false
+      }
+    },
+    "stress": {
+      "portfolio": {
+        "trades": 20,
+        "net_pnl": 17.56417450929682,
+        "sharpe": 0.3192398699123375,
+        "profit_factor": 1.1114524045045997,
+        "win_rate": 0.5,
+        "gaps_over_60s": 1,
+        "max_dd_pct": 0.6445611040941666,
+        "day_dd_pct": 0.3411714228708658,
+        "rejections": {
+          "spread": 569,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 79.87800000000334,
+        "spread_cost": 23.34200000000328,
+        "slippage": 5.2,
+        "commission": 3.64,
+        "additional_stress": 28.54200000000328,
+        "limit_cap": 1.589825490699973,
+        "interval95": [
+          -147.32188385071012,
+          194.63022009855047
+        ],
+        "mean_p_win": 0.4831241910531632,
+        "brier": 0.2685960646641159,
+        "mean_expected_r": 0.14627208201039338,
+        "mean_realized_r": 0.015974408132583457,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 8.857945521352065,
+          "2025-03-01T00:00:00Z": 8.706228987944737
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 14,
+            "net": 16.007418811554658
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net": 1.5567556977421457
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 14,
+            "net": 18.743811320207104
+          },
+          "SELL": {
+            "trades": 6,
+            "net": -1.1796368109102993
+          }
+        },
+        "gap_entries": [
+          "2025-03-07T01:30:00Z"
+        ],
+        "pass": false
+      },
+      "TREND": {
+        "trades": 14,
+        "net_pnl": 16.00741881155466,
+        "sharpe": 0.3130296730201644,
+        "profit_factor": 1.1300554414071475,
+        "win_rate": 0.5714285714285714,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.5844195408839764,
+        "day_dd_pct": 0.3411714228708658,
+        "rejections": {
+          "spread": 368,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 58.98800000000347,
+        "spread_cost": 15.957000000002836,
+        "slippage": 3.6000000000000005,
+        "commission": 2.52,
+        "additional_stress": 19.557000000002837,
+        "limit_cap": 1.3465811884431367,
+        "interval95": [
+          -146.58128816775456,
+          183.59251966622614
+        ],
+        "mean_p_win": 0.4572750741836701,
+        "brier": 0.26405805151445744,
+        "mean_expected_r": 0.14145403869318338,
+        "mean_realized_r": 0.046069724318845165,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 8.857945521352065,
+          "2025-03-01T00:00:00Z": 7.149473290202595
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 14,
+            "net": 16.007418811554658
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 9,
+            "net": 34.84962119333053
+          },
+          "SELL": {
+            "trades": 5,
+            "net": -18.84220238177587
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "SIDEWAY": {
+        "trades": 6,
+        "net_pnl": 1.5567556977421475,
+        "sharpe": 0.07698925099935601,
+        "profit_factor": 1.0451076639354993,
+        "win_rate": 0.3333333333333333,
+        "gaps_over_60s": 1,
+        "max_dd_pct": 0.35074692527226153,
+        "day_dd_pct": 0.19301911052098855,
+        "rejections": {
+          "spread": 201,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 20.889999999999873,
+        "spread_cost": 7.385000000000446,
+        "slippage": 1.6,
+        "commission": 1.12,
+        "additional_stress": 8.985000000000445,
+        "limit_cap": 0.24324430225683624,
+        "interval95": [
+          -43.51752449942015,
+          48.95532126861049
+        ],
+        "mean_p_win": 0.5434387970819804,
+        "brier": 0.27918476201331893,
+        "mean_expected_r": 0.15751418308388332,
+        "mean_realized_r": -0.0542479963020272,
+        "fold_net": {
+          "2025-01-01T00:00:00Z": 0.0,
+          "2025-03-01T00:00:00Z": 1.5567556977421457
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 0,
+            "net": 0
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net": 1.5567556977421457
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 5,
+            "net": -16.105809873123427
+          },
+          "SELL": {
+            "trades": 1,
+            "net": 17.66256557086557
+          }
+        },
+        "gap_entries": [
+          "2025-03-07T01:30:00Z"
+        ],
+        "pass": false
+      }
+    },
+    "increment_usd": 432.75108220449624,
+    "pass": false
+  },
+  "holdout": {
+    "unfiltered": {
+      "portfolio": {
+        "trades": 21,
+        "net_pnl": 102.15492260219477,
+        "sharpe": 2.330232669123324,
+        "profit_factor": 1.8962294605527852,
+        "win_rate": 0.6190476190476191,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 1.1268426276306296,
+        "day_dd_pct": 0.29268562466046577,
+        "rejections": {
+          "spread": 1878,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 126.45499999999583,
+        "spread_cost": 16.943000000001803,
+        "slippage": 3.6,
+        "commission": 2.52,
+        "additional_stress": 0.0,
+        "limit_cap": 1.237077397799251,
+        "interval95": [
+          -45.186771167139,
+          251.77937855585185
+        ],
+        "mean_p_win": 0.4046857280789497,
+        "brier": 0.29790956218795017,
+        "mean_expected_r": -0.01732776383998059,
+        "mean_realized_r": 0.27037357624509156,
+        "fold_net": {
+          "2025-05-01T00:00:00Z": 102.15492260219477
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 14,
+            "net": 66.53664536961391
+          },
+          "SIDEWAY": {
+            "trades": 7,
+            "net": 35.61827723258087
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 7,
+            "net": 63.51351349054479
+          },
+          "SELL": {
+            "trades": 14,
+            "net": 38.641409111649985
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      }
+    },
+    "base": {
+      "portfolio": {
+        "trades": 2,
+        "net_pnl": -13.59700000000199,
+        "sharpe": -1.2495958063255028,
+        "profit_factor": 0.3864169675089727,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.3051394860514113,
+        "day_dd_pct": 0.23157684231578515,
+        "rejections": {
+          "spread": 496,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": -11.613500000000386,
+        "spread_cost": 1.4735000000000582,
+        "slippage": 0.30000000000000004,
+        "commission": 0.21000000000000002,
+        "additional_stress": 0.0,
+        "limit_cap": 1.5472068071176182e-12,
+        "interval95": [
+          -49.35400000000533,
+          8.562999999999356
+        ],
+        "mean_p_win": 0.4982790599845385,
+        "brier": 0.2057087068074307,
+        "mean_expected_r": 0.19186607673178246,
+        "mean_realized_r": -0.22863582123213594,
+        "fold_net": {
+          "2025-05-01T00:00:00Z": -13.59700000000199
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 2,
+            "net": -13.59700000000199
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 2,
+            "net": -13.59700000000199
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "TREND": {
+        "trades": 2,
+        "net_pnl": -13.59700000000199,
+        "sharpe": -1.2495958063255028,
+        "profit_factor": 0.3864169675089727,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.3051394860514113,
+        "day_dd_pct": 0.23157684231578515,
+        "rejections": {
+          "spread": 419,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": -11.613500000000386,
+        "spread_cost": 1.4735000000000582,
+        "slippage": 0.30000000000000004,
+        "commission": 0.21000000000000002,
+        "additional_stress": 0.0,
+        "limit_cap": 1.5472068071176182e-12,
+        "interval95": [
+          -49.35400000000533,
+          8.562999999999356
+        ],
+        "mean_p_win": 0.4982790599845385,
+        "brier": 0.2057087068074307,
+        "mean_expected_r": 0.19186607673178246,
+        "mean_realized_r": -0.22863582123213594,
+        "fold_net": {
+          "2025-05-01T00:00:00Z": -13.59700000000199
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 2,
+            "net": -13.59700000000199
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 2,
+            "net": -13.59700000000199
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "SIDEWAY": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 77,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "interval95": [
+          0.0,
+          0.0
+        ],
+        "fold_net": {
+          "2025-05-01T00:00:00Z": 0.0
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 0,
+            "net": 0
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 0,
+            "net": 0
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      }
+    },
+    "stress": {
+      "portfolio": {
+        "trades": 2,
+        "net_pnl": -15.370500000002048,
+        "sharpe": -1.3512243627575338,
+        "profit_factor": 0.3456577266921628,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.31440311358132467,
+        "day_dd_pct": 0.23549858700848889,
+        "rejections": {
+          "spread": 496,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": -11.613500000000386,
+        "spread_cost": 1.4735000000000582,
+        "slippage": 0.30000000000000004,
+        "commission": 0.21000000000000002,
+        "additional_stress": 1.773500000000058,
+        "limit_cap": 1.5472068071176182e-12,
+        "interval95": [
+          -54.23100000000555,
+          8.119499999999407
+        ],
+        "mean_p_win": 0.4982790599845385,
+        "brier": 0.2057087068074307,
+        "mean_expected_r": 0.19186607673178246,
+        "mean_realized_r": -0.25923422478799263,
+        "fold_net": {
+          "2025-05-01T00:00:00Z": -15.370500000002048
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 2,
+            "net": -15.370500000002048
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 2,
+            "net": -15.370500000002048
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "TREND": {
+        "trades": 2,
+        "net_pnl": -15.370500000002048,
+        "sharpe": -1.3512243627575338,
+        "profit_factor": 0.3456577266921628,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.31440311358132467,
+        "day_dd_pct": 0.23549858700848889,
+        "rejections": {
+          "spread": 419,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": -11.613500000000386,
+        "spread_cost": 1.4735000000000582,
+        "slippage": 0.30000000000000004,
+        "commission": 0.21000000000000002,
+        "additional_stress": 1.773500000000058,
+        "limit_cap": 1.5472068071176182e-12,
+        "interval95": [
+          -54.23100000000555,
+          8.119499999999407
+        ],
+        "mean_p_win": 0.4982790599845385,
+        "brier": 0.2057087068074307,
+        "mean_expected_r": 0.19186607673178246,
+        "mean_realized_r": -0.25923422478799263,
+        "fold_net": {
+          "2025-05-01T00:00:00Z": -15.370500000002048
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 2,
+            "net": -15.370500000002048
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 2,
+            "net": -15.370500000002048
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      },
+      "SIDEWAY": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 77,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "interval95": [
+          0.0,
+          0.0
+        ],
+        "fold_net": {
+          "2025-05-01T00:00:00Z": 0.0
+        },
+        "by_regime": {
+          "TREND": {
+            "trades": 0,
+            "net": 0
+          },
+          "SIDEWAY": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "by_side": {
+          "BUY": {
+            "trades": 0,
+            "net": 0
+          },
+          "SELL": {
+            "trades": 0,
+            "net": 0
+          }
+        },
+        "gap_entries": [],
+        "pass": false
+      }
+    },
+    "increment_usd": -115.75192260219677,
+    "pass": false
+  },
+  "research_pass": false,
+  "audit": {
+    "checked_simulated_trades": 241,
+    "barrier_errors": 0,
+    "quote_errors": 0,
+    "nonpositive_sizes": 0,
+    "merge": "UTC close only, backward asof; event timetable is a retrospective proxy",
+    "missing": [
+      "point-in-time event snapshots",
+      "historical tradable size and depth",
+      "broker fill comparison"
+    ],
+    "approved": false
+  },
+  "artifacts": {
+    "daily.csv": "3f876e6e28900408d4564a8d3f74b0973d8017588fffb6f90fd516ba552155d7",
+    "decisions.csv": "e941535431b41e30c31a182ec29825c34bdf2ed4061299801b1ecdbb26a40553",
+    "trades.csv": "fad72e056547ad4ea27caa49c6661603e9ff65982ad2755f061f3f669e7dd73b",
+    "edge-202501.txt": "21a725a021ef53b49337ac33995515fa1bdd20d89bf4461dedb8fc31f0643179",
+    "edge-202503.txt": "4d8f9fcbb511e66017d2722e897b0d6eaa460efd9518e02c343aa5fa44ebe505",
+    "edge-202505.txt": "86c0ce801630f905942d5660eac84fe9940a78b1f26088b5d1abedc27c80f616",
+    "forecast-202501.txt": "b554bd4f2d0e7d95c7d29f58fe4f27d73644b7ad14cfee80ebaae7f97c595c2b",
+    "forecast-202503.txt": "99718e777486153cba5d083b1097ecd988bdc51e1db28742e1ad5e2401d240c7",
+    "forecast-202505.txt": "80304460e67098240fa95f90b335d587be05d465760b625d47d2d0591ae5fedb",
+    "p_win-202501.txt": "b53d512ec738d249a6725ab972b185fbb60c014a34ae8d1431ad86adc54815e3",
+    "p_win-202503.txt": "2b7d0d9348cde05db9bafabe1d2c647f5a12e0263bead9c1c006a17dba355a8d",
+    "p_win-202505.txt": "ccb2ebcd57b1428ab0272e40563108cfc30d4c9d6e44da6cb5e3fc50bfa83d82"
+  }
+}

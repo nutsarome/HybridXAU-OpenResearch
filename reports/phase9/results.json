@@ -1,0 +1,1765 @@
+{
+  "protocol": "9a2aaf58417a23e598385501796ba6a0b0dc2e295a6ef690ea81760b5226d25f",
+  "source": {
+    "origins": {
+      "XAUUSD_2025_w48.csv.gz": "817350b37349ca8529060c2954c5d0cf203c7fbf",
+      "XAUUSD_2025_w49.csv.gz": "13fa39cc5d67dae0fd61e8826c78335b86245973",
+      "XAUUSD_2025_w50.csv.gz": "16722e982a3614c70a49ad2337c28e09103893f7",
+      "XAUUSD_2025_w51.csv.gz": "acabbbd6955f0bddf75250ecdcb10057241ac6b0",
+      "XAUUSD_2025_w52.csv.gz": "67bba8745067473b783a4cbb030744e8cc96cf41",
+      "XAUUSD_2025_w53.csv.gz": "3cbb3b3bc538f3d6f56ef54db5c1df5d1399ff99",
+      "XAUUSD_2026_w01.csv.gz": "4bd0c72c6e00eb4d6d8cfdc21d51c93dafc4aa44",
+      "XAUUSD_2026_w02.csv.gz": "e50f9fbfb927c20ea3e77134c8667e7d2d7d376a",
+      "XAUUSD_2026_w03.csv.gz": "69fe8980540e4891b7c732b3dbba19669c2bd4bf",
+      "XAUUSD_2026_w04.csv.gz": "e8f51044d0dedd3c5293355c95e161b7421eed16",
+      "XAUUSD_2026_w05.csv.gz": "b60643195a3d368838e240bf25585d8e6c6bac99",
+      "XAUUSD_2026_w06.csv.gz": "e9445479127689a72c0547901f726b15e41fcb38",
+      "XAUUSD_2026_w07.csv.gz": "d6a753fb043f0206edccb09cff114c9e9e806ddf",
+      "XAUUSD_2026_w08.csv.gz": "ddf5ea96e55ea9762e9fce64d7e8a988ffc19f13",
+      "XAUUSD_2026_w09.csv.gz": "15ae5ae834736b3e4f012a8d847d15a0a44a47fc",
+      "XAUUSD_2026_w10.csv.gz": "b37baae934f237c9f5293c675152a895ae7f3aab",
+      "XAUUSD_2026_w11.csv.gz": "e50d07df796a7fb84a4b7a2abcd1b10c04c9ee85",
+      "XAUUSD_2026_w12.csv.gz": "aff34c05e884c50a89af0da9af427f15fcec4987",
+      "XAUUSD_2026_w13.csv.gz": "e03dca9760003e1ffc0ca148424b10efbd2623c6",
+      "XAUUSD_2026_w14.csv.gz": "7885a336aea4759b39beb649705db7239e421da3",
+      "XAUUSD_2026_w15.csv.gz": "24a2125fae1ba81e6832a4f7a318c8305acac53e",
+      "XAUUSD_2026_w16.csv.gz": "1d8e230e9c8ce27a14d5978293524858cbb74f20",
+      "XAUUSD_2026_w17.csv.gz": "c688522213900fdc8df0266e0a6d4edf72111d37",
+      "XAUUSD_2026_w18.csv.gz": "a7596b57abd50bf079bcddba6deaa7aeb2b13e12",
+      "XAUUSD_2026_w19.csv.gz": "38ce7ba233bc7c1c6ecb128022f463a0d3c15e63",
+      "XAUUSD_2026_w20.csv.gz": "c1e0271020c4d83b7b2df667aab78403b431ec7a",
+      "XAUUSD_2026_w21.csv.gz": "757e7249aac9b6b60f36eaccf1f0c276da242838",
+      "XAUUSD_2026_w22.csv.gz": "a52c40a916568f549a4ed4c53bce30ec2710a2c1",
+      "XAUUSD_2026_w23.csv.gz": "f8fa8b257ccad29cdf80b5f0ce06e8970e3f7bf1",
+      "XAUUSD_2026_w24.csv.gz": "d7d372431573ccde8f465fd3c05c79a20f8f75f7",
+      "XAUUSD_2026_w25.csv.gz": "ea48f2af75b8a34639bb09dd988e9568a0761405",
+      "XAUUSD_2026_w26.csv.gz": "fd508c9e10635f0c2676dd0a1578ff960f4c09c4",
+      "XAUUSD_2026_w27.csv.gz": "1698b51080392617c70d8090764008694b4c772b",
+      "XAUUSD_2026_w28.csv.gz": "e0f138f083b49f617647f097cf34cd6306ecc332",
+      "XAUUSD_2026_w29.csv.gz": "4d675364d40bb5cf0b4e01e50c171dee2e8f63bc",
+      "XAUUSD_2026_w30.csv.gz": "703f2d04cc0df63cf2fdc8502971c55e32d6f02b",
+      "XAUUSD_2026_w31.csv.gz": "658676bfde79cf0012c6dd8749cb689936fa4e7e",
+      "XAUUSD_2026_w32.csv.gz": "6eedbfbf37ccf85e220ead033536c2d24373698a",
+      "XAUUSD_2026_w33.csv.gz": "bf63754ae3f50ef4d54b4947ed55c9b3dd79731a",
+      "XAUUSD_2026_w34.csv.gz": "1d7af8a18095de0ce6f168bc4cd0eb898a0f54bf",
+      "XAUUSD_2026_w35.csv.gz": "6f42e31d97796bafb6c5f5ec8c9aff5ba18ac389",
+      "XAUUSD_2026_w36.csv.gz": "f29035923c79f42c696f39ba5b50c0a51dbf9037",
+      "XAUUSD_2026_w37.csv.gz": "adfb79dab1108b07d6945b94a082944af43f35b6",
+      "XAUUSD_2026_w38.csv.gz": "5f309e165f7c52ef47a238137aaff289de251840",
+      "XAUUSD_2026_w39.csv.gz": "d52b30ca8db201ec465f162a6b71e492d3434a2f",
+      "XAUUSD_2026_w40.csv.gz": "acfad931b39d42c6d26716b210f074296bae1b76",
+      "XAUUSD_2026_w41.csv.gz": "5525edffa04ab518c4ce6e2fa86b192c7c71ffc2",
+      "XAUUSD_2026_w42.csv.gz": "b96287108ba4bbb590a4a91cbcc5713db15b1304",
+      "XAUUSD_2026_w43.csv.gz": "712dec03d7a9096943dfe7a7c2252f02cb9c1616",
+      "XAUUSD_2026_w44.csv.gz": "75b6f61b9f33defe323ecb05eb67c2e088cec6c4",
+      "XAUUSD_2026_w45.csv.gz": "65856777c2c202274dd72f28ce32cda6cbef8da5",
+      "XAUUSD_2026_w46.csv.gz": "5fdc071397d0161804bef7221b9a0d077cbfda58",
+      "XAUUSD_2026_w47.csv.gz": "e22624e3f4c1ae64a4c4f2c253bd644564a61305",
+      "XAUUSD_2026_w48.csv.gz": "e6b239066d23c011956a7685726186a049f07c7f"
+    },
+    "duplicates": 0,
+    "zero_size": 0,
+    "parser": "a0b93a9659cff68a5ce79093a530cd0c93c9fc61eda05e0f1e092eb410f1ef29",
+    "artifacts": {
+      "ms": "d7c100765d56accd7625f82d30c57a06e4308c1082dc0dd1b2102850ef3415b8",
+      "bid": "045f9de0ad78040e3cec5c1caa7981dc7eef873dc43456d9a45bab8617ad925c",
+      "ask": "1a62965d5613e3b39d7a236ed787bcaf423a8d218ff600cdbef90fc469196017",
+      "size": "54a1f699fcd1b3db9caf3fb4c1b98e46d0a140fd0bf83478f18fd8255ccc5788",
+      "bars.parquet": "028b31b6b895110cc5be8fd78e92481291a1f484877be0fe14ba44ad459e9a19"
+    }
+  },
+  "calendar_audit": {
+    "calendar": "CMEGlobex_Gold",
+    "anomaly_gaps": 11,
+    "matched_cme_holidays": 11,
+    "unmatched_outages": 0,
+    "matched": [
+      {
+        "last_tick_utc": "2025-12-24T18:43:59Z",
+        "next_tick_utc": "2025-12-25T23:04:07Z",
+        "gap_hours": 28.34,
+        "cme_close_utc": "2025-12-24T18:45:00Z",
+        "close_minus_last_min": 1.0
+      },
+      {
+        "last_tick_utc": "2025-12-31T21:58:59Z",
+        "next_tick_utc": "2026-01-01T23:00:00Z",
+        "gap_hours": 25.02,
+        "cme_close_utc": "2025-12-31T22:00:00Z",
+        "close_minus_last_min": 1.0
+      },
+      {
+        "last_tick_utc": "2026-01-19T19:28:51Z",
+        "next_tick_utc": "2026-01-19T23:00:00Z",
+        "gap_hours": 3.52,
+        "cme_close_utc": "2026-01-19T19:30:00Z",
+        "close_minus_last_min": 1.14
+      },
+      {
+        "last_tick_utc": "2026-02-16T19:28:56Z",
+        "next_tick_utc": "2026-02-16T23:00:01Z",
+        "gap_hours": 3.52,
+        "cme_close_utc": "2026-02-16T19:30:00Z",
+        "close_minus_last_min": 1.06
+      },
+      {
+        "last_tick_utc": "2026-04-02T20:58:58Z",
+        "next_tick_utc": "2026-04-05T22:00:11Z",
+        "gap_hours": 73.02,
+        "cme_close_utc": "2026-04-02T21:00:00Z",
+        "close_minus_last_min": 1.03
+      },
+      {
+        "last_tick_utc": "2026-05-25T18:28:57Z",
+        "next_tick_utc": "2026-05-25T22:00:01Z",
+        "gap_hours": 3.52,
+        "cme_close_utc": "2026-05-25T18:30:00Z",
+        "close_minus_last_min": 1.03
+      },
+      {
+        "last_tick_utc": "2026-06-19T16:58:59Z",
+        "next_tick_utc": "2026-06-21T22:00:01Z",
+        "gap_hours": 53.02,
+        "cme_close_utc": "2026-06-19T17:00:00Z",
+        "close_minus_last_min": 1.01
+      },
+      {
+        "last_tick_utc": "2026-07-03T16:58:58Z",
+        "next_tick_utc": "2026-07-05T22:00:01Z",
+        "gap_hours": 53.02,
+        "cme_close_utc": "2026-07-03T17:00:00Z",
+        "close_minus_last_min": 1.03
+      },
+      {
+        "last_tick_utc": "2026-09-07T18:28:56Z",
+        "next_tick_utc": "2026-09-07T22:00:01Z",
+        "gap_hours": 3.52,
+        "cme_close_utc": "2026-09-07T18:30:00Z",
+        "close_minus_last_min": 1.05
+      },
+      {
+        "last_tick_utc": "2026-11-26T19:29:59Z",
+        "next_tick_utc": "2026-11-26T23:00:00Z",
+        "gap_hours": 3.5,
+        "cme_close_utc": "2026-11-26T19:30:00Z",
+        "close_minus_last_min": 0.0
+      },
+      {
+        "last_tick_utc": "2026-11-27T19:44:59Z",
+        "next_tick_utc": "2026-11-29T23:00:00Z",
+        "gap_hours": 51.25,
+        "cme_close_utc": "2026-11-27T19:45:00Z",
+        "close_minus_last_min": 0.01
+      }
+    ],
+    "unmatched": []
+  },
+  "folds": [
+    {
+      "train": "2025-12-01T00:00:00Z",
+      "last_label": "2026-05-29T21:00:00Z",
+      "test": "2026-06-01T00:00:00Z",
+      "stop": "2026-08-01T00:00:00Z",
+      "training": 11124,
+      "bars": 4101,
+      "accuracy": 0.9227237949502678,
+      "persistence": 0.9132874266768681,
+      "strategies": {
+        "TREND_BUY": {
+          "labels": 569,
+          "edge_adjustment": -0.023780267013122608,
+          "probability_adjustment": -0.014339083221699921
+        },
+        "TREND_SELL": {
+          "labels": 525,
+          "edge_adjustment": 0.021358444123352086,
+          "probability_adjustment": 0.006864872530877841
+        },
+        "SIDEWAY_BUY": {
+          "labels": 329,
+          "edge_adjustment": -0.02767081089487427,
+          "probability_adjustment": -0.022420508185561724
+        },
+        "SIDEWAY_SELL": {
+          "labels": 222,
+          "edge_adjustment": 0.048186537356549194,
+          "probability_adjustment": 0.04214819626627073
+        }
+      },
+      "cpcv": {
+        "splits": 15,
+        "evaluated_splits": 15,
+        "pbo_nonpositive_oos_rate": 0.8666666666666667,
+        "mean_is_selected_r": 0.5912670837863683,
+        "mean_oos_selected_r": -0.13764049860628766,
+        "book_policy": {
+          "TREND_BUY": {
+            "oof_selected": 57,
+            "oof_mean_r": -0.4518269012528876,
+            "oof_se_r": 0.09958435961861137,
+            "oof_lcb_r": -0.5016190810621933,
+            "oof_win_rate": 0.21052631578947367,
+            "enabled": false
+          },
+          "TREND_SELL": {
+            "oof_selected": 167,
+            "oof_mean_r": -0.07815049018095285,
+            "oof_se_r": 0.07243984374329746,
+            "oof_lcb_r": -0.11437041205260158,
+            "oof_win_rate": 0.3592814371257485,
+            "enabled": false
+          },
+          "SIDEWAY_BUY": {
+            "oof_selected": 5,
+            "oof_mean_r": null,
+            "oof_se_r": null,
+            "oof_lcb_r": null,
+            "oof_win_rate": null,
+            "enabled": false
+          },
+          "SIDEWAY_SELL": {
+            "oof_selected": 30,
+            "oof_mean_r": -0.02207177679226362,
+            "oof_se_r": 0.13935884424593015,
+            "oof_lcb_r": -0.09175119891522869,
+            "oof_win_rate": 0.5,
+            "enabled": false
+          }
+        }
+      },
+      "net_labels": 1645,
+      "liquidity_labels": 6170,
+      "liquidity_rate": 0.2675850891410049,
+      "last_known": "2026-05-29T15:45:30Z"
+    },
+    {
+      "train": "2026-02-01T00:00:00Z",
+      "last_label": "2026-07-31T19:45:00Z",
+      "test": "2026-08-01T00:00:00Z",
+      "stop": "2026-10-01T00:00:00Z",
+      "training": 11295,
+      "bars": 3953,
+      "accuracy": 0.9232194863648399,
+      "persistence": 0.9120995499073339,
+      "strategies": {
+        "TREND_BUY": {
+          "labels": 668,
+          "edge_adjustment": -0.020108775310491833,
+          "probability_adjustment": -0.014884532892042043
+        },
+        "TREND_SELL": {
+          "labels": 870,
+          "edge_adjustment": 0.03399294719033959,
+          "probability_adjustment": 0.014850734244213026
+        },
+        "SIDEWAY_BUY": {
+          "labels": 531,
+          "edge_adjustment": -0.043495474929285294,
+          "probability_adjustment": -0.01999912428042504
+        },
+        "SIDEWAY_SELL": {
+          "labels": 313,
+          "edge_adjustment": 0.02800871031740674,
+          "probability_adjustment": 0.020862115055773164
+        }
+      },
+      "cpcv": {
+        "splits": 15,
+        "evaluated_splits": 15,
+        "pbo_nonpositive_oos_rate": 0.6,
+        "mean_is_selected_r": 0.5214820539283113,
+        "mean_oos_selected_r": -0.009662592964700893,
+        "book_policy": {
+          "TREND_BUY": {
+            "oof_selected": 140,
+            "oof_mean_r": -0.09104479505989642,
+            "oof_se_r": 0.07625686125316233,
+            "oof_lcb_r": -0.1291732256864776,
+            "oof_win_rate": 0.4,
+            "enabled": false
+          },
+          "TREND_SELL": {
+            "oof_selected": 359,
+            "oof_mean_r": 0.042989419321097413,
+            "oof_se_r": 0.05204939812222281,
+            "oof_lcb_r": 0.016964720259986008,
+            "oof_win_rate": 0.4596100278551532,
+            "enabled": true
+          },
+          "SIDEWAY_BUY": {
+            "oof_selected": 55,
+            "oof_mean_r": -0.28644237399015465,
+            "oof_se_r": 0.10856216646235058,
+            "oof_lcb_r": -0.34072345722132996,
+            "oof_win_rate": 0.32727272727272727,
+            "enabled": false
+          },
+          "SIDEWAY_SELL": {
+            "oof_selected": 80,
+            "oof_mean_r": -0.03834624929745786,
+            "oof_se_r": 0.08422556299526951,
+            "oof_lcb_r": -0.08045903079509262,
+            "oof_win_rate": 0.425,
+            "enabled": false
+          }
+        }
+      },
+      "net_labels": 2382,
+      "liquidity_labels": 6355,
+      "liquidity_rate": 0.37513768686073956,
+      "last_known": "2026-07-31T18:30:12Z"
+    },
+    {
+      "train": "2026-04-01T00:00:00Z",
+      "last_label": "2026-09-30T19:45:00Z",
+      "test": "2026-10-01T00:00:00Z",
+      "stop": "2026-12-01T00:00:00Z",
+      "training": 11376,
+      "bars": 3933,
+      "accuracy": 0.9435870143693454,
+      "persistence": 0.9220329962746141,
+      "strategies": {
+        "TREND_BUY": {
+          "labels": 894,
+          "edge_adjustment": 0.016136770777510984,
+          "probability_adjustment": 0.0004660345781526481
+        },
+        "TREND_SELL": {
+          "labels": 985,
+          "edge_adjustment": 0.008148507284583339,
+          "probability_adjustment": 0.007251817405327075
+        },
+        "SIDEWAY_BUY": {
+          "labels": 650,
+          "edge_adjustment": -0.07804682192524504,
+          "probability_adjustment": -0.03483229959075203
+        },
+        "SIDEWAY_SELL": {
+          "labels": 370,
+          "edge_adjustment": 0.07440951341368816,
+          "probability_adjustment": 0.040238797354627404
+        }
+      },
+      "cpcv": {
+        "splits": 15,
+        "evaluated_splits": 15,
+        "pbo_nonpositive_oos_rate": 0.8666666666666667,
+        "mean_is_selected_r": 0.6167760996018946,
+        "mean_oos_selected_r": -0.09712220483492266,
+        "book_policy": {
+          "TREND_BUY": {
+            "oof_selected": 136,
+            "oof_mean_r": -0.05530767696637288,
+            "oof_se_r": 0.07537187292349658,
+            "oof_lcb_r": -0.09299361342812117,
+            "oof_win_rate": 0.4264705882352941,
+            "enabled": false
+          },
+          "TREND_SELL": {
+            "oof_selected": 285,
+            "oof_mean_r": -0.16284803876551954,
+            "oof_se_r": 0.059481169014308145,
+            "oof_lcb_r": -0.19258862327267362,
+            "oof_win_rate": 0.32280701754385965,
+            "enabled": false
+          },
+          "SIDEWAY_BUY": {
+            "oof_selected": 5,
+            "oof_mean_r": null,
+            "oof_se_r": null,
+            "oof_lcb_r": null,
+            "oof_win_rate": null,
+            "enabled": false
+          },
+          "SIDEWAY_SELL": {
+            "oof_selected": 50,
+            "oof_mean_r": -0.24648796166318776,
+            "oof_se_r": 0.10769209068949738,
+            "oof_lcb_r": -0.30033400700793644,
+            "oof_win_rate": 0.38,
+            "enabled": false
+          }
+        }
+      },
+      "net_labels": 2899,
+      "liquidity_labels": 6556,
+      "liquidity_rate": 0.4424954240390482,
+      "last_known": "2026-09-30T19:30:21Z"
+    }
+  ],
+  "causality": [
+    {
+      "cut": "2026-07-12T12:00:00Z",
+      "bars": 2721,
+      "adaptive_entries_before_cut": 0,
+      "feature_changes": 0,
+      "signal_changes": 0
+    },
+    {
+      "cut": "2026-09-12T12:00:00Z",
+      "bars": 2750,
+      "adaptive_entries_before_cut": 17,
+      "feature_changes": 0,
+      "signal_changes": 0
+    },
+    {
+      "cut": "2026-11-12T12:00:00Z",
+      "bars": 2805,
+      "adaptive_entries_before_cut": 0,
+      "feature_changes": 0,
+      "signal_changes": 0
+    }
+  ],
+  "broker_verified": false,
+  "promoted": false,
+  "previously_inspected_sample": true,
+  "IUX": {
+    "status": "unverified",
+    "net_pnl": null,
+    "reason": "No IUXDemoCosts.csv observed from IUX Demo USD yet"
+  },
+  "oos": {
+    "fixed_4book": {
+      "base": {
+        "trades": 88,
+        "net_pnl": -97.04108014814773,
+        "sharpe": -0.8320005083423603,
+        "profit_factor": 0.8512962699620816,
+        "win_rate": 0.38636363636363635,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 2.0997285252475244,
+        "day_dd_pct": 0.4664060768346606,
+        "rejections": {
+          "spread": 81,
+          "stale": 0,
+          "size": 26,
+          "news": 1,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": -34.666000000003805,
+        "spread_cost": 44.25600000000236,
+        "slippage": 8.8,
+        "commission": 6.16,
+        "additional_stress": 0.0,
+        "limit_cap": 3.159080148141502,
+        "audit": {
+          "checked": 88,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.7275,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -414.96286270025894,
+            -104.67611993304052,
+            257.0812383703079
+          ],
+          "dd95_pct": 4.1112065368007755,
+          "p_exceed_5pct": 0.0078
+        },
+        "mfe_null": {
+          "evaluated_trades": 88,
+          "p_1r_before_sl": 0.49411764705882355,
+          "rw_1r_benchmark": 0.5,
+          "p_2r_before_sl": 0.32941176470588235,
+          "rw_2r_benchmark": 0.3333,
+          "gross_4h_r": -0.19784312308574953,
+          "null_4h_r_q05_q50_q95": [
+            -0.23134200532611957,
+            0.015067830033122514,
+            0.3075156876292116
+          ],
+          "beats_null_p95": false
+        },
+        "without_best": -143.2353334811013,
+        "intents": 466,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 6,
+            "net": -71.26000000000106
+          },
+          "TREND_SELL": {
+            "trades": 56,
+            "net": -21.519769854130512
+          },
+          "SIDEWAY_BUY": {
+            "trades": 1,
+            "net": -5.6499999999999275
+          },
+          "SIDEWAY_SELL": {
+            "trades": 25,
+            "net": 1.3886897059837733
+          }
+        },
+        "pass": false
+      },
+      "stress": {
+        "trades": 84,
+        "net_pnl": -157.71113528841886,
+        "sharpe": -1.4945944262898894,
+        "profit_factor": 0.7580846700805245,
+        "win_rate": 0.36904761904761907,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 2.3923270209295238,
+        "day_dd_pct": 0.47425322808883763,
+        "rejections": {
+          "spread": 84,
+          "stale": 0,
+          "size": 44,
+          "news": 1,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": -47.19450000000279,
+        "spread_cost": 42.39750000000231,
+        "slippage": 8.4,
+        "commission": 5.880000000000001,
+        "additional_stress": 50.79750000000231,
+        "limit_cap": 3.0416352884113302,
+        "audit": {
+          "checked": 84,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.8393,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -455.9824866170839,
+            -163.0035969347324,
+            170.34613311977722
+          ],
+          "dd95_pct": 4.467349311540411,
+          "p_exceed_5pct": 0.0186
+        },
+        "mfe_null": null,
+        "without_best": -203.44188862137247,
+        "intents": 466,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 6,
+            "net": -74.75000000000094
+          },
+          "TREND_SELL": {
+            "trades": 54,
+            "net": -52.28226985412991
+          },
+          "SIDEWAY_BUY": {
+            "trades": 1,
+            "net": -6.194999999999636
+          },
+          "SIDEWAY_SELL": {
+            "trades": 23,
+            "net": -24.48386543428835
+          }
+        },
+        "pass": false
+      },
+      "delay": {
+        "trades": 8,
+        "net_pnl": -53.695473968106,
+        "sharpe": -2.0724763829412756,
+        "profit_factor": 0.3380735457580792,
+        "win_rate": 0.25,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.7173961664697576,
+        "day_dd_pct": 0.27142267573872064,
+        "rejections": {
+          "spread": 165,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0,
+          "requote": 274,
+          "holiday": 0
+        },
+        "gross": -47.64800000000059,
+        "spread_cost": 4.04599999999914,
+        "slippage": 0.8,
+        "commission": 0.56,
+        "additional_stress": 0.0,
+        "limit_cap": 0.6414739681062631,
+        "audit": {
+          "checked": 8,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.9169,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -133.11225000000493,
+            -53.40547396810471,
+            22.954101794091088
+          ],
+          "dd95_pct": 1.23193500000004,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": -69.55000000000177,
+        "intents": 466,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 7,
+            "net": -69.55000000000177
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 1,
+            "net": 15.854526031895766
+          }
+        },
+        "pass": false
+      },
+      "spread_persistence": {
+        "intents": 466,
+        "found_within_30s": 299,
+        "found_rate": 0.6416309012875536,
+        "persist_500ms": 26,
+        "persist_500ms_rate": 0.08695652173913043,
+        "persist_1000ms": 12,
+        "persist_1000ms_rate": 0.04013377926421405,
+        "persist_2000ms": 14,
+        "persist_2000ms_rate": 0.046822742474916385,
+        "persist_5000ms": 17,
+        "persist_5000ms_rate": 0.056856187290969896,
+        "continuous_1000ms": 4,
+        "continuous_1000ms_rate": 0.013377926421404682
+      },
+      "pass_all_modes": false
+    },
+    "adaptive_meta": {
+      "base": {
+        "trades": 30,
+        "net_pnl": -103.58626158104619,
+        "sharpe": -1.7067392059484328,
+        "profit_factor": 0.5942408179676306,
+        "win_rate": 0.26666666666666666,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 1.3892022468480427,
+        "day_dd_pct": 0.45467066913519777,
+        "rejections": {
+          "spread": 30,
+          "stale": 0,
+          "size": 3,
+          "news": 1,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": -81.47549999999774,
+        "spread_cost": 14.6225000000004,
+        "slippage": 3.0,
+        "commission": 2.1,
+        "additional_stress": 0.0,
+        "limit_cap": 2.3882615810480186,
+        "audit": {
+          "checked": 30,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.8443,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -287.2963516080631,
+            -111.19300610690078,
+            120.10821525688053
+          ],
+          "dd95_pct": 2.7060920000001287,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": {
+          "evaluated_trades": 30,
+          "p_1r_before_sl": 0.4666666666666667,
+          "rw_1r_benchmark": 0.5,
+          "p_2r_before_sl": 0.26666666666666666,
+          "rw_2r_benchmark": 0.3333,
+          "gross_4h_r": -0.42137925729678843,
+          "null_4h_r_q05_q50_q95": [
+            -0.45721655348772167,
+            0.002926513229389808,
+            0.42112304667274475
+          ],
+          "beats_null_p95": false
+        },
+        "without_best": -143.98334258631104,
+        "intents": 179,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 30,
+            "net": -103.58626158104617
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "stress": {
+        "trades": 30,
+        "net_pnl": -121.20876158104659,
+        "sharpe": -1.9884902417361956,
+        "profit_factor": 0.5486270369207432,
+        "win_rate": 0.26666666666666666,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 1.4879483371933138,
+        "day_dd_pct": 0.46241141508131833,
+        "rejections": {
+          "spread": 30,
+          "stale": 0,
+          "size": 3,
+          "news": 1,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": -81.47549999999774,
+        "spread_cost": 14.6225000000004,
+        "slippage": 3.0,
+        "commission": 2.1,
+        "additional_stress": 17.6225000000004,
+        "limit_cap": 2.38826158104802,
+        "audit": {
+          "checked": 30,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.8759,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -310.6718375000117,
+            -127.79144923923502,
+            101.66210871735707
+          ],
+          "dd95_pct": 2.9236606307906015,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": -161.01084258631153,
+        "intents": 179,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 30,
+            "net": -121.20876158104659
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "delay": {
+        "trades": 6,
+        "net_pnl": -55.74000000000153,
+        "sharpe": -2.5316908492374934,
+        "profit_factor": 0.17189124944287637,
+        "win_rate": 0.16666666666666666,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.5611786752103863,
+        "day_dd_pct": 0.2714783283674266,
+        "rejections": {
+          "spread": 58,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0,
+          "requote": 97,
+          "holiday": 0
+        },
+        "gross": -51.52600000000075,
+        "spread_cost": 3.1939999999990505,
+        "slippage": 0.6000000000000001,
+        "commission": 0.42000000000000004,
+        "additional_stress": 0.0,
+        "limit_cap": 1.7266188478970435e-12,
+        "audit": {
+          "checked": 6,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.9608,
+          "p_flat": 0.0012,
+          "net_quantiles": [
+            -125.85725000000416,
+            -54.9100000000016,
+            4.868999999999052
+          ],
+          "dd95_pct": 1.1452000000000226,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": -67.31000000000185,
+        "intents": 179,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 6,
+            "net": -55.74000000000153
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "spread_persistence": {
+        "intents": 179,
+        "found_within_30s": 119,
+        "found_rate": 0.664804469273743,
+        "persist_500ms": 13,
+        "persist_500ms_rate": 0.1092436974789916,
+        "persist_1000ms": 9,
+        "persist_1000ms_rate": 0.07563025210084033,
+        "persist_2000ms": 7,
+        "persist_2000ms_rate": 0.058823529411764705,
+        "persist_5000ms": 10,
+        "persist_5000ms_rate": 0.08403361344537816,
+        "continuous_1000ms": 4,
+        "continuous_1000ms_rate": 0.03361344537815126
+      },
+      "pass_all_modes": false
+    },
+    "vol_expansion": {
+      "base": {
+        "trades": 6,
+        "net_pnl": 25.115794394606,
+        "sharpe": 1.2712382129315607,
+        "profit_factor": 2.3664741237543216,
+        "win_rate": 0.6666666666666666,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.29897995075626227,
+        "day_dd_pct": 0.28343560734774415,
+        "rejections": {
+          "spread": 5,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 29.055999999997766,
+        "spread_cost": 2.6549999999999727,
+        "slippage": 0.6000000000000001,
+        "commission": 0.42000000000000004,
+        "additional_stress": 0.0,
+        "limit_cap": 0.26520560539178917,
+        "audit": {
+          "checked": 6,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.1956,
+          "p_flat": 0.0018,
+          "net_quantiles": [
+            -32.932416879087306,
+            24.848211273691994,
+            84.86455378302533
+          ],
+          "dd95_pct": 0.3498000000000138,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": {
+          "evaluated_trades": 6,
+          "p_1r_before_sl": 0.8333333333333334,
+          "rw_1r_benchmark": 0.5,
+          "p_2r_before_sl": 0.6666666666666666,
+          "rw_2r_benchmark": 0.3333,
+          "gross_4h_r": 0.5670486146504937,
+          "null_4h_r_q05_q50_q95": [
+            -1.1940663520066048,
+            0.0359028874071561,
+            0.9769482469328338
+          ],
+          "beats_null_p95": false
+        },
+        "without_best": 7.547583120913167,
+        "intents": 18,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 6,
+            "net": 25.115794394606
+          }
+        },
+        "pass": false
+      },
+      "stress": {
+        "trades": 6,
+        "net_pnl": 21.86079439460602,
+        "sharpe": 1.1192031267143006,
+        "profit_factor": 2.1147778885570676,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.30693606556230457,
+        "day_dd_pct": 0.2837831401639201,
+        "rejections": {
+          "spread": 5,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 29.055999999997766,
+        "spread_cost": 2.6549999999999727,
+        "slippage": 0.6000000000000001,
+        "commission": 0.42000000000000004,
+        "additional_stress": 3.2549999999999724,
+        "limit_cap": 0.26520560539178917,
+        "audit": {
+          "checked": 6,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.2445,
+          "p_flat": 0.0018,
+          "net_quantiles": [
+            -34.77091971816172,
+            21.860794394606025,
+            81.27854375735332
+          ],
+          "dd95_pct": 0.3687946401348601,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": 4.852583120913227,
+        "intents": 18,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 6,
+            "net": 21.86079439460602
+          }
+        },
+        "pass": false
+      },
+      "delay": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 9,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 9,
+          "holiday": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "audit": {
+          "checked": 0,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": null,
+        "mfe_null": null,
+        "without_best": null,
+        "intents": 18,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "spread_persistence": {
+        "intents": 18,
+        "found_within_30s": 9,
+        "found_rate": 0.5,
+        "persist_500ms": 2,
+        "persist_500ms_rate": 0.2222222222222222,
+        "persist_1000ms": 0,
+        "persist_1000ms_rate": 0.0,
+        "persist_2000ms": 0,
+        "persist_2000ms_rate": 0.0,
+        "persist_5000ms": 0,
+        "persist_5000ms_rate": 0.0,
+        "continuous_1000ms": 0,
+        "continuous_1000ms_rate": 0.0
+      },
+      "pass_all_modes": false
+    }
+  },
+  "holdout": {
+    "fixed_4book": {
+      "base": {
+        "trades": 62,
+        "net_pnl": 280.5566432060633,
+        "sharpe": 3.701530551085408,
+        "profit_factor": 1.814503784881024,
+        "win_rate": 0.5161290322580645,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 1.0559682372952712,
+        "day_dd_pct": 0.6447113261916579,
+        "rejections": {
+          "spread": 10,
+          "stale": 0,
+          "size": 12,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 319.9274999999993,
+        "spread_cost": 27.152500000002192,
+        "slippage": 6.7,
+        "commission": 4.69,
+        "additional_stress": 0.0,
+        "limit_cap": 0.8283567939338592,
+        "audit": {
+          "checked": 62,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.0197,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            11.631709633925524,
+            278.0499168260559,
+            566.6535570908292
+          ],
+          "dd95_pct": 1.483568613512893,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": {
+          "evaluated_trades": 62,
+          "p_1r_before_sl": 0.6551724137931034,
+          "rw_1r_benchmark": 0.5,
+          "p_2r_before_sl": 0.5517241379310345,
+          "rw_2r_benchmark": 0.3333,
+          "gross_4h_r": 0.4824807887168231,
+          "null_4h_r_q05_q50_q95": [
+            -0.20986789868604305,
+            0.10706456382369306,
+            0.4565896550712492
+          ],
+          "beats_null_p95": true
+        },
+        "without_best": 233.93733069201647,
+        "intents": 262,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 15,
+            "net": -59.19304834905943
+          },
+          "TREND_SELL": {
+            "trades": 36,
+            "net": 299.3681507407772
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 11,
+            "net": 40.38154081434548
+          }
+        },
+        "pass": true
+      },
+      "stress": {
+        "trades": 60,
+        "net_pnl": 223.69264320606277,
+        "sharpe": 2.965825009666332,
+        "profit_factor": 1.6176420132038223,
+        "win_rate": 0.48333333333333334,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.9554972091712765,
+        "day_dd_pct": 0.6644334508055083,
+        "rejections": {
+          "spread": 10,
+          "stale": 0,
+          "size": 15,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 293.78899999999976,
+        "spread_cost": 25.99400000000196,
+        "slippage": 6.4,
+        "commission": 4.48,
+        "additional_stress": 32.39400000000196,
+        "limit_cap": 0.8283567939329957,
+        "audit": {
+          "checked": 60,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.0538,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -47.79218436086865,
+            221.83089242216357,
+            507.6635080728642
+          ],
+          "dd95_pct": 1.7158737921758704,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": 177.44183069201608,
+        "intents": 262,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 15,
+            "net": -66.4605483490596
+          },
+          "TREND_SELL": {
+            "trades": 35,
+            "net": 264.478650740776
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 10,
+            "net": 25.674540814346337
+          }
+        },
+        "pass": true
+      },
+      "delay": {
+        "trades": 16,
+        "net_pnl": 121.01225668170571,
+        "sharpe": 2.8524989227492576,
+        "profit_factor": 2.536351429318527,
+        "win_rate": 0.75,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.603670807940037,
+        "day_dd_pct": 0.24970415079234698,
+        "rejections": {
+          "spread": 19,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 144,
+          "holiday": 0
+        },
+        "gross": 130.42100000000028,
+        "spread_cost": 6.324000000001433,
+        "slippage": 1.6,
+        "commission": 1.12,
+        "additional_stress": 0.0,
+        "limit_cap": 0.3647433182931207,
+        "audit": {
+          "checked": 16,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.1438,
+          "p_flat": 0.0,
+          "net_quantiles": [
+            -70.283148854456,
+            111.40508407115468,
+            361.6282691179958
+          ],
+          "dd95_pct": 0.8508200000000216,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": 74.04718077580509,
+        "intents": 262,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 5,
+            "net": 16.928951650944235
+          },
+          "TREND_SELL": {
+            "trades": 10,
+            "net": 89.4464883337585
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 1,
+            "net": 14.636816697002978
+          }
+        },
+        "pass": true
+      },
+      "spread_persistence": {
+        "intents": 262,
+        "found_within_30s": 241,
+        "found_rate": 0.9198473282442748,
+        "persist_500ms": 53,
+        "persist_500ms_rate": 0.21991701244813278,
+        "persist_1000ms": 51,
+        "persist_1000ms_rate": 0.21161825726141079,
+        "persist_2000ms": 52,
+        "persist_2000ms_rate": 0.2157676348547718,
+        "persist_5000ms": 47,
+        "persist_5000ms_rate": 0.1950207468879668,
+        "continuous_1000ms": 14,
+        "continuous_1000ms_rate": 0.058091286307053944
+      },
+      "pass_all_modes": true
+    },
+    "adaptive_meta": {
+      "base": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 0,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "audit": {
+          "checked": 0,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": null,
+        "mfe_null": null,
+        "without_best": null,
+        "intents": 0,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "stress": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 0,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "audit": {
+          "checked": 0,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": null,
+        "mfe_null": null,
+        "without_best": null,
+        "intents": 0,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "delay": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 0,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "audit": {
+          "checked": 0,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": null,
+        "mfe_null": null,
+        "without_best": null,
+        "intents": 0,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "spread_persistence": {
+        "intents": 0,
+        "found_within_30s": 0,
+        "found_rate": 0.0,
+        "persist_500ms": 0,
+        "persist_500ms_rate": null,
+        "persist_1000ms": 0,
+        "persist_1000ms_rate": null,
+        "persist_2000ms": 0,
+        "persist_2000ms_rate": null,
+        "persist_5000ms": 0,
+        "persist_5000ms_rate": null,
+        "continuous_1000ms": 0,
+        "continuous_1000ms_rate": null
+      },
+      "pass_all_modes": false
+    },
+    "vol_expansion": {
+      "base": {
+        "trades": 4,
+        "net_pnl": -1.256546324187731,
+        "sharpe": -0.06403887389537923,
+        "profit_factor": 0.9689665022428332,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.44239004936971066,
+        "day_dd_pct": 0.2292023225985983,
+        "rejections": {
+          "spread": 1,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 2.1105000000015934,
+        "spread_cost": 2.2775000000001455,
+        "slippage": 0.5,
+        "commission": 0.35000000000000003,
+        "additional_stress": 0.0,
+        "limit_cap": 0.239546324189174,
+        "audit": {
+          "checked": 4,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.5101,
+          "p_flat": 0.0069,
+          "net_quantiles": [
+            -80.98000000000313,
+            -1.256546324187731,
+            78.46690735162767
+          ],
+          "dd95_pct": 0.7553000000000429,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": {
+          "evaluated_trades": 4,
+          "p_1r_before_sl": 0.5,
+          "rw_1r_benchmark": 0.5,
+          "p_2r_before_sl": 0.5,
+          "rw_2r_benchmark": 0.3333,
+          "gross_4h_r": 0.5543943559007741,
+          "null_4h_r_q05_q50_q95": [
+            -1.176300591034727,
+            0.10774917064910751,
+            1.2297668199012866
+          ],
+          "beats_null_p95": false
+        },
+        "without_best": -22.58338831138579,
+        "intents": 5,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 1,
+            "net": -22.970000000000546
+          },
+          "TREND_SELL": {
+            "trades": 1,
+            "net": -17.52000000000102
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 2,
+            "net": 39.233453675813834
+          }
+        },
+        "pass": false
+      },
+      "stress": {
+        "trades": 4,
+        "net_pnl": -4.03404632418788,
+        "sharpe": -0.21390862683087608,
+        "profit_factor": 0.9042453814667404,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.45094996875288257,
+        "day_dd_pct": 0.23409536447707607,
+        "rejections": {
+          "spread": 1,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 0,
+          "holiday": 0
+        },
+        "gross": 2.1105000000015934,
+        "spread_cost": 2.2775000000001455,
+        "slippage": 0.5,
+        "commission": 0.35000000000000003,
+        "additional_stress": 2.7775000000001455,
+        "limit_cap": 0.239546324189174,
+        "audit": {
+          "checked": 4,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": {
+          "paths": 10000,
+          "block": 5,
+          "p_loss": 0.5504,
+          "p_flat": 0.0069,
+          "net_quantiles": [
+            -84.25800000000393,
+            -2.7431580128025814,
+            76.18990735162816
+          ],
+          "dd95_pct": 0.794770000000044,
+          "p_exceed_5pct": 0.0
+        },
+        "mfe_null": null,
+        "without_best": -24.745888311386064,
+        "intents": 5,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 1,
+            "net": -23.455000000000766
+          },
+          "TREND_SELL": {
+            "trades": 1,
+            "net": -18.674000000001197
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 2,
+            "net": 38.09495367581408
+          }
+        },
+        "pass": false
+      },
+      "delay": {
+        "trades": 0,
+        "net_pnl": 0.0,
+        "sharpe": null,
+        "profit_factor": null,
+        "win_rate": null,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.0,
+        "day_dd_pct": 0.0,
+        "rejections": {
+          "spread": 1,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0,
+          "requote": 4,
+          "holiday": 0
+        },
+        "gross": 0,
+        "spread_cost": 0,
+        "slippage": 0,
+        "commission": 0,
+        "additional_stress": 0,
+        "limit_cap": 0,
+        "audit": {
+          "checked": 0,
+          "missed_same_day_exit": [],
+          "invalid_quotes": 0,
+          "invalid_barriers": 0,
+          "over_ten_percent_indicative_size": [],
+          "gaps": []
+        },
+        "mc": null,
+        "mfe_null": null,
+        "without_best": null,
+        "intents": 5,
+        "contributions": {
+          "TREND_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "TREND_SELL": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_BUY": {
+            "trades": 0,
+            "net": 0.0
+          },
+          "SIDEWAY_SELL": {
+            "trades": 0,
+            "net": 0.0
+          }
+        },
+        "pass": false
+      },
+      "spread_persistence": {
+        "intents": 5,
+        "found_within_30s": 4,
+        "found_rate": 0.8,
+        "persist_500ms": 0,
+        "persist_500ms_rate": 0.0,
+        "persist_1000ms": 0,
+        "persist_1000ms_rate": 0.0,
+        "persist_2000ms": 0,
+        "persist_2000ms_rate": 0.0,
+        "persist_5000ms": 1,
+        "persist_5000ms_rate": 0.25,
+        "continuous_1000ms": 0,
+        "continuous_1000ms_rate": 0.0
+      },
+      "pass_all_modes": false
+    }
+  },
+  "total_missed_exits": 0,
+  "checked_paths": 404,
+  "diagnostic_pass": false
+}

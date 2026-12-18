@@ -1,0 +1,24 @@
+{
+  "id": "phase13-v1",
+  "purpose": "Out-of-sample confirmation of the Ichimoku H4 TK-cross + Kijun-exit rule found on 2018-2026; test years were never used.",
+  "rule": "Rule found in a 2018-2026 scan (scratchpad ichi.py, Phase 12 follow-up), frozen here unchanged:\nIchimoku 9/26/52 on H4; Tenkan crosses Kijun while the close is on the same side of the cloud (cloud at t from t-26);\nenter next bar open; SL 2 ATR(14); exit at the close of the first bar that closes back through Kijun; max 300 bars.\nResearch only. Nothing here touches the EA, the bridge, VETO or any order path.\n",
+  "data": "Public XAUUSD 1h file https://huggingface.co/datasets/ZombitX64/xauusd-gold-price-historical-data-2004-2025/resolve/main/XAU_1h_data.jsonl (Kaggle origin, broker clock NY+7 converted to UTC, checked against own 2018-2025 data); resampled to H4 (UTC); T-bill from Yahoo ^IRX for swap",
+  "test_years": [
+    2004,
+    2017
+  ],
+  "costs": {
+    "round_trip_usd_per_oz": 0.47000000000000003,
+    "swap": "long pays T-bill + 2.5%/yr, short pays 2.5%/yr on notional, ACT/360",
+    "stress": "2x cost and 2x swap"
+  },
+  "gates": "On 2004-2017 only: mean R > 0 in base, after swap and stress; base mean R beats random-side null P95 (500 sims); >=60% of years positive after swap; short side mean R >= 0; every year max DD <= 5% at 0.25% risk per trade; still positive without the 5 best trades. All must pass. No promotion or EA change either way.",
+  "code": {
+    "phase13.py": "60287f6d9abd0f87bc9b720551c571088c7cc4450f62a756f1230574063a3fbe",
+    "phase10_sim.py": "37249e21768f93409ddfaf3b1fc53eec0565f4aac921903133b1140071d524e1",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "hf_XAU_1h_data.jsonl": "8298d5e8529118b4d03b24519868900b3c2a50c6cb0891bbeeacd71d86158f3e",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4"
+  }
+}

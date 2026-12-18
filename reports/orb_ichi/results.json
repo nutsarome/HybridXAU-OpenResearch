@@ -1,0 +1,270 @@
+{
+  "hashes": {
+    "src/research/orb_ichi_run.py": "982f4d3436bae76dcd73cf1c25bc876989d96bf0d6deb0b1224057dd4667ea70",
+    "reports/orb_ichi/protocol.json": "b9c629ba6168d5815e84a69d94eb6f2795e1d971ebaa5e5caaa733dc42eab10b",
+    "runtime/research/phase8/verified/meta.json": "86db1b74bc0fb0254a82f12892f51baa985f7fa72df2993809ecf4c900162431",
+    "runtime/research/events.csv": "bfc89e2721deda8cf65ad2c307544853856a610eb649e33d5250096b792f7bd1",
+    "runtime/research/XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "src/ml/market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "runtime/research/phase8/tree-2025.json": "5b9665b47ee6e51ccaeff28ed428babbcc59dbdca077fc07b49ca8bd2e24558c",
+    "runtime/research/phase8/tree-2026.json": "945162d020b7dfc254ccb6ae23eb90d9bf9d84d17a65a4a6c276ecc6946478e3",
+    "src/research/orb_ichi.py": "2bfca0aae89cea856e4c136dfa294ea6471d7e4b84a9c0a0411e3851d4516777",
+    "src/research/orb_ichi_data.py": "03327df6d70f6df65309b6e203380862f3d3946bce23f04899db4bd771d73f78",
+    "src/research/day_trader.py": "b28ddc00b799a2d378e1853a28be1c7f3be4f4f58510c8ab419669a6552a036a",
+    "src/research/phase13.py": "60287f6d9abd0f87bc9b720551c571088c7cc4450f62a756f1230574063a3fbe",
+    "src/research/phase6_signal.py": "4f165069cbd8261facaeaf3bab6bce001a9a8bf4a485644e3ee446a4da3c2744",
+    "src/research/phase8_source.py": "203d66e29f54472b600caf902afae23b3c9df76a383a6bf0def1eec025ae0117",
+    "src/research/phase8_data.py": "a0b93a9659cff68a5ce79093a530cd0c93c9fc61eda05e0f1e092eb410f1ef29",
+    "src/research/phase9_calendar.py": "d6b1206341d0bc79054a4591e50bae93c810d133cad4416a09b7e8218b707f66",
+    "src/research/simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "src/research/train.py": "3eb280ff3707e00dd0d2c4a1630dcb92f5122c81b7f41b45fbd7bfceb72c7cc8"
+  },
+  "ticks": {
+    "XAUUSD_2025_w26.csv.gz": "7a58dfc5978745ce5d3094322f21cfa91e257070",
+    "XAUUSD_2025_w27.csv.gz": "b838bf8624176bf71f7afa36e48cd6b4f93bf127",
+    "XAUUSD_2025_w28.csv.gz": "55b305fcbbc0cb321883b8aad42d80e7bef4ed63",
+    "XAUUSD_2025_w29.csv.gz": "287b65926e1d0de66c6d56b40c7044cc75307c34",
+    "XAUUSD_2025_w30.csv.gz": "a303a3f2f05a8a999caa25e5d3583bbf66ddc85c",
+    "XAUUSD_2025_w31.csv.gz": "3fd5bf0798ae50eb00bbd0b700c139319fc2c5d2",
+    "XAUUSD_2025_w32.csv.gz": "258005cf2587253c4a04c80ee90eea748daece39",
+    "XAUUSD_2025_w33.csv.gz": "5beda9b711293f1898d9854f960eb460a96cb199",
+    "XAUUSD_2025_w34.csv.gz": "176a2297a18824e383f06b1d8cf6c88a4e3f9f62",
+    "XAUUSD_2025_w35.csv.gz": "576924a9f2dee393a4ab2e71b2d94a34542ffe37",
+    "XAUUSD_2025_w36.csv.gz": "f43b2aed7003786f85cca47d203940715dc45399",
+    "XAUUSD_2025_w37.csv.gz": "685a8e6ab12a609baecc98ef7294256ad782048b",
+    "XAUUSD_2025_w38.csv.gz": "cccb1a261170d3b8a4b045b8b5cc56edcd59b761",
+    "XAUUSD_2025_w39.csv.gz": "d1b9a415b20fea28613d232d05fa95393b06f0a4",
+    "XAUUSD_2025_w40.csv.gz": "2f3bf4fcfa1a2ca6119193eed084a585f68ed849",
+    "XAUUSD_2025_w41.csv.gz": "402e3e831e57ad22112012a97c24df33eff5851c",
+    "XAUUSD_2025_w42.csv.gz": "d1b920479434f10a22cec5a23de720cdecc80ca1",
+    "XAUUSD_2025_w43.csv.gz": "b10679ac2289e05ac872c5e2f249be54756e4cb5",
+    "XAUUSD_2025_w44.csv.gz": "5539c158f2b6ff9414ef1720e9182f1f50d9424c",
+    "XAUUSD_2025_w45.csv.gz": "27c222bfefeaa1e89f800ec813d0706fa72c1d1e",
+    "XAUUSD_2025_w46.csv.gz": "2232f7f9154390bd88026fd27eb19d3d186793c4",
+    "XAUUSD_2025_w47.csv.gz": "4a1c5e0f2ddf9579329a4dd3ec82fe4cc4ead0c7",
+    "XAUUSD_2025_w48.csv.gz": "817350b37349ca8529060c2954c5d0cf203c7fbf",
+    "XAUUSD_2026_w48.csv.gz": "e6b239066d23c011956a7685726186a049f07c7f",
+    "XAUUSD_2026_w49.csv.gz": "bf6e16b40fa736ad0ed403fb6ce1fc97400e08d6"
+  },
+  "periods": {
+    "orb_unseen": {
+      "folds": [
+        {
+          "start": "2025-07-01",
+          "end_exclusive": "2025-09-01",
+          "last_training_label": "2025-06-30T19:45:00+00:00",
+          "training": 11107
+        },
+        {
+          "start": "2025-09-01",
+          "end_exclusive": "2025-11-01",
+          "last_training_label": "2025-08-29T21:00:00+00:00",
+          "training": 11292
+        },
+        {
+          "start": "2025-11-01",
+          "end_exclusive": "2026-01-01",
+          "last_training_label": "2025-10-31T19:45:00+00:00",
+          "training": 11558
+        },
+        {
+          "start": "2026-01-01",
+          "end_exclusive": "2026-03-01",
+          "last_training_label": "2025-12-31T19:45:00+00:00",
+          "training": 11448
+        },
+        {
+          "start": "2026-03-01",
+          "end_exclusive": "2026-05-01",
+          "last_training_label": "2026-02-27T22:00:00+00:00",
+          "training": 11189
+        },
+        {
+          "start": "2026-05-01",
+          "end_exclusive": "2026-06-01",
+          "last_training_label": "2026-04-30T19:45:00+00:00",
+          "training": 11025
+        }
+      ],
+      "audit": [
+        {
+          "cut": "2025-11-01",
+          "rows": 87,
+          "truncation_diff": 0,
+          "corruption_diff": 0
+        },
+        {
+          "cut": "2026-03-01",
+          "rows": 167,
+          "truncation_diff": 0,
+          "corruption_diff": 0
+        }
+      ],
+      "sessions": 230,
+      "ticks": 80062876,
+      "first_bar": "2025-07-01T00:00:00+00:00",
+      "last_bar": "2026-05-31T23:55:00+00:00",
+      "arms": {
+        "sell": {
+          "n": 26,
+          "net": 155.16287173406894,
+          "stress": 134.98137173406965,
+          "groups": {
+            "Trend": {
+              "n": 6,
+              "net": 60.48513063216807,
+              "stress": 55.41413063216825
+            },
+            "Sideway": {
+              "n": 20,
+              "net": 94.67774110190086,
+              "stress": 79.56724110190139
+            }
+          },
+          "mean_r": 0.24662740385655574,
+          "weekly_p05": -0.1266876194244286,
+          "dd": 0.9289098529897455,
+          "daily_dd": 0.42967289389902463,
+          "flagged": [
+            "2026-05-13"
+          ],
+          "passed": false,
+          "outcomes": {
+            "expired": 32,
+            "filled": 26,
+            "below_min_lot": 11
+          },
+          "exits": {
+            "time": 13,
+            "stop": 8,
+            "target": 5
+          },
+          "enough_data": false
+        },
+        "hybrid": {
+          "n": 3,
+          "net": 35.188130632169795,
+          "stress": 33.40913063216952,
+          "groups": {
+            "Trend": {
+              "n": 1,
+              "net": 46.415130632170694,
+              "stress": 45.711630632170525
+            },
+            "Sideway": {
+              "n": 2,
+              "net": -11.2270000000009,
+              "stress": -12.302500000001
+            }
+          },
+          "mean_r": 0.3849956443199954,
+          "weekly_p05": -0.6110271125586454,
+          "dd": 0.3483327954384108,
+          "daily_dd": 0.3483327954384108,
+          "flagged": [],
+          "passed": false,
+          "outcomes": {
+            "no_h4_short": 65,
+            "filled": 3,
+            "below_min_lot": 1
+          },
+          "exits": {
+            "stop": 1,
+            "target": 1,
+            "time": 1
+          },
+          "enough_data": false
+        }
+      },
+      "statuses": {
+        "up_first": 123,
+        "countertrend": 20,
+        "ready": 69,
+        "regime": 7,
+        "no_break_or_gap": 11
+      }
+    },
+    "new_dates": {
+      "folds": [
+        {
+          "start": "2026-12-01",
+          "end_exclusive": "2026-12-05",
+          "last_training_label": "2026-11-30T19:45:00+00:00",
+          "training": 11451
+        }
+      ],
+      "audit": [
+        {
+          "cut": "2026-12-03",
+          "rows": 2,
+          "truncation_diff": 0,
+          "corruption_diff": 0
+        }
+      ],
+      "sessions": 4,
+      "ticks": 2237444,
+      "first_bar": "2026-12-01T00:00:00+00:00",
+      "last_bar": "2026-12-04T21:55:00+00:00",
+      "arms": {
+        "sell": {
+          "n": 0,
+          "net": 0,
+          "stress": 0,
+          "groups": {
+            "Trend": {
+              "n": 0,
+              "net": 0,
+              "stress": 0
+            },
+            "Sideway": {
+              "n": 0,
+              "net": 0,
+              "stress": 0
+            }
+          },
+          "mean_r": null,
+          "weekly_p05": null,
+          "dd": 0,
+          "daily_dd": 0,
+          "flagged": [],
+          "passed": false,
+          "outcomes": {},
+          "exits": {},
+          "enough_data": false
+        },
+        "hybrid": {
+          "n": 0,
+          "net": 0,
+          "stress": 0,
+          "groups": {
+            "Trend": {
+              "n": 0,
+              "net": 0,
+              "stress": 0
+            },
+            "Sideway": {
+              "n": 0,
+              "net": 0,
+              "stress": 0
+            }
+          },
+          "mean_r": null,
+          "weekly_p05": null,
+          "dd": 0,
+          "daily_dd": 0,
+          "flagged": [],
+          "passed": false,
+          "outcomes": {},
+          "exits": {},
+          "enough_data": false
+        }
+      },
+      "statuses": {
+        "up_first": 2,
+        "no_break_or_gap": 1,
+        "countertrend": 1
+      }
+    }
+  },
+  "passed": false
+}

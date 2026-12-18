@@ -1,0 +1,20 @@
+diff --git a/tests/test_entry.py b/tests/test_entry.py
+index 7fd1413..84e515f 100644
+--- a/tests/test_entry.py
++++ b/tests/test_entry.py
+@@ -17,6 +17,7 @@ import os
+ import shutil
+ import tempfile
+ import unittest
++from unittest.mock import patch
+ import urllib.error
+ from contextlib import redirect_stdout, redirect_stderr
+ 
+@@ -348,6 +349,7 @@ class Network(unittest.TestCase):
+         self.assertEqual(self.sleeps, [])
+         self.assertIn("query1", self.calls[1])
+ 
++    @patch.object(entry, "utc_now", lambda: datetime.datetime(2026, 10, 19, 14, 15))
+     def test_still_busy_is_one_plain_error(self):
+         self.answers(429, 429, 429, 429)
+         code, out, err = run(["check", "TSLA", "--now", "2026-10-19 10:15"])

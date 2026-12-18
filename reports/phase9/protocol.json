@@ -1,0 +1,83 @@
+{
+  "id": "phase9a-v1-diagnostic",
+  "sample_status": "Diagnostic study on previously inspected 2026 Jun-Nov tick data; fresh 2-month holdout not yet available (GitHub 2026 reaches w49 only).",
+  "calendar": {
+    "provider": "pandas_market_calendars",
+    "name": "CMEGlobex_Gold",
+    "max_hold_hours": 4,
+    "close_buffer_minutes": 30,
+    "daily_cutoff_utc": "16:00"
+  },
+  "months_train": 6,
+  "months_test": 2,
+  "embargo_hours": 4,
+  "cpcv": {
+    "groups": 6,
+    "test_groups": 2,
+    "splits": 15,
+    "purge_embargo_hours": 4
+  },
+  "oos": [
+    "2026-06-01T00:00:00Z",
+    "2026-10-01T00:00:00Z"
+  ],
+  "holdout": [
+    "2026-10-01T00:00:00Z",
+    "2026-12-01T00:00:00Z"
+  ],
+  "arms": [
+    "fixed_4book",
+    "adaptive_meta",
+    "vol_expansion"
+  ],
+  "modes": [
+    "base",
+    "stress",
+    "delay"
+  ],
+  "books": [
+    "TREND_BUY",
+    "TREND_SELL",
+    "SIDEWAY_BUY",
+    "SIDEWAY_SELL"
+  ],
+  "cost": {
+    "spread": 0.3,
+    "slip": 0.05,
+    "commission": 7.0,
+    "contract": 100.0,
+    "lot_cap": 0.1,
+    "risk": 0.0025,
+    "dd_limit": 2.0,
+    "min_confidence": 0.6
+  },
+  "point": 0.01,
+  "spread_limit_points": 40,
+  "gates": "No missed same-day exits, no gaps > 60s, no flagged fills; portfolio positive net + Sharpe, <=5% max DD, <=2% daily DD across base, stress, delay; must beat random-walk/null audit. Diagnostic only \u2014 no promotion or EA changes.",
+  "providers": {
+    "public": {
+      "2025": "6d70a6ebb132080b6adaedbc2a1d6f5d2f9771d1",
+      "2026": "6bef3b5f8f0860eaa41bc5f8a2b88a3ad2b1182c"
+    },
+    "IUX": "unverified; run IUXDemoCosts.mq5 on IUX Demo USD with Algo Trading OFF"
+  },
+  "code": {
+    "phase9.py": "90a881f528dfef3a81239f6b7e6626eedb2f5ef8443b17422288d121a0773c79",
+    "events.csv": "bfc89e2721deda8cf65ad2c307544853856a610eb649e33d5250096b792f7bd1",
+    "XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "phase6_signal.py": "4f165069cbd8261facaeaf3bab6bce001a9a8bf4a485644e3ee446a4da3c2744",
+    "phase6_sim.py": "57b362004377f883ab4ac8c9da3c37cb89481186e908cc6985e82007477d5171",
+    "phase7_model.py": "5a0a0603a4cdc5121635d3bd030065c5ce5e2e16e69741ab9cf961a734e1be45",
+    "phase8_data.py": "a0b93a9659cff68a5ce79093a530cd0c93c9fc61eda05e0f1e092eb410f1ef29",
+    "phase8_source.py": "203d66e29f54472b600caf902afae23b3c9df76a383a6bf0def1eec025ae0117",
+    "phase8_model.py": "55eee93eb6cf527773d51e2f9178593f33528d27318621f5da1d31ff804d094f",
+    "phase8_sim.py": "b936475c7a41d3015c1a2810a4b1c007aa013ee3d810032b997cd0832248ecfb",
+    "phase8_audit.py": "911f6fe36cd987884899fe7fa16de5aba844752761a4de1a54622dfb4b7b4653",
+    "phase9_calendar.py": "d6b1206341d0bc79054a4591e50bae93c810d133cad4416a09b7e8218b707f66",
+    "phase9_model.py": "185cab987afe7d9bddb668072e3ad01931282bf1ccb8e4a0058fe0366ab52ce3",
+    "phase9_sim.py": "08d08417dc523b5c36c2a7359d519500d8a181d9d6297bc4510746eefdc98996",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "train.py": "3eb280ff3707e00dd0d2c4a1630dcb92f5122c81b7f41b45fbd7bfceb72c7cc8"
+  }
+}

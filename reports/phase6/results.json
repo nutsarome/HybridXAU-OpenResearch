@@ -1,0 +1,672 @@
+{
+  "source": "https://huggingface.co/datasets/CarlosSilva1/xauusd-ticks/tree/d14fc64dc3b0452732e60662d94b500a6bb3d534",
+  "ticks": 56208511,
+  "bars": 23733,
+  "features": [
+    "M15_adx",
+    "M15_atr_ratio",
+    "M15_hurst",
+    "M15_ema_gap",
+    "M15_vwap_gap",
+    "M15_momentum",
+    "M15_ret",
+    "H1_adx",
+    "H1_atr_ratio",
+    "H1_hurst",
+    "H1_ema_gap",
+    "H1_vwap_gap",
+    "H1_momentum",
+    "H1_ret",
+    "H4_adx",
+    "H4_atr_ratio",
+    "H4_hurst",
+    "H4_ema_gap",
+    "H4_vwap_gap",
+    "H4_momentum",
+    "H4_ret",
+    "D1_adx",
+    "D1_atr_ratio",
+    "D1_hurst",
+    "D1_ema_gap",
+    "D1_vwap_gap",
+    "D1_momentum",
+    "D1_ret",
+    "asia",
+    "london",
+    "new_york",
+    "h1_slope",
+    "efficiency",
+    "range_pos",
+    "volatility"
+  ],
+  "choices": {
+    "TREND": "Cost-aware daily pullback",
+    "SIDEWAY": "Cost-aware daily pullback"
+  },
+  "development_pass": false,
+  "folds": [
+    {
+      "train": "2023-07-01T00:00:00Z",
+      "last_label": "2023-12-29T22:00:00Z",
+      "test": "2024-01-01T00:00:00Z",
+      "stop": "2024-03-01T00:00:00Z",
+      "training": 11284,
+      "bars": 3939,
+      "accuracy": 0.927470775770457,
+      "persistence": 0.9040913921360255
+    },
+    {
+      "train": "2023-09-01T00:00:00Z",
+      "last_label": "2024-02-29T19:45:00Z",
+      "test": "2024-03-01T00:00:00Z",
+      "stop": "2024-05-01T00:00:00Z",
+      "training": 11170,
+      "bars": 3868,
+      "accuracy": 0.9310064935064936,
+      "persistence": 0.9218073593073594
+    },
+    {
+      "train": "2023-11-01T00:00:00Z",
+      "last_label": "2024-04-30T19:45:00Z",
+      "test": "2024-05-01T00:00:00Z",
+      "stop": "2024-07-01T00:00:00Z",
+      "training": 11103,
+      "bars": 3936,
+      "accuracy": 0.9332446808510638,
+      "persistence": 0.9082446808510638
+    },
+    {
+      "train": "2024-01-01T00:00:00Z",
+      "last_label": "2024-06-28T21:00:00Z",
+      "test": "2024-07-01T00:00:00Z",
+      "stop": "2024-09-01T00:00:00Z",
+      "training": 11224,
+      "bars": 4123,
+      "accuracy": 0.9355820441288359,
+      "persistence": 0.9140248541719503
+    },
+    {
+      "train": "2024-03-01T00:00:00Z",
+      "last_label": "2024-08-30T21:00:00Z",
+      "test": "2024-09-01T00:00:00Z",
+      "stop": "2024-11-01T00:00:00Z",
+      "training": 11407,
+      "bars": 4042,
+      "accuracy": 0.9393468118195957,
+      "persistence": 0.9230171073094868
+    },
+    {
+      "train": "2024-05-01T00:00:00Z",
+      "last_label": "2024-10-31T19:45:00Z",
+      "test": "2024-11-01T00:00:00Z",
+      "stop": "2025-01-01T00:00:00Z",
+      "training": 11557,
+      "bars": 3825,
+      "accuracy": 0.9286300246103364,
+      "persistence": 0.9239814055236533
+    }
+  ],
+  "protocol_sha256": "b7fd66f41fd17c509162e1c18c52023dd23da5a30f364e499337334504ca81af",
+  "runner_sha256": "5dd463d03045f53eb33906af41cc90f1614e774c9a88098d4d87f433ed7f48d1",
+  "broker_verified": false,
+  "promoted": false,
+  "oos": {
+    "base": {
+      "portfolio": {
+        "trades": 236,
+        "net_pnl": -20.938161943154483,
+        "sharpe": -0.053492224662442245,
+        "profit_factor": 0.989154925725877,
+        "win_rate": 0.4279661016949153,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 4.933271859220813,
+        "day_dd_pct": 1.1163322180821822,
+        "rejections": {
+          "spread": 175,
+          "stale": 0,
+          "size": 0,
+          "news": 6,
+          "dd": 0
+        },
+        "gross": 425.38850000000707,
+        "spread_cost": 293.0605000000163,
+        "slippage": 79.0,
+        "commission": 55.300000000000004,
+        "additional_stress": 0.0,
+        "limit_cap": 18.96616194314513,
+        "block95_usd": [
+          -590.5786938405064,
+          549.7384623113506
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-01-01": -38.009000000000064,
+          "2024-03-01": 55.94911913978409,
+          "2024-05-01": -242.1645050637996,
+          "2024-07-01": -15.594422517358417,
+          "2024-09-01": 218.8806464982195
+        },
+        "contributions": {
+          "TREND": {
+            "trades": 108,
+            "net_pnl": -28.30831086099405,
+            "sharpe": -0.10865345118808963,
+            "profit_factor": 0.9683701076206876,
+            "win_rate": 0.37962962962962965,
+            "gaps_over_60s": 0,
+            "gross": 183.2349999999958,
+            "spread_cost": 137.64500000001283,
+            "slippage": 36.800000000000004,
+            "commission": 25.76,
+            "additional_stress": 0.0,
+            "limit_cap": 11.338310860976998
+          },
+          "SIDEWAY": {
+            "trades": 128,
+            "net_pnl": 7.370148917839543,
+            "sharpe": 0.04834103562056117,
+            "profit_factor": 1.0071162757794085,
+            "win_rate": 0.46875,
+            "gaps_over_60s": 0,
+            "gross": 242.15350000001126,
+            "spread_cost": 155.41550000000348,
+            "slippage": 42.2,
+            "commission": 29.540000000000003,
+            "additional_stress": 0.0,
+            "limit_cap": 7.627851082168133
+          }
+        }
+      },
+      "TREND": {
+        "trades": 108,
+        "net_pnl": -19.630937126938942,
+        "sharpe": -0.069890155145811,
+        "profit_factor": 0.9784635146492265,
+        "win_rate": 0.37962962962962965,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 2.736017218193646,
+        "day_dd_pct": 1.160380808379849,
+        "rejections": {
+          "spread": 79,
+          "stale": 0,
+          "size": 0,
+          "news": 3,
+          "dd": 0
+        },
+        "gross": 196.85649999999555,
+        "spread_cost": 141.00450000001354,
+        "slippage": 37.7,
+        "commission": 26.39,
+        "additional_stress": 0.0,
+        "limit_cap": 11.392937126920945,
+        "block95_usd": [
+          -403.8398339768291,
+          346.79449299553704
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-01-01": 9.699000000000332,
+          "2024-03-01": 148.3037374721554,
+          "2024-05-01": -173.97913132973704,
+          "2024-07-01": -5.814659468492529,
+          "2024-09-01": 2.160116199134862
+        }
+      },
+      "SIDEWAY": {
+        "trades": 128,
+        "net_pnl": 4.167148917839626,
+        "sharpe": 0.031223732241205,
+        "profit_factor": 1.0040112014286944,
+        "win_rate": 0.46875,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 3.076413883374648,
+        "day_dd_pct": 0.8328357826402133,
+        "rejections": {
+          "spread": 96,
+          "stale": 0,
+          "size": 0,
+          "news": 3,
+          "dd": 0
+        },
+        "gross": 239.09250000001066,
+        "spread_cost": 155.55750000000307,
+        "slippage": 42.2,
+        "commission": 29.540000000000003,
+        "additional_stress": 0.0,
+        "limit_cap": 7.627851082167908,
+        "block95_usd": [
+          -358.4238416041784,
+          362.2701530488775
+        ],
+        "pass": true,
+        "fold_net": {
+          "2024-01-01": -47.708000000000396,
+          "2024-03-01": -87.44061833237124,
+          "2024-05-01": -68.48100000000625,
+          "2024-07-01": -8.923763048867123,
+          "2024-09-01": 216.72053029908463
+        }
+      }
+    },
+    "stress": {
+      "portfolio": {
+        "trades": 236,
+        "net_pnl": -372.3620816509102,
+        "sharpe": -1.2638692406520224,
+        "profit_factor": 0.813228621540095,
+        "win_rate": 0.4025423728813559,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 5.7428018006927815,
+        "day_dd_pct": 1.218553057633177,
+        "rejections": {
+          "spread": 175,
+          "stale": 0,
+          "size": 0,
+          "news": 6,
+          "dd": 0
+        },
+        "gross": 382.1950000000063,
+        "spread_cost": 270.5140000000157,
+        "slippage": 72.9,
+        "commission": 51.03,
+        "additional_stress": 343.4140000000157,
+        "limit_cap": 16.69908165088514,
+        "block95_usd": [
+          -916.8488672468732,
+          146.46053450275608
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-01-01": -44.666499999999296,
+          "2024-03-01": -27.098579332885294,
+          "2024-05-01": -283.92700506380305,
+          "2024-07-01": -102.17365221216309,
+          "2024-09-01": 85.50365495794055
+        },
+        "contributions": {
+          "TREND": {
+            "trades": 108,
+            "net_pnl": -208.7470459491746,
+            "sharpe": -0.9295319249962334,
+            "profit_factor": 0.7751239437956463,
+            "win_rate": 0.3333333333333333,
+            "gaps_over_60s": 0,
+            "gross": 143.60199999999463,
+            "spread_cost": 126.02700000001198,
+            "slippage": 33.7,
+            "commission": 23.59,
+            "additional_stress": 159.72700000001197,
+            "limit_cap": 9.305045949145297
+          },
+          "SIDEWAY": {
+            "trades": 128,
+            "net_pnl": -163.61503570173565,
+            "sharpe": -0.8986419727238124,
+            "profit_factor": 0.8464288982786111,
+            "win_rate": 0.4609375,
+            "gaps_over_60s": 0,
+            "gross": 238.59300000001167,
+            "spread_cost": 144.48700000000372,
+            "slippage": 39.2,
+            "commission": 27.44,
+            "additional_stress": 183.6870000000037,
+            "limit_cap": 7.3940357017398455
+          }
+        }
+      },
+      "TREND": {
+        "trades": 108,
+        "net_pnl": -215.65804594917756,
+        "sharpe": -0.9556173536054001,
+        "profit_factor": 0.7730448053255339,
+        "win_rate": 0.3333333333333333,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 3.8015226354971263,
+        "day_dd_pct": 1.1944274275220415,
+        "rejections": {
+          "spread": 79,
+          "stale": 0,
+          "size": 0,
+          "news": 3,
+          "dd": 0
+        },
+        "gross": 143.93099999999572,
+        "spread_cost": 128.7020000000124,
+        "slippage": 34.400000000000006,
+        "commission": 24.080000000000002,
+        "additional_stress": 163.1020000000124,
+        "limit_cap": 9.305045949148532,
+        "block95_usd": [
+          -597.8928674032059,
+          131.38117136591876
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-01-01": 8.323500000000525,
+          "2024-03-01": 95.02603899948579,
+          "2024-05-01": -207.6100050637951,
+          "2024-07-01": -65.80024460137797,
+          "2024-09-01": -45.59733528349075
+        }
+      },
+      "SIDEWAY": {
+        "trades": 128,
+        "net_pnl": -168.61573599983325,
+        "sharpe": -0.9177355224113231,
+        "profit_factor": 0.8429651887433317,
+        "win_rate": 0.4609375,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 3.8484363900599594,
+        "day_dd_pct": 0.8534136643017809,
+        "rejections": {
+          "spread": 96,
+          "stale": 0,
+          "size": 0,
+          "news": 3,
+          "dd": 0
+        },
+        "gross": 236.66750000001184,
+        "spread_cost": 145.55850000000373,
+        "slippage": 39.5,
+        "commission": 27.650000000000002,
+        "additional_stress": 185.05850000000373,
+        "limit_cap": 7.516235999837628,
+        "block95_usd": [
+          -532.9710567853737,
+          169.73573787504907
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-01-01": -52.98999999999982,
+          "2024-03-01": -133.36999465703516,
+          "2024-05-01": -76.31700000000794,
+          "2024-07-01": -48.601284438927664,
+          "2024-09-01": 142.6625430961373
+        }
+      }
+    }
+  },
+  "holdout": {
+    "base": {
+      "portfolio": {
+        "trades": 14,
+        "net_pnl": 37.40831827165196,
+        "sharpe": 1.05229099354672,
+        "profit_factor": 1.3240723393136171,
+        "win_rate": 0.42857142857142855,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.7961878259010288,
+        "day_dd_pct": 0.40029267662889956,
+        "rejections": {
+          "spread": 42,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 62.14749999999731,
+        "spread_cost": 16.14349999999945,
+        "slippage": 4.300000000000001,
+        "commission": 3.0100000000000002,
+        "additional_stress": 0.0,
+        "limit_cap": 1.285681728345896,
+        "block95_usd": [
+          -67.01939770580721,
+          157.6350579237155
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": 37.40831827165196
+        },
+        "contributions": {
+          "TREND": {
+            "trades": 8,
+            "net_pnl": -2.3934843207256264,
+            "sharpe": -0.07120010668342527,
+            "profit_factor": 0.9729568128632466,
+            "win_rate": 0.375,
+            "gaps_over_60s": 0,
+            "gross": 10.713499999997566,
+            "spread_cost": 8.503499999998894,
+            "slippage": 2.3000000000000003,
+            "commission": 1.61,
+            "additional_stress": 0.0,
+            "limit_cap": 0.6934843207242949
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net_pnl": 39.801802592377584,
+            "sharpe": 2.1285287955143146,
+            "profit_factor": 2.4781921782802248,
+            "win_rate": 0.5,
+            "gaps_over_60s": 0,
+            "gross": 51.43399999999974,
+            "spread_cost": 7.640000000000555,
+            "slippage": 2.0,
+            "commission": 1.4000000000000001,
+            "additional_stress": 0.0,
+            "limit_cap": 0.592197407621601
+          }
+        }
+      },
+      "TREND": {
+        "trades": 8,
+        "net_pnl": -2.3934843207256264,
+        "sharpe": -0.07120010668342527,
+        "profit_factor": 0.9729568128632466,
+        "win_rate": 0.375,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.4340322854406031,
+        "day_dd_pct": 0.40024000000001253,
+        "rejections": {
+          "spread": 23,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 10.713499999997566,
+        "spread_cost": 8.503499999998894,
+        "slippage": 2.3000000000000003,
+        "commission": 1.61,
+        "additional_stress": 0.0,
+        "limit_cap": 0.6934843207242949,
+        "block95_usd": [
+          -86.66400000000786,
+          82.17554703782878
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": -2.3934843207256264
+        }
+      },
+      "SIDEWAY": {
+        "trades": 6,
+        "net_pnl": 39.801802592377584,
+        "sharpe": 2.1285287955143146,
+        "profit_factor": 2.4781921782802248,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.5494000822522678,
+        "day_dd_pct": 0.39748625765211687,
+        "rejections": {
+          "spread": 19,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 51.43399999999974,
+        "spread_cost": 7.640000000000555,
+        "slippage": 2.0,
+        "commission": 1.4000000000000001,
+        "additional_stress": 0.0,
+        "limit_cap": 0.592197407621601,
+        "block95_usd": [
+          -3.947858551696015,
+          123.35326632882877
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": 39.801802592377584
+        }
+      }
+    },
+    "stress": {
+      "portfolio": {
+        "trades": 14,
+        "net_pnl": 10.006245762985326,
+        "sharpe": 0.3473755857833694,
+        "profit_factor": 1.0838690260752402,
+        "win_rate": 0.42857142857142855,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.8474559342983111,
+        "day_dd_pct": 0.43893328713310126,
+        "rejections": {
+          "spread": 42,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 52.09399999999823,
+        "spread_cost": 15.079999999999472,
+        "slippage": 4.0,
+        "commission": 2.8000000000000003,
+        "additional_stress": 19.079999999999472,
+        "limit_cap": 1.127754237013967,
+        "block95_usd": [
+          -69.99040570113121,
+          96.35167075381227
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": 10.006245762985326
+        },
+        "contributions": {
+          "TREND": {
+            "trades": 8,
+            "net_pnl": -15.924787456580201,
+            "sharpe": -0.6177360143631446,
+            "profit_factor": 0.8207717613944593,
+            "win_rate": 0.375,
+            "gaps_over_60s": 0,
+            "gross": 5.919999999998254,
+            "spread_cost": 7.809999999999036,
+            "slippage": 2.1,
+            "commission": 1.47,
+            "additional_stress": 9.909999999999036,
+            "limit_cap": 0.5547874565803816
+          },
+          "SIDEWAY": {
+            "trades": 6,
+            "net_pnl": 25.931033219565528,
+            "sharpe": 1.8030453662113035,
+            "profit_factor": 1.851426097306381,
+            "win_rate": 0.5,
+            "gaps_over_60s": 0,
+            "gross": 46.17399999999998,
+            "spread_cost": 7.270000000000437,
+            "slippage": 1.9000000000000001,
+            "commission": 1.33,
+            "additional_stress": 9.170000000000437,
+            "limit_cap": 0.5729667804335854
+          }
+        }
+      },
+      "TREND": {
+        "trades": 8,
+        "net_pnl": -15.924787456580201,
+        "sharpe": -0.6177360143631446,
+        "profit_factor": 0.8207717613944593,
+        "win_rate": 0.375,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.438705000000009,
+        "day_dd_pct": 0.438705000000009,
+        "rejections": {
+          "spread": 23,
+          "stale": 0,
+          "size": 0,
+          "news": 1,
+          "dd": 0
+        },
+        "gross": 5.919999999998254,
+        "spread_cost": 7.809999999999036,
+        "slippage": 2.1,
+        "commission": 1.47,
+        "additional_stress": 9.909999999999036,
+        "limit_cap": 0.5547874565803816,
+        "block95_usd": [
+          -77.07471968642041,
+          46.6969250868445
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": -15.924787456580201
+        }
+      },
+      "SIDEWAY": {
+        "trades": 6,
+        "net_pnl": 25.931033219565528,
+        "sharpe": 1.8030453662113035,
+        "profit_factor": 1.851426097306381,
+        "win_rate": 0.5,
+        "gaps_over_60s": 0,
+        "max_dd_pct": 0.5530103215566949,
+        "day_dd_pct": 0.41032369444512384,
+        "rejections": {
+          "spread": 19,
+          "stale": 0,
+          "size": 0,
+          "news": 0,
+          "dd": 0
+        },
+        "gross": 46.17399999999998,
+        "spread_cost": 7.270000000000437,
+        "slippage": 1.9000000000000001,
+        "commission": 1.33,
+        "additional_stress": 9.170000000000437,
+        "limit_cap": 0.5729667804335854,
+        "block95_usd": [
+          -15.602858551694752,
+          93.39595821039134
+        ],
+        "pass": false,
+        "fold_net": {
+          "2024-11-01": 25.931033219565528
+        }
+      }
+    }
+  },
+  "causality": [
+    {
+      "cut": "2024-02-15T13:15:00Z",
+      "bars": 2991,
+      "truncated": true,
+      "corrupted": true
+    },
+    {
+      "cut": "2024-06-15T13:15:00Z",
+      "bars": 3019,
+      "truncated": true,
+      "corrupted": true
+    },
+    {
+      "cut": "2024-12-15T13:15:00Z",
+      "bars": 2826,
+      "truncated": true,
+      "corrupted": true
+    }
+  ],
+  "research_pass": false,
+  "artifacts": {
+    "trades.csv": "bb3f11af30927cd733fda9ccb6c19c6cb3066119a9c221ca8a0575717bb8a5b5",
+    "daily.csv": "2014d14f84c4c7fc91cfd48295b35f628726c5bff6c210909deb1564d6c8d388",
+    "forecast-202401.txt": "3f0a45a4890e3c4da9575dfd205634cd11ed832981ecc1ed64eb535d8dd1db17",
+    "forecast-202403.txt": "b940cc09354f2d6a87cf91ab8a62b06a88c7ab26ab36a72550e62dd5bc7e476a",
+    "forecast-202405.txt": "8fec9e07e2f91130513774ff1114c34638b81fab1e5c90e718314df2ace40809",
+    "forecast-202407.txt": "a277f369b284ff2054ba3c47fe5e71a6178cfaa8072348c148555a716ca94c8a",
+    "forecast-202409.txt": "82ff1440473717d7bee28ed7c9e90349e533009077a6796d6776aa49130e4c05",
+    "forecast-202411.txt": "3262808c2dc9fcd3ccc3dcfdd089d5994306780943b5a10112e75f42b94278fb"
+  }
+}

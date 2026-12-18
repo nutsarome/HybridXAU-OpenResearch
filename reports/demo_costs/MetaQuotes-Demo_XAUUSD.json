@@ -1,0 +1,465 @@
+{
+  "measured_at_utc": "2026-12-16T08:29:35Z",
+  "spec": {
+    "server": "MetaQuotes-Demo",
+    "iux_verified": false,
+    "symbol": "XAUUSD",
+    "digits": 2,
+    "point": 0.01,
+    "contract": 100.0,
+    "lot_min": 0.01,
+    "lot_max": 100.0,
+    "lot_step": 0.01,
+    "stops_level": 0,
+    "freeze_level": 0,
+    "swap_long": -12.6,
+    "swap_short": -4.6,
+    "inferred_server_utc_offset_sec": 7200,
+    "algo_trading_allowed": false,
+    "account_mode": "DEMO",
+    "currency": "USD"
+  },
+  "ticks": {
+    "ticks": 3110917,
+    "first_utc": "2026-11-30T06:29:35Z",
+    "last_utc": "2026-12-16T08:29:41Z",
+    "price_min": 3570.75,
+    "price_max": 3852.18,
+    "spread_usd_q10_25_50_75_90_95": [
+      0.15,
+      0.15,
+      0.15,
+      0.19,
+      0.19,
+      0.23
+    ],
+    "spread_pts_q10_25_50_75_90_95": [
+      15.0,
+      15.0,
+      15.0,
+      19.0,
+      19.0,
+      23.0
+    ],
+    "median_points": 15.0,
+    "p95_points": 23.0,
+    "pass40_pct": 99.0206,
+    "pass_usd_040_pct": 99.0206,
+    "m15_windows": 1544,
+    "m15_found_le40pts": 1056,
+    "persist_500ms_rate": 0.9943,
+    "persist_1000ms_rate": 0.9934,
+    "continuous_1000ms_rate": 0.9924
+  },
+  "deals_90d": {
+    "deals_90d": 220,
+    "mixed_deals": 0,
+    "entry_lots": 1.22,
+    "exit_lots": 1.22,
+    "entry_cost_usd": 0.0,
+    "exit_cost_usd": 0.0,
+    "swap_signed_usd": -1.49,
+    "estimated_commission_fee_rt_usd_lot": 0.0
+  },
+  "fresh_dec_2026_eval": {
+    "model_trained_window": [
+      "2026-04-01T00:00:00Z",
+      "2026-09-30T19:30:21Z"
+    ],
+    "eval_window": [
+      "2026-12-01T00:00:00Z",
+      "2026-12-16T08:15:00Z"
+    ],
+    "closed_m15_bars": 1002,
+    "arms": {
+      "fixed_4book": {
+        "base": {
+          "trades": 18,
+          "net_pnl": -156.27111913500562,
+          "sharpe": -8.416009898222821,
+          "profit_factor": 0.24495763088852918,
+          "win_rate": 0.16666666666666666,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 1.8717723969541333,
+          "day_dd_pct": 0.6598391090969601,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 13,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -149.61000000000195,
+          "spread_cost": 3.5099999999997635,
+          "slippage": 1.8,
+          "commission": 1.2600000000000002,
+          "additional_stress": 0.0,
+          "limit_cap": 0.09111913500390667,
+          "audit": {
+            "checked": 18,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": {
+            "evaluated_trades": 18,
+            "p_1r_before_sl": 0.3333333333333333,
+            "rw_1r_benchmark": 0.5,
+            "p_2r_before_sl": 0.11764705882352941,
+            "rw_2r_benchmark": 0.3333,
+            "gross_4h_r": -0.8636666907197051,
+            "null_4h_r_q05_q50_q95": [
+              -0.7616285155783142,
+              -0.05301275918911608,
+              0.5742676371035961
+            ],
+            "beats_null_p95": false
+          }
+        },
+        "stress": {
+          "trades": 18,
+          "net_pnl": -161.5811191350054,
+          "sharpe": -8.573907779909604,
+          "profit_factor": 0.23598695382759935,
+          "win_rate": 0.16666666666666666,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 1.922000559709053,
+          "day_dd_pct": 0.6671925096440892,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 13,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -149.61000000000195,
+          "spread_cost": 3.5099999999997635,
+          "slippage": 1.8,
+          "commission": 1.2600000000000002,
+          "additional_stress": 5.309999999999763,
+          "limit_cap": 0.09111913500390667,
+          "audit": {
+            "checked": 18,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "delay": {
+          "trades": 18,
+          "net_pnl": -155.12111913500507,
+          "sharpe": -8.36463242274391,
+          "profit_factor": 0.24415963000048196,
+          "win_rate": 0.16666666666666666,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 1.8664212085415175,
+          "day_dd_pct": 0.6609017726598189,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 13,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -148.41000000000122,
+          "spread_cost": 3.509999999999536,
+          "slippage": 1.8,
+          "commission": 1.2600000000000002,
+          "additional_stress": 0.0,
+          "limit_cap": 0.14111913500431594,
+          "audit": {
+            "checked": 18,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "spread_persistence": {
+          "intents": 80,
+          "found_within_30s": 80,
+          "found_rate": 1.0,
+          "persist_500ms": 80,
+          "persist_500ms_rate": 1.0,
+          "persist_1000ms": 80,
+          "persist_1000ms_rate": 1.0,
+          "persist_2000ms": 80,
+          "persist_2000ms_rate": 1.0,
+          "persist_5000ms": 80,
+          "persist_5000ms_rate": 1.0,
+          "continuous_1000ms": 80,
+          "continuous_1000ms_rate": 1.0
+        }
+      },
+      "adaptive_meta": {
+        "base": {
+          "trades": 0,
+          "net_pnl": 0.0,
+          "sharpe": null,
+          "profit_factor": null,
+          "win_rate": null,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.0,
+          "day_dd_pct": 0.0,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": 0,
+          "spread_cost": 0,
+          "slippage": 0,
+          "commission": 0,
+          "additional_stress": 0,
+          "limit_cap": 0,
+          "audit": {
+            "checked": 0,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "stress": {
+          "trades": 0,
+          "net_pnl": 0.0,
+          "sharpe": null,
+          "profit_factor": null,
+          "win_rate": null,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.0,
+          "day_dd_pct": 0.0,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": 0,
+          "spread_cost": 0,
+          "slippage": 0,
+          "commission": 0,
+          "additional_stress": 0,
+          "limit_cap": 0,
+          "audit": {
+            "checked": 0,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "delay": {
+          "trades": 0,
+          "net_pnl": 0.0,
+          "sharpe": null,
+          "profit_factor": null,
+          "win_rate": null,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.0,
+          "day_dd_pct": 0.0,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": 0,
+          "spread_cost": 0,
+          "slippage": 0,
+          "commission": 0,
+          "additional_stress": 0,
+          "limit_cap": 0,
+          "audit": {
+            "checked": 0,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "spread_persistence": {
+          "intents": 0,
+          "found_within_30s": 0,
+          "found_rate": 0.0,
+          "persist_500ms": 0,
+          "persist_500ms_rate": null,
+          "persist_1000ms": 0,
+          "persist_1000ms_rate": null,
+          "persist_2000ms": 0,
+          "persist_2000ms_rate": null,
+          "persist_5000ms": 0,
+          "persist_5000ms_rate": null,
+          "continuous_1000ms": 0,
+          "continuous_1000ms_rate": null
+        }
+      },
+      "vol_expansion": {
+        "base": {
+          "trades": 1,
+          "net_pnl": -2.510000000000509,
+          "sharpe": -4.242640687119286,
+          "profit_factor": 0.0,
+          "win_rate": 0.0,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.17414000896661794,
+          "day_dd_pct": 0.17414000896661794,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -2.1900000000005093,
+          "spread_cost": 0.15000000000009095,
+          "slippage": 0.1,
+          "commission": 0.07,
+          "additional_stress": 0.0,
+          "limit_cap": -9.103828801926284e-14,
+          "audit": {
+            "checked": 1,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": {
+            "evaluated_trades": 1,
+            "p_1r_before_sl": 1.0,
+            "rw_1r_benchmark": 0.5,
+            "p_2r_before_sl": 1.0,
+            "rw_2r_benchmark": 0.3333,
+            "gross_4h_r": 1.568012857360392,
+            "null_4h_r_q05_q50_q95": [
+              -1.869958228571134,
+              -0.03210958659779685,
+              2.5960737271049736
+            ],
+            "beats_null_p95": false
+          }
+        },
+        "stress": {
+          "trades": 1,
+          "net_pnl": -2.7600000000006,
+          "sharpe": -4.2426406871192865,
+          "profit_factor": 0.0,
+          "win_rate": 0.0,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.1741443560852719,
+          "day_dd_pct": 0.1741443560852719,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -2.1900000000005093,
+          "spread_cost": 0.15000000000009095,
+          "slippage": 0.1,
+          "commission": 0.07,
+          "additional_stress": 0.2500000000000909,
+          "limit_cap": -9.103828801926284e-14,
+          "audit": {
+            "checked": 1,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "delay": {
+          "trades": 1,
+          "net_pnl": -1.9300000000005821,
+          "sharpe": -4.242640687119285,
+          "profit_factor": 0.0,
+          "win_rate": 0.0,
+          "gaps_over_60s": 0,
+          "max_dd_pct": 0.17412992448712555,
+          "day_dd_pct": 0.17412992448712555,
+          "rejections": {
+            "spread": 0,
+            "stale": 0,
+            "size": 0,
+            "news": 0,
+            "dd": 0,
+            "requote": 0,
+            "holiday": 0
+          },
+          "gross": -1.610000000000582,
+          "spread_cost": 0.15000000000009095,
+          "slippage": 0.1,
+          "commission": 0.07,
+          "additional_stress": 0.0,
+          "limit_cap": -9.103828801926284e-14,
+          "audit": {
+            "checked": 1,
+            "missed_same_day_exit": [],
+            "invalid_quotes": 0,
+            "invalid_barriers": 0,
+            "over_ten_percent_indicative_size": [],
+            "gaps": []
+          },
+          "mfe_null": null
+        },
+        "spread_persistence": {
+          "intents": 1,
+          "found_within_30s": 1,
+          "found_rate": 1.0,
+          "persist_500ms": 1,
+          "persist_500ms_rate": 1.0,
+          "persist_1000ms": 1,
+          "persist_1000ms_rate": 1.0,
+          "persist_2000ms": 1,
+          "persist_2000ms_rate": 1.0,
+          "persist_5000ms": 1,
+          "persist_5000ms_rate": 1.0,
+          "continuous_1000ms": 1,
+          "continuous_1000ms_rate": 1.0
+        }
+      }
+    }
+  },
+  "notes": [
+    "Server is explicitly tagged; non-IUX Demo data is NEVER treated as IUX evidence.",
+    "No login, account number, balance, or order calls used.",
+    "Fresh Dec 2026 eval uses frozen Phase 9A models trained strictly before 2026-10-01."
+  ]
+}

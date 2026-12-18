@@ -1,0 +1,99 @@
+{
+  "id": "phase16-expanded-multi-asset-daily-ftmo-v1",
+  "purpose": "Exact replication of frozen Phase 13 Ichimoku H4 (9/26/52 TK cross + Kijun exit, SL 2 ATR) across 8 additional trending markets (ETH, SOL, XAGUSD, DE40, JP225, NATGAS, AUDJPY, GBPJPY) alongside XAUUSD & BTC with zero parameter tuning, plus realistic H4/daily mark-to-market FTMO 2-Step simulation (Daily DD -5%, Max DD -10%) and FTMO Swing leverage/margin audit.",
+  "assets": [
+    "XAUUSD",
+    "BTC",
+    "ETH",
+    "SOL",
+    "XAGUSD",
+    "DE40",
+    "JP225",
+    "NATGAS",
+    "AUDJPY",
+    "GBPJPY"
+  ],
+  "costs": {
+    "XAUUSD": {
+      "kind": "fixed",
+      "value": 0.47,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5",
+      "swing_lev": 30.0
+    },
+    "BTC": {
+      "kind": "bps",
+      "value": 12.0,
+      "swap_long": "tbill+5.0",
+      "swap_short": "tbill+5.0",
+      "swing_lev": 1.0
+    },
+    "ETH": {
+      "kind": "bps",
+      "value": 15.0,
+      "swap_long": "tbill+5.0",
+      "swap_short": "tbill+5.0",
+      "swing_lev": 1.0
+    },
+    "SOL": {
+      "kind": "bps",
+      "value": 20.0,
+      "swap_long": "tbill+5.0",
+      "swap_short": "tbill+5.0",
+      "swing_lev": 1.0
+    },
+    "XAGUSD": {
+      "kind": "fixed",
+      "value": 0.045,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5",
+      "swing_lev": 30.0
+    },
+    "DE40": {
+      "kind": "bps",
+      "value": 2.5,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5",
+      "swing_lev": 20.0
+    },
+    "JP225": {
+      "kind": "bps",
+      "value": 3.5,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5",
+      "swing_lev": 20.0
+    },
+    "NATGAS": {
+      "kind": "bps",
+      "value": 25.0,
+      "swap_long": "tbill+3.0",
+      "swap_short": "3.0",
+      "swing_lev": 20.0
+    },
+    "AUDJPY": {
+      "kind": "fixed",
+      "value": 0.025,
+      "swap_long": "2.5",
+      "swap_short": "2.5",
+      "swing_lev": 30.0
+    },
+    "GBPJPY": {
+      "kind": "fixed",
+      "value": 0.032,
+      "swap_long": "2.5",
+      "swap_short": "2.5",
+      "swing_lev": 30.0
+    }
+  },
+  "gates": "Exact same 8 gates as Phase 13/15 per asset (net_base>0, net_after_swap>0, net_stress>0, beats_null P95, >=60% positive years, short>=0, every year max DD<=5% @0.25%, robust without top 5). Portfolio includes ONLY assets passing all 8 gates. Pre-Demo Go/No-Go gate: FTMO daily-checked combined pass rate >= 85% and median total months <= 12. No EA/VETO changes.",
+  "code": {
+    "phase16.py": "efb8d6adfeceee6aefc196956a59039a134a9cbf3a958e1ba75f5140ade846f5",
+    "phase16_data.py": "724040073499a04c09f94bb3a8e5642319ffdf5ae037fb4966a34a6acdeab5d1",
+    "phase15.py": "2f5aef7541f43057f626f825027a30408de7f8f153f6d2a551f24a91655ffda2",
+    "phase13.py": "60287f6d9abd0f87bc9b720551c571088c7cc4450f62a756f1230574063a3fbe",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "manifest.json": "8965cec21cc6c452ef4d68de47027a4226303f7ac9e85dd02c160c70bc197646",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4"
+  }
+}

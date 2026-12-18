@@ -1,0 +1,8 @@
+{
+  "request_id": "control-01",
+  "account_ref": "demo-lab",
+  "symbol": "XAUUSD",
+  "action": "VETO",
+  "expected_revision": 0,
+  "reason": "Operator test pause."
+}

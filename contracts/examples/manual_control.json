@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "request_id": "control-01",
+  "account_ref": "demo-lab",
+  "action": "VETO",
+  "revision": 1,
+  "reason": "Operator test pause."
+}

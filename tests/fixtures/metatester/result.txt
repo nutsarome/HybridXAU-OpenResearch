@@ -1,0 +1,35 @@
+PASS valid signal
+PASS symbol mismatch
+PASS invalid risk
+PASS duplicate
+PASS confidence
+PASS calendar
+PASS bias
+PASS trailing data
+PASS TTL limit
+PASS extra key
+PASS escaped text
+PASS file replace
+PASS future
+PASS fresh
+PASS expiry boundary
+PASS missing file
+PASS agent veto
+PASS early release blocked
+PASS fresh after veto
+PASS rollback
+PASS manual veto
+PASS write position snapshot
+PASS write disconnected snapshot
+PASS same revision cannot resume
+PASS resume
+PASS old control
+PASS daily DD latch
+PASS restart
+PASS new day
+PASS below minimum
+PASS reduce cap
+PASS up and range
+PASS down and range
+PASS noise
+HybridSelfTest passed=34 failed=0

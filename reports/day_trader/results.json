@@ -1,0 +1,371 @@
+{
+  "hashes": {
+    "reports/day_trader/protocol.json": "2d77133461169ea400f1e56c299ccf4a83d0d19eaea5b08121086e29daeef91c",
+    "src/research/day_trader_run.py": "304d0b5ee087fb56520f3871ecef249f96bf4dd5d363c3ca2939ec526a179e4b",
+    "runtime/research/events.csv": "bfc89e2721deda8cf65ad2c307544853856a610eb649e33d5250096b792f7bd1",
+    "runtime/research/XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "runtime/research/phase6/source.json": "9336d4544c705fcd8910850f04fcd75735725f51a81b563dc9bb9cfc890d1462",
+    "runtime/research/phase8/verified/meta.json": "86db1b74bc0fb0254a82f12892f51baa985f7fa72df2993809ecf4c900162431",
+    "src/ml/market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "src/research/day_trader.py": "b28ddc00b799a2d378e1853a28be1c7f3be4f4f58510c8ab419669a6552a036a",
+    "src/research/phase6_signal.py": "4f165069cbd8261facaeaf3bab6bce001a9a8bf4a485644e3ee446a4da3c2744",
+    "src/research/phase7_data.py": "d738b7e5d81351fd95b15a12d9dd61a3a1ecfe28c4d5c0d00f3b47e95e0c32e0",
+    "src/research/phase8_data.py": "a0b93a9659cff68a5ce79093a530cd0c93c9fc61eda05e0f1e092eb410f1ef29",
+    "src/research/phase9_calendar.py": "d6b1206341d0bc79054a4591e50bae93c810d133cad4416a09b7e8218b707f66",
+    "src/research/train.py": "3eb280ff3707e00dd0d2c4a1630dcb92f5122c81b7f41b45fbd7bfceb72c7cc8",
+    "src/research/simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba"
+  },
+  "periods": {
+    "2024-01-01": {
+      "folds": [
+        {
+          "train": "2023-07-01T00:00:00Z",
+          "last_label": "2023-12-29T22:00:00Z",
+          "test": "2024-01-01T00:00:00Z",
+          "stop": "2024-03-01T00:00:00Z",
+          "training": 11284,
+          "bars": 3939,
+          "accuracy": 0.9277364505844846,
+          "persistence": 0.9040913921360255
+        },
+        {
+          "train": "2023-09-01T00:00:00Z",
+          "last_label": "2024-02-29T19:45:00Z",
+          "test": "2024-03-01T00:00:00Z",
+          "stop": "2024-05-01T00:00:00Z",
+          "training": 11170,
+          "bars": 3868,
+          "accuracy": 0.9310064935064936,
+          "persistence": 0.9218073593073594
+        },
+        {
+          "train": "2023-11-01T00:00:00Z",
+          "last_label": "2024-04-30T19:45:00Z",
+          "test": "2024-05-01T00:00:00Z",
+          "stop": "2024-07-01T00:00:00Z",
+          "training": 11103,
+          "bars": 3936,
+          "accuracy": 0.9327127659574468,
+          "persistence": 0.9082446808510638
+        },
+        {
+          "train": "2024-01-01T00:00:00Z",
+          "last_label": "2024-06-28T21:00:00Z",
+          "test": "2024-07-01T00:00:00Z",
+          "stop": "2024-09-01T00:00:00Z",
+          "training": 11224,
+          "bars": 4123,
+          "accuracy": 0.9360892721278214,
+          "persistence": 0.9140248541719503
+        },
+        {
+          "train": "2024-03-01T00:00:00Z",
+          "last_label": "2024-08-30T21:00:00Z",
+          "test": "2024-09-01T00:00:00Z",
+          "stop": "2024-11-01T00:00:00Z",
+          "training": 11407,
+          "bars": 4042,
+          "accuracy": 0.9388284085018144,
+          "persistence": 0.9230171073094868
+        },
+        {
+          "train": "2024-05-01T00:00:00Z",
+          "last_label": "2024-10-31T19:45:00Z",
+          "test": "2024-11-01T00:00:00Z",
+          "stop": "2025-01-01T00:00:00Z",
+          "training": 11557,
+          "bars": 3825,
+          "accuracy": 0.9286300246103364,
+          "persistence": 0.9239814055236533
+        }
+      ],
+      "audit": {
+        "cut": "2024-05-01",
+        "corrupted_until": "2025-01-01",
+        "rows": 166,
+        "truncation_diff": 0,
+        "corruption_diff": 0
+      },
+      "arms": {
+        "long": {
+          "n": 117,
+          "net": -149.42118822458335,
+          "stress": -306.1581882245764,
+          "groups": {
+            "Trend": {
+              "n": 39,
+              "net": -193.12871936039204,
+              "stress": -242.79071936039037
+            },
+            "Sideway": {
+              "n": 78,
+              "net": 43.707531135808686,
+              "stress": -63.36746886418607
+            }
+          },
+          "mean_r": -0.06449495402714492,
+          "weekly_p05": -0.2141858120749353,
+          "dd": 3.4532633379596223,
+          "daily_dd": 0.5622905780442666,
+          "flagged": [],
+          "passed": false,
+          "decisions": {
+            "filled": 117,
+            "countertrend": 20,
+            "regime": 21,
+            "no_break_or_gap": 93,
+            "expired": 1
+          }
+        },
+        "both": {
+          "n": 113,
+          "net": -410.06263975517555,
+          "stress": -566.8556397551725,
+          "groups": {
+            "Trend": {
+              "n": 36,
+              "net": -52.39951955913536,
+              "stress": -98.56801955913548
+            },
+            "Sideway": {
+              "n": 77,
+              "net": -357.6631201960402,
+              "stress": -468.28762019603704
+            }
+          },
+          "mean_r": -0.15908315092568798,
+          "weekly_p05": -0.3545649910131168,
+          "dd": 5.059357886666438,
+          "daily_dd": 0.5979110994504766,
+          "flagged": [
+            "2024-05-23"
+          ],
+          "passed": false,
+          "decisions": {
+            "filled": 113,
+            "countertrend": 38,
+            "regime": 36,
+            "no_break_or_gap": 6,
+            "halt": 59
+          }
+        }
+      }
+    },
+    "2025-01-01": {
+      "folds": [
+        {
+          "train": "2024-07-01T00:00:00Z",
+          "last_label": "2024-12-31T19:45:00Z",
+          "test": "2025-01-01T00:00:00Z",
+          "stop": "2025-03-01T00:00:00Z",
+          "training": 11453,
+          "bars": 3844,
+          "accuracy": 0.9270946681175191,
+          "persistence": 0.9004352557127312
+        },
+        {
+          "train": "2024-09-01T00:00:00Z",
+          "last_label": "2025-02-28T19:45:00Z",
+          "test": "2025-03-01T00:00:00Z",
+          "stop": "2025-05-01T00:00:00Z",
+          "training": 11186,
+          "bars": 3871,
+          "accuracy": 0.9456609894566099,
+          "persistence": 0.92808867261422
+        },
+        {
+          "train": "2024-11-01T00:00:00Z",
+          "last_label": "2025-04-30T19:45:00Z",
+          "test": "2025-05-01T00:00:00Z",
+          "stop": "2025-07-01T00:00:00Z",
+          "training": 11024,
+          "bars": 3936,
+          "accuracy": 0.926595744680851,
+          "persistence": 0.9045212765957447
+        }
+      ],
+      "audit": {
+        "cut": "2025-05-01",
+        "corrupted_until": "2025-07-01",
+        "rows": 162,
+        "truncation_diff": 0,
+        "corruption_diff": 0
+      },
+      "arms": {
+        "long": {
+          "n": 36,
+          "net": 12.088330447016544,
+          "stress": -31.637669552985113,
+          "groups": {
+            "Trend": {
+              "n": 17,
+              "net": -17.04515144958869,
+              "stress": -36.59815144958925
+            },
+            "Sideway": {
+              "n": 19,
+              "net": 29.133481896605232,
+              "stress": 4.960481896604142
+            }
+          },
+          "mean_r": 0.025047929682972273,
+          "weekly_p05": -0.22456196252296165,
+          "dd": 1.4388395553132205,
+          "daily_dd": 0.5524327289957442,
+          "flagged": [
+            "2025-04-16"
+          ],
+          "passed": false,
+          "decisions": {
+            "filled": 36,
+            "no_break_or_gap": 49,
+            "regime": 4,
+            "expired": 20,
+            "countertrend": 13
+          }
+        },
+        "both": {
+          "n": 49,
+          "net": 10.714638572581038,
+          "stress": -49.94186142742097,
+          "groups": {
+            "Trend": {
+              "n": 19,
+              "net": -105.31359354162225,
+              "stress": -127.77709354162195
+            },
+            "Sideway": {
+              "n": 30,
+              "net": 116.02823211420329,
+              "stress": 77.83523211420099
+            }
+          },
+          "mean_r": -0.01731081752409899,
+          "weekly_p05": -0.23663297848423415,
+          "dd": 2.181707666055277,
+          "daily_dd": 0.617779491960968,
+          "flagged": [
+            "2025-04-16"
+          ],
+          "passed": false,
+          "decisions": {
+            "filled": 49,
+            "regime": 7,
+            "expired": 43,
+            "countertrend": 20,
+            "no_break_or_gap": 3
+          }
+        }
+      }
+    },
+    "2026-06-01": {
+      "folds": [
+        {
+          "train": "2025-12-01T00:00:00Z",
+          "last_label": "2026-05-29T21:00:00Z",
+          "test": "2026-06-01T00:00:00Z",
+          "stop": "2026-08-01T00:00:00Z",
+          "training": 11124,
+          "bars": 4101,
+          "accuracy": 0.9232338689109921,
+          "persistence": 0.9132874266768681
+        },
+        {
+          "train": "2026-02-01T00:00:00Z",
+          "last_label": "2026-07-31T19:45:00Z",
+          "test": "2026-08-01T00:00:00Z",
+          "stop": "2026-10-01T00:00:00Z",
+          "training": 11295,
+          "bars": 3953,
+          "accuracy": 0.9232194863648399,
+          "persistence": 0.9120995499073339
+        },
+        {
+          "train": "2026-04-01T00:00:00Z",
+          "last_label": "2026-09-30T19:45:00Z",
+          "test": "2026-10-01T00:00:00Z",
+          "stop": "2026-12-01T00:00:00Z",
+          "training": 11376,
+          "bars": 3933,
+          "accuracy": 0.9435870143693454,
+          "persistence": 0.9220329962746141
+        }
+      ],
+      "audit": {
+        "cut": "2026-10-01",
+        "corrupted_until": "2026-12-01",
+        "rows": 170,
+        "truncation_diff": 0,
+        "corruption_diff": 0
+      },
+      "arms": {
+        "long": {
+          "n": 21,
+          "net": -135.42245282412725,
+          "stress": -154.87345282412807,
+          "groups": {
+            "Trend": {
+              "n": 4,
+              "net": 4.3629999999972995,
+              "stress": 2.151999999996921
+            },
+            "Sideway": {
+              "n": 17,
+              "net": -139.78545282412455,
+              "stress": -157.02545282412498
+            }
+          },
+          "mean_r": -0.39136020199992433,
+          "weekly_p05": -0.6667040631431467,
+          "dd": 1.354224528241288,
+          "daily_dd": 0.35252236821932126,
+          "flagged": [],
+          "passed": false,
+          "decisions": {
+            "no_break_or_gap": 59,
+            "countertrend": 13,
+            "filled": 21,
+            "below_min_lot": 4,
+            "regime": 12,
+            "expired": 18
+          }
+        },
+        "both": {
+          "n": 51,
+          "net": 67.08528042332713,
+          "stress": 31.361280423326537,
+          "groups": {
+            "Trend": {
+              "n": 16,
+              "net": 88.32760218938336,
+              "stress": 80.06710218938248
+            },
+            "Sideway": {
+              "n": 35,
+              "net": -21.24232176605622,
+              "stress": -48.70582176605594
+            }
+          },
+          "mean_r": 0.054893687702367626,
+          "weekly_p05": -0.21400985347392515,
+          "dd": 1.9134098090578422,
+          "daily_dd": 0.5447056331216227,
+          "flagged": [],
+          "passed": false,
+          "decisions": {
+            "filled": 51,
+            "countertrend": 24,
+            "regime": 14,
+            "below_min_lot": 9,
+            "expired": 25,
+            "no_break_or_gap": 4
+          }
+        }
+      }
+    }
+  },
+  "passed": {
+    "long": false,
+    "both": false
+  }
+}

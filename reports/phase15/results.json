@@ -1,0 +1,1157 @@
+{
+  "protocol": "bfa31ede767c2df7bf8a96d3833452eb6a067fef30da55592b864919cf5b3355",
+  "assets": {
+    "XAUUSD": {
+      "bars_h4": 26903,
+      "start": "2010-01-03",
+      "end": "2026-11-30",
+      "score": {
+        "trades": 515,
+        "win_rate": 0.3320388349514563,
+        "mean_r": {
+          "gross": 0.27488369534855933,
+          "base": 0.24230207833362927,
+          "swap": 0.20345544901606993,
+          "stress": 0.1320272026835805
+        },
+        "null_p95": 0.15804519326139313,
+        "side": {
+          "short": {
+            "trades": 235,
+            "mean_r": 0.21026530784249212
+          },
+          "long": {
+            "trades": 280,
+            "mean_r": 0.19774003178675134
+          }
+        },
+        "years": {
+          "2010": {
+            "trades": 23,
+            "net_r": -0.3966312987036127,
+            "max_dd_pct": 0.9821581939093631
+          },
+          "2011": {
+            "trades": 27,
+            "net_r": 13.217528625382661,
+            "max_dd_pct": 0.4947517722921311
+          },
+          "2012": {
+            "trades": 27,
+            "net_r": -6.008108626646289,
+            "max_dd_pct": 1.7240194339863681
+          },
+          "2013": {
+            "trades": 37,
+            "net_r": 23.182967746629394,
+            "max_dd_pct": 1.3135230210621192
+          },
+          "2014": {
+            "trades": 27,
+            "net_r": 4.6554887390027115,
+            "max_dd_pct": 1.1393425881996984
+          },
+          "2015": {
+            "trades": 37,
+            "net_r": 0.7945181717560937,
+            "max_dd_pct": 2.015684042580114
+          },
+          "2016": {
+            "trades": 37,
+            "net_r": 16.138638918393642,
+            "max_dd_pct": 2.219976196042534
+          },
+          "2017": {
+            "trades": 26,
+            "net_r": 1.1459699001739898,
+            "max_dd_pct": 1.5295144887970136
+          },
+          "2018": {
+            "trades": 31,
+            "net_r": 0.1721494815750811,
+            "max_dd_pct": 1.6014211780341456
+          },
+          "2019": {
+            "trades": 37,
+            "net_r": 9.023413004207303,
+            "max_dd_pct": 2.4081366030575277
+          },
+          "2020": {
+            "trades": 22,
+            "net_r": 11.371774587795711,
+            "max_dd_pct": 1.35598512753349
+          },
+          "2021": {
+            "trades": 33,
+            "net_r": 4.801102319375534,
+            "max_dd_pct": 1.845618392829833
+          },
+          "2022": {
+            "trades": 39,
+            "net_r": -4.738340551937729,
+            "max_dd_pct": 1.457020487887063
+          },
+          "2023": {
+            "trades": 29,
+            "net_r": -4.055636230247084,
+            "max_dd_pct": 1.919699579993214
+          },
+          "2024": {
+            "trades": 29,
+            "net_r": 6.574578001757767,
+            "max_dd_pct": 1.8114427756919185
+          },
+          "2025": {
+            "trades": 23,
+            "net_r": 18.39974733478772,
+            "max_dd_pct": 0.6384332980200682
+          },
+          "2026": {
+            "trades": 31,
+            "net_r": 10.500396119973129,
+            "max_dd_pct": 1.253449085575538
+          }
+        },
+        "without_top5": 0.11057931891994098,
+        "median_hold_days": 2.8333333333333335,
+        "checks": {
+          "net_base": true,
+          "net_after_swap": true,
+          "net_stress": true,
+          "beats_null": true,
+          "years_positive": "True",
+          "short_side_nonnegative": true,
+          "year_max_dd": true,
+          "robust_without_top5": true
+        },
+        "passed": true
+      },
+      "split_half": {
+        "cut_year": 2018,
+        "first_half": {
+          "trades": 241,
+          "mean_r": 0.21879822479663316,
+          "sum_r": 52.73037217598859
+        },
+        "second_half": {
+          "trades": 274,
+          "mean_r": 0.1899605257930198,
+          "sum_r": 52.04918406728743
+        }
+      }
+    },
+    "EURUSD": {
+      "bars_h4": 25851,
+      "start": "2010-05-14",
+      "end": "2026-05-28",
+      "score": {
+        "trades": 516,
+        "win_rate": 0.32945736434108525,
+        "mean_r": {
+          "gross": 0.004449048353355713,
+          "base": -0.02601629813332859,
+          "swap": -0.07192425577232357,
+          "stress": -0.14829755989800292
+        },
+        "null_p95": 0.028784004300859752,
+        "side": {
+          "short": {
+            "trades": 274,
+            "mean_r": -0.10606320005889992
+          },
+          "long": {
+            "trades": 242,
+            "mean_r": -0.03327107091892724
+          }
+        },
+        "years": {
+          "2010": {
+            "trades": 15,
+            "net_r": 0.19610124070988855,
+            "max_dd_pct": 0.629794754540314
+          },
+          "2011": {
+            "trades": 33,
+            "net_r": -1.7526300632730225,
+            "max_dd_pct": 1.37988389803678
+          },
+          "2012": {
+            "trades": 25,
+            "net_r": 6.349032525310891,
+            "max_dd_pct": 2.1459810136542474
+          },
+          "2013": {
+            "trades": 36,
+            "net_r": -7.167388406599593,
+            "max_dd_pct": 1.860229312022755
+          },
+          "2014": {
+            "trades": 41,
+            "net_r": -3.66148964808339,
+            "max_dd_pct": 2.9579804612659726
+          },
+          "2015": {
+            "trades": 34,
+            "net_r": 14.172520860839803,
+            "max_dd_pct": 1.3629555391019754
+          },
+          "2016": {
+            "trades": 32,
+            "net_r": -9.770022736433509,
+            "max_dd_pct": 3.082158028524012
+          },
+          "2017": {
+            "trades": 35,
+            "net_r": -19.54080083193049,
+            "max_dd_pct": 4.8852002079826224
+          },
+          "2018": {
+            "trades": 29,
+            "net_r": -2.8957232792190455,
+            "max_dd_pct": 1.1791681807786374
+          },
+          "2019": {
+            "trades": 25,
+            "net_r": -0.4612225001141532,
+            "max_dd_pct": 0.989742779291694
+          },
+          "2020": {
+            "trades": 27,
+            "net_r": 2.933832480886535,
+            "max_dd_pct": 1.2052535685203947
+          },
+          "2021": {
+            "trades": 38,
+            "net_r": -8.02544263879324,
+            "max_dd_pct": 2.9818882613358473
+          },
+          "2022": {
+            "trades": 28,
+            "net_r": -8.533403993039617,
+            "max_dd_pct": 2.140016734449702
+          },
+          "2023": {
+            "trades": 37,
+            "net_r": -0.23251107625514342,
+            "max_dd_pct": 1.6446944927800418
+          },
+          "2024": {
+            "trades": 39,
+            "net_r": -4.198673328635277,
+            "max_dd_pct": 2.2050157073019894
+          },
+          "2025": {
+            "trades": 29,
+            "net_r": 7.47580913940541,
+            "max_dd_pct": 0.8537510655901797
+          },
+          "2026": {
+            "trades": 13,
+            "net_r": -2.0009037232950195,
+            "max_dd_pct": 0.7725330946284913
+          }
+        },
+        "without_top5": -0.1358742686223553,
+        "median_hold_days": 2.5,
+        "checks": {
+          "net_base": false,
+          "net_after_swap": false,
+          "net_stress": false,
+          "beats_null": false,
+          "years_positive": "False",
+          "short_side_nonnegative": false,
+          "year_max_dd": true,
+          "robust_without_top5": false
+        },
+        "passed": false
+      },
+      "split_half": {
+        "cut_year": 2018,
+        "first_half": {
+          "trades": 251,
+          "mean_r": -0.08436126318509729,
+          "sum_r": -21.17467705945942
+        },
+        "second_half": {
+          "trades": 265,
+          "mean_r": -0.060144297807771904,
+          "sum_r": -15.938238919059554
+        }
+      }
+    },
+    "USDJPY": {
+      "bars_h4": 25854,
+      "start": "2010-05-13",
+      "end": "2026-05-28",
+      "score": {
+        "trades": 512,
+        "win_rate": 0.314453125,
+        "mean_r": {
+          "gross": 0.13687542706627442,
+          "base": 0.10283303571718996,
+          "swap": 0.05470976215682241,
+          "stress": -0.02745590275262967
+        },
+        "null_p95": 0.10823333941496001,
+        "side": {
+          "short": {
+            "trades": 229,
+            "mean_r": -0.0721059023637026
+          },
+          "long": {
+            "trades": 283,
+            "mean_r": 0.1573273846840316
+          }
+        },
+        "years": {
+          "2010": {
+            "trades": 30,
+            "net_r": -6.344530998021157,
+            "max_dd_pct": 2.622874508955666
+          },
+          "2011": {
+            "trades": 32,
+            "net_r": 0.35020451146599996,
+            "max_dd_pct": 1.9920620516345624
+          },
+          "2012": {
+            "trades": 34,
+            "net_r": 1.4668373394261884,
+            "max_dd_pct": 1.8912396020488595
+          },
+          "2013": {
+            "trades": 36,
+            "net_r": 5.514777695120881,
+            "max_dd_pct": 1.6182632198734477
+          },
+          "2014": {
+            "trades": 29,
+            "net_r": 8.972545944464743,
+            "max_dd_pct": 1.560221316492417
+          },
+          "2015": {
+            "trades": 44,
+            "net_r": -5.431050536055663,
+            "max_dd_pct": 3.463527498191398
+          },
+          "2016": {
+            "trades": 31,
+            "net_r": 14.597002216804908,
+            "max_dd_pct": 0.7714212396208509
+          },
+          "2017": {
+            "trades": 29,
+            "net_r": -9.38876039720855,
+            "max_dd_pct": 2.347190099302137
+          },
+          "2018": {
+            "trades": 27,
+            "net_r": 3.6627245565200983,
+            "max_dd_pct": 0.929568026450709
+          },
+          "2019": {
+            "trades": 27,
+            "net_r": -1.587359312186158,
+            "max_dd_pct": 1.9217277779609445
+          },
+          "2020": {
+            "trades": 27,
+            "net_r": -7.215775415705694,
+            "max_dd_pct": 2.49803514741068
+          },
+          "2021": {
+            "trades": 28,
+            "net_r": 2.6438963008926692,
+            "max_dd_pct": 2.4256831108763905
+          },
+          "2022": {
+            "trades": 33,
+            "net_r": 14.528411071042445,
+            "max_dd_pct": 1.1306169125134353
+          },
+          "2023": {
+            "trades": 35,
+            "net_r": -9.500088950720153,
+            "max_dd_pct": 2.4146033454816647
+          },
+          "2024": {
+            "trades": 31,
+            "net_r": 22.29866842436854,
+            "max_dd_pct": 0.6427944570140974
+          },
+          "2025": {
+            "trades": 30,
+            "net_r": -5.270540611991066,
+            "max_dd_pct": 2.669110863110276
+          },
+          "2026": {
+            "trades": 9,
+            "net_r": -1.2855636139249713,
+            "max_dd_pct": 0.7546443862837479
+          }
+        },
+        "without_top5": -0.03929909752824368,
+        "median_hold_days": 2.8333333333333335,
+        "checks": {
+          "net_base": true,
+          "net_after_swap": true,
+          "net_stress": false,
+          "beats_null": false,
+          "years_positive": "False",
+          "short_side_nonnegative": false,
+          "year_max_dd": true,
+          "robust_without_top5": false
+        },
+        "passed": false
+      },
+      "split_half": {
+        "cut_year": 2018,
+        "first_half": {
+          "trades": 265,
+          "mean_r": 0.03674349349432965,
+          "sum_r": 9.737025775997356
+        },
+        "second_half": {
+          "trades": 247,
+          "mean_r": 0.07398531355585308,
+          "sum_r": 18.27437244829571
+        }
+      }
+    },
+    "US100": {
+      "bars_h4": 27027,
+      "start": "2010-01-03",
+      "end": "2026-11-30",
+      "score": {
+        "trades": 540,
+        "win_rate": 0.32407407407407407,
+        "mean_r": {
+          "gross": 0.02982878206132963,
+          "base": 0.00584502367705552,
+          "swap": -0.031670587101774256,
+          "stress": -0.09316995626487816
+        },
+        "null_p95": 0.04528542785012001,
+        "side": {
+          "short": {
+            "trades": 206,
+            "mean_r": -0.26446721794084815
+          },
+          "long": {
+            "trades": 334,
+            "mean_r": 0.11191056844567847
+          }
+        },
+        "years": {
+          "2010": {
+            "trades": 31,
+            "net_r": 5.227928972158654,
+            "max_dd_pct": 1.7242766014785806
+          },
+          "2011": {
+            "trades": 26,
+            "net_r": 1.1565770052792013,
+            "max_dd_pct": 1.023725593062553
+          },
+          "2012": {
+            "trades": 35,
+            "net_r": 2.821839005964928,
+            "max_dd_pct": 1.8339670855689807
+          },
+          "2013": {
+            "trades": 39,
+            "net_r": -22.521590252025234,
+            "max_dd_pct": 6.368989026367246
+          },
+          "2014": {
+            "trades": 27,
+            "net_r": -3.38896304891605,
+            "max_dd_pct": 1.852358942616914
+          },
+          "2015": {
+            "trades": 30,
+            "net_r": -11.018651172537348,
+            "max_dd_pct": 4.094400688583605
+          },
+          "2016": {
+            "trades": 30,
+            "net_r": 0.5076127661708478,
+            "max_dd_pct": 1.1329918685419638
+          },
+          "2017": {
+            "trades": 37,
+            "net_r": -11.14030566335583,
+            "max_dd_pct": 4.205482943536103
+          },
+          "2018": {
+            "trades": 25,
+            "net_r": 2.072190864529726,
+            "max_dd_pct": 1.634711037786441
+          },
+          "2019": {
+            "trades": 34,
+            "net_r": 0.21723872571820935,
+            "max_dd_pct": 2.0795195821145995
+          },
+          "2020": {
+            "trades": 32,
+            "net_r": 9.75256882611755,
+            "max_dd_pct": 0.9570856563855246
+          },
+          "2021": {
+            "trades": 33,
+            "net_r": 4.757768325288636,
+            "max_dd_pct": 1.72563449059589
+          },
+          "2022": {
+            "trades": 37,
+            "net_r": 2.792397091206614,
+            "max_dd_pct": 1.6463247673650838
+          },
+          "2023": {
+            "trades": 30,
+            "net_r": 13.434491789944731,
+            "max_dd_pct": 0.5945181061252919
+          },
+          "2024": {
+            "trades": 37,
+            "net_r": -1.7028121150597164,
+            "max_dd_pct": 3.278635922040344
+          },
+          "2025": {
+            "trades": 29,
+            "net_r": -3.3902091101535614,
+            "max_dd_pct": 1.8593838565164031
+          },
+          "2026": {
+            "trades": 28,
+            "net_r": -6.680199045289459,
+            "max_dd_pct": 2.1891598328162925
+          }
+        },
+        "without_top5": -0.07797044024842947,
+        "median_hold_days": 3.0,
+        "checks": {
+          "net_base": true,
+          "net_after_swap": false,
+          "net_stress": false,
+          "beats_null": false,
+          "years_positive": "False",
+          "short_side_nonnegative": false,
+          "year_max_dd": false,
+          "robust_without_top5": false
+        },
+        "passed": false
+      },
+      "split_half": {
+        "cut_year": 2018,
+        "first_half": {
+          "trades": 255,
+          "mean_r": -0.15041393093043465,
+          "sum_r": -38.355552387260836
+        },
+        "second_half": {
+          "trades": 285,
+          "mean_r": 0.0745734573765008,
+          "sum_r": 21.253435352302727
+        }
+      }
+    },
+    "WTI": {
+      "bars_h4": 27029,
+      "start": "2010-01-03",
+      "end": "2026-11-30",
+      "score": {
+        "trades": 535,
+        "win_rate": 0.30654205607476637,
+        "mean_r": {
+          "gross": 0.053706605957301895,
+          "base": 0.01653363174717447,
+          "swap": 0.0011660957220696938,
+          "stress": -0.05137441451316252
+        },
+        "null_p95": 0.051872880001237485,
+        "side": {
+          "short": {
+            "trades": 245,
+            "mean_r": -0.019373768288372808
+          },
+          "long": {
+            "trades": 290,
+            "mean_r": 0.018518739455029708
+          }
+        },
+        "years": {
+          "2010": {
+            "trades": 34,
+            "net_r": 7.811010768718888,
+            "max_dd_pct": 1.6720225549513916
+          },
+          "2011": {
+            "trades": 31,
+            "net_r": -3.3784367016491457,
+            "max_dd_pct": 1.804947982125548
+          },
+          "2012": {
+            "trades": 36,
+            "net_r": 4.875709912470879,
+            "max_dd_pct": 1.6636704968233693
+          },
+          "2013": {
+            "trades": 26,
+            "net_r": -2.1288562104669353,
+            "max_dd_pct": 1.4996761398870218
+          },
+          "2014": {
+            "trades": 29,
+            "net_r": 8.317741807766302,
+            "max_dd_pct": 1.4732279001400614
+          },
+          "2015": {
+            "trades": 34,
+            "net_r": -6.03249967553321,
+            "max_dd_pct": 2.01031690306432
+          },
+          "2016": {
+            "trades": 28,
+            "net_r": 5.867418979544235,
+            "max_dd_pct": 1.2635707290877578
+          },
+          "2017": {
+            "trades": 34,
+            "net_r": 7.397423037148606,
+            "max_dd_pct": 2.147566087439387
+          },
+          "2018": {
+            "trades": 29,
+            "net_r": 0.35348688155465524,
+            "max_dd_pct": 2.9584613620428164
+          },
+          "2019": {
+            "trades": 44,
+            "net_r": -4.265116606856112,
+            "max_dd_pct": 3.1685339106541113
+          },
+          "2020": {
+            "trades": 30,
+            "net_r": 16.930734042661637,
+            "max_dd_pct": 0.8527358095780269
+          },
+          "2021": {
+            "trades": 40,
+            "net_r": -1.219202291548327,
+            "max_dd_pct": 2.4439532716164885
+          },
+          "2022": {
+            "trades": 30,
+            "net_r": -1.2008515132171542,
+            "max_dd_pct": 2.0205310208597105
+          },
+          "2023": {
+            "trades": 33,
+            "net_r": -13.38769935608085,
+            "max_dd_pct": 3.476977345790775
+          },
+          "2024": {
+            "trades": 28,
+            "net_r": -3.5562887584300915,
+            "max_dd_pct": 1.5913575043462753
+          },
+          "2025": {
+            "trades": 28,
+            "net_r": -11.845075022455541,
+            "max_dd_pct": 3.34763276628506
+          },
+          "2026": {
+            "trades": 21,
+            "net_r": -3.9156380823205557,
+            "max_dd_pct": 1.50190706569022
+          }
+        },
+        "without_top5": -0.06183205836303034,
+        "median_hold_days": 2.3333333333333335,
+        "checks": {
+          "net_base": true,
+          "net_after_swap": true,
+          "net_stress": false,
+          "beats_null": false,
+          "years_positive": "False",
+          "short_side_nonnegative": false,
+          "year_max_dd": true,
+          "robust_without_top5": false
+        },
+        "passed": false
+      },
+      "split_half": {
+        "cut_year": 2018,
+        "first_half": {
+          "trades": 252,
+          "mean_r": 0.09019647586507784,
+          "sum_r": 22.729511917999616
+        },
+        "second_half": {
+          "trades": 283,
+          "mean_r": -0.07811183995297648,
+          "sum_r": -22.105650706692344
+        }
+      }
+    },
+    "BTC": {
+      "bars_h4": 18516,
+      "start": "2016-01-01",
+      "end": "2026-11-30",
+      "score": {
+        "trades": 342,
+        "win_rate": 0.36257309941520466,
+        "mean_r": {
+          "gross": 0.6651857018274444,
+          "base": 0.61711726467948,
+          "swap": 0.5865578838699765,
+          "stress": 0.5079300659125087
+        },
+        "null_p95": 0.42142471621113736,
+        "side": {
+          "short": {
+            "trades": 161,
+            "mean_r": 0.08464870041617893
+          },
+          "long": {
+            "trades": 181,
+            "mean_r": 1.0330074890415868
+          }
+        },
+        "years": {
+          "2016": {
+            "trades": 36,
+            "net_r": 74.70245310671635,
+            "max_dd_pct": 2.9084663931467496
+          },
+          "2017": {
+            "trades": 23,
+            "net_r": 15.661869762715547,
+            "max_dd_pct": 1.2957326177141795
+          },
+          "2018": {
+            "trades": 31,
+            "net_r": 7.127059142192168,
+            "max_dd_pct": 1.4476718314146613
+          },
+          "2019": {
+            "trades": 22,
+            "net_r": 19.399969279787722,
+            "max_dd_pct": 0.5543605288096618
+          },
+          "2020": {
+            "trades": 25,
+            "net_r": 17.08098893576118,
+            "max_dd_pct": 1.246155946237848
+          },
+          "2021": {
+            "trades": 28,
+            "net_r": 3.3176973611447833,
+            "max_dd_pct": 1.7379205291782782
+          },
+          "2022": {
+            "trades": 33,
+            "net_r": -1.5134813105855445,
+            "max_dd_pct": 1.0950856367178279
+          },
+          "2023": {
+            "trades": 40,
+            "net_r": 33.57365413634437,
+            "max_dd_pct": 1.324761759895921
+          },
+          "2024": {
+            "trades": 29,
+            "net_r": 8.228505640650864,
+            "max_dd_pct": 0.9933832848412768
+          },
+          "2025": {
+            "trades": 37,
+            "net_r": -8.477880592271774,
+            "max_dd_pct": 2.4526845708699843
+          },
+          "2026": {
+            "trades": 38,
+            "net_r": 31.50196082107632,
+            "max_dd_pct": 1.3552297305186547
+          }
+        },
+        "without_top5": 0.2855167905776958,
+        "median_hold_days": 2.6666666666666665,
+        "checks": {
+          "net_base": true,
+          "net_after_swap": true,
+          "net_stress": true,
+          "beats_null": true,
+          "years_positive": "True",
+          "short_side_nonnegative": true,
+          "year_max_dd": true,
+          "robust_without_top5": true
+        },
+        "passed": true
+      },
+      "split_half": {
+        "cut_year": 2021,
+        "first_half": {
+          "trades": 137,
+          "mean_r": 0.977900293629,
+          "sum_r": 133.972340227173
+        },
+        "second_half": {
+          "trades": 205,
+          "mean_r": 0.3250266149090683,
+          "sum_r": 66.63045605635901
+        }
+      }
+    }
+  },
+  "passed_new_assets": [
+    "BTC"
+  ],
+  "monthly_correlation": {
+    "XAUUSD": {
+      "XAUUSD": 1.0,
+      "EURUSD": 0.0826,
+      "USDJPY": 0.1099,
+      "US100": -0.0791,
+      "WTI": -0.0735,
+      "BTC": -0.0265
+    },
+    "EURUSD": {
+      "XAUUSD": 0.0826,
+      "EURUSD": 1.0,
+      "USDJPY": -0.0209,
+      "US100": -0.0213,
+      "WTI": -0.1068,
+      "BTC": -0.1008
+    },
+    "USDJPY": {
+      "XAUUSD": 0.1099,
+      "EURUSD": -0.0209,
+      "USDJPY": 1.0,
+      "US100": -0.1181,
+      "WTI": 0.0794,
+      "BTC": -0.0184
+    },
+    "US100": {
+      "XAUUSD": -0.0791,
+      "EURUSD": -0.0213,
+      "USDJPY": -0.1181,
+      "US100": 1.0,
+      "WTI": 0.0069,
+      "BTC": 0.0466
+    },
+    "WTI": {
+      "XAUUSD": -0.0735,
+      "EURUSD": -0.1068,
+      "USDJPY": 0.0794,
+      "US100": 0.0069,
+      "WTI": 1.0,
+      "BTC": -0.0385
+    },
+    "BTC": {
+      "XAUUSD": -0.0265,
+      "EURUSD": -0.1008,
+      "USDJPY": -0.0184,
+      "US100": 0.0466,
+      "WTI": -0.0385,
+      "BTC": 1.0
+    }
+  },
+  "portfolios": {
+    "xau_only": {
+      "assets": [
+        "XAUUSD"
+      ],
+      "trades": 515,
+      "months": 203,
+      "trades_per_month": 2.54,
+      "r_per_year_swap": 6.19,
+      "r_per_year_noswap": 7.38,
+      "monthly_sharpe_swap": 0.59,
+      "risk_scaling": {
+        "0.25%": {
+          "cagr_swap_pct": 1.53,
+          "cagr_noswap_pct": 1.83,
+          "max_dd_all_pct": 4.62,
+          "ftmo_swap": {
+            "risk_pct": 0.25,
+            "step1_pass_rate": 0.8088,
+            "step2_pass_rate": 0.948,
+            "combined_pass_rate": 0.7667,
+            "fail_or_timeout_rate": 0.2333,
+            "median_months_s1": 60.0,
+            "median_months_s2": 33.0,
+            "median_months_total": 93.0,
+            "iqr_months_total": [
+              59.0,
+              138.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.25,
+            "step1_pass_rate": 0.8874,
+            "step2_pass_rate": 0.9736,
+            "combined_pass_rate": 0.864,
+            "fail_or_timeout_rate": 0.136,
+            "median_months_s1": 55.0,
+            "median_months_s2": 29.0,
+            "median_months_total": 84.0,
+            "iqr_months_total": [
+              55.0,
+              127.0
+            ]
+          }
+        },
+        "0.50%": {
+          "cagr_swap_pct": 3.02,
+          "cagr_noswap_pct": 3.62,
+          "max_dd_all_pct": 9.1,
+          "ftmo_swap": {
+            "risk_pct": 0.5,
+            "step1_pass_rate": 0.9296,
+            "step2_pass_rate": 0.9606,
+            "combined_pass_rate": 0.893,
+            "fail_or_timeout_rate": 0.107,
+            "median_months_s1": 31.0,
+            "median_months_s2": 16.0,
+            "median_months_total": 47.0,
+            "iqr_months_total": [
+              26.0,
+              83.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.5,
+            "step1_pass_rate": 0.9656,
+            "step2_pass_rate": 0.9818,
+            "combined_pass_rate": 0.948,
+            "fail_or_timeout_rate": 0.052,
+            "median_months_s1": 29.0,
+            "median_months_s2": 15.0,
+            "median_months_total": 44.0,
+            "iqr_months_total": [
+              24.0,
+              75.0
+            ]
+          }
+        },
+        "0.75%": {
+          "cagr_swap_pct": 4.47,
+          "cagr_noswap_pct": 5.38,
+          "max_dd_all_pct": 13.44,
+          "ftmo_swap": {
+            "risk_pct": 0.75,
+            "step1_pass_rate": 0.8952,
+            "step2_pass_rate": 0.918,
+            "combined_pass_rate": 0.8218,
+            "fail_or_timeout_rate": 0.1782,
+            "median_months_s1": 20.0,
+            "median_months_s2": 10.0,
+            "median_months_total": 30.0,
+            "iqr_months_total": [
+              15.0,
+              54.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.75,
+            "step1_pass_rate": 0.9402,
+            "step2_pass_rate": 0.9462,
+            "combined_pass_rate": 0.8896,
+            "fail_or_timeout_rate": 0.1104,
+            "median_months_s1": 19.0,
+            "median_months_s2": 9.0,
+            "median_months_total": 28.0,
+            "iqr_months_total": [
+              15.0,
+              50.0
+            ]
+          }
+        },
+        "1.00%": {
+          "cagr_swap_pct": 5.87,
+          "cagr_noswap_pct": 7.11,
+          "max_dd_all_pct": 17.64,
+          "ftmo_swap": {
+            "risk_pct": 1.0,
+            "step1_pass_rate": 0.841,
+            "step2_pass_rate": 0.8654,
+            "combined_pass_rate": 0.7278,
+            "fail_or_timeout_rate": 0.2722,
+            "median_months_s1": 13.0,
+            "median_months_s2": 7.0,
+            "median_months_total": 20.0,
+            "iqr_months_total": [
+              10.0,
+              37.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 1.0,
+            "step1_pass_rate": 0.8874,
+            "step2_pass_rate": 0.9064,
+            "combined_pass_rate": 0.8043,
+            "fail_or_timeout_rate": 0.1957,
+            "median_months_s1": 13.0,
+            "median_months_s2": 7.0,
+            "median_months_total": 20.0,
+            "iqr_months_total": [
+              10.0,
+              36.0
+            ]
+          }
+        }
+      }
+    },
+    "passing_portfolio": {
+      "assets": [
+        "XAUUSD",
+        "BTC"
+      ],
+      "trades": 857,
+      "months": 203,
+      "trades_per_month": 4.22,
+      "r_per_year_swap": 18.05,
+      "r_per_year_noswap": 19.85,
+      "monthly_sharpe_swap": 1.01,
+      "risk_scaling": {
+        "0.25%": {
+          "cagr_swap_pct": 4.51,
+          "cagr_noswap_pct": 4.98,
+          "max_dd_all_pct": 3.02,
+          "ftmo_swap": {
+            "risk_pct": 0.25,
+            "step1_pass_rate": 0.9996,
+            "step2_pass_rate": 1.0,
+            "combined_pass_rate": 0.9996,
+            "fail_or_timeout_rate": 0.0004,
+            "median_months_s1": 27.0,
+            "median_months_s2": 14.0,
+            "median_months_total": 41.0,
+            "iqr_months_total": [
+              26.0,
+              61.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.25,
+            "step1_pass_rate": 0.9998,
+            "step2_pass_rate": 1.0,
+            "combined_pass_rate": 0.9998,
+            "fail_or_timeout_rate": 0.0002,
+            "median_months_s1": 24.0,
+            "median_months_s2": 13.0,
+            "median_months_total": 37.0,
+            "iqr_months_total": [
+              24.0,
+              55.0
+            ]
+          }
+        },
+        "0.50%": {
+          "cagr_swap_pct": 9.03,
+          "cagr_noswap_pct": 10.0,
+          "max_dd_all_pct": 6.07,
+          "ftmo_swap": {
+            "risk_pct": 0.5,
+            "step1_pass_rate": 0.9972,
+            "step2_pass_rate": 0.998,
+            "combined_pass_rate": 0.9952,
+            "fail_or_timeout_rate": 0.0048,
+            "median_months_s1": 14.0,
+            "median_months_s2": 8.0,
+            "median_months_total": 22.0,
+            "iqr_months_total": [
+              12.0,
+              36.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.5,
+            "step1_pass_rate": 0.9986,
+            "step2_pass_rate": 0.9994,
+            "combined_pass_rate": 0.998,
+            "fail_or_timeout_rate": 0.002,
+            "median_months_s1": 13.0,
+            "median_months_s2": 7.0,
+            "median_months_total": 20.0,
+            "iqr_months_total": [
+              12.0,
+              33.0
+            ]
+          }
+        },
+        "0.75%": {
+          "cagr_swap_pct": 13.54,
+          "cagr_noswap_pct": 15.05,
+          "max_dd_all_pct": 9.11,
+          "ftmo_swap": {
+            "risk_pct": 0.75,
+            "step1_pass_rate": 0.9814,
+            "step2_pass_rate": 0.9848,
+            "combined_pass_rate": 0.9665,
+            "fail_or_timeout_rate": 0.0335,
+            "median_months_s1": 10.0,
+            "median_months_s2": 5.0,
+            "median_months_total": 15.0,
+            "iqr_months_total": [
+              8.0,
+              26.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 0.75,
+            "step1_pass_rate": 0.9888,
+            "step2_pass_rate": 0.991,
+            "combined_pass_rate": 0.9799,
+            "fail_or_timeout_rate": 0.0201,
+            "median_months_s1": 9.0,
+            "median_months_s2": 5.0,
+            "median_months_total": 14.0,
+            "iqr_months_total": [
+              8.0,
+              25.0
+            ]
+          }
+        },
+        "1.00%": {
+          "cagr_swap_pct": 18.04,
+          "cagr_noswap_pct": 20.13,
+          "max_dd_all_pct": 12.16,
+          "ftmo_swap": {
+            "risk_pct": 1.0,
+            "step1_pass_rate": 0.9524,
+            "step2_pass_rate": 0.9564,
+            "combined_pass_rate": 0.9109,
+            "fail_or_timeout_rate": 0.0891,
+            "median_months_s1": 7.0,
+            "median_months_s2": 4.0,
+            "median_months_total": 11.0,
+            "iqr_months_total": [
+              6.0,
+              21.0
+            ]
+          },
+          "ftmo_noswap": {
+            "risk_pct": 1.0,
+            "step1_pass_rate": 0.968,
+            "step2_pass_rate": 0.9702,
+            "combined_pass_rate": 0.9392,
+            "fail_or_timeout_rate": 0.0608,
+            "median_months_s1": 7.0,
+            "median_months_s2": 4.0,
+            "median_months_total": 11.0,
+            "iqr_months_total": [
+              6.0,
+              20.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "promoted": false,
+  "broker_verified": false
+}

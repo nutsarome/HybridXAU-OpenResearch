@@ -1,0 +1,813 @@
+{
+  "protocol": "aef34ba0cd15cbe4348d7d72700192dd04de6e0ec6cda4fe5b5e3bdb5d504f7b",
+  "periods": {
+    "2024": {
+      "pure_long_1R": {
+        "trades": 179,
+        "win_rate": 0.43575418994413406,
+        "net_usd": -562.1375000001601,
+        "stress_usd": -983.4010000001541,
+        "mt5_15pt_usd": -454.85449999993875,
+        "profit_factor": 0.7343826118922477,
+        "mean_r": {
+          "gross": -0.049729655367223465,
+          "base": -0.13416462268350765,
+          "stress": -0.2417260209681338,
+          "mt5_15pt": -0.1068707153817884
+        },
+        "null_p95": 0.0029245231694282653,
+        "weekly_p05": -0.2403619327606213,
+        "without_top5_r": -0.16594221139441281,
+        "max_dd_pct": 6.76750429970483,
+        "daily_dd_pct": 0.42903066357845576,
+        "median_dist_usd": 4.682500000000346,
+        "median_entry_spread_usd": 0.3799999999996544,
+        "reasons": {
+          "stop": 92,
+          "target": 76,
+          "time": 11
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 72,
+          "stop_too_tight": 1
+        }
+      },
+      "pure_long_2R": {
+        "trades": 179,
+        "win_rate": 0.3687150837988827,
+        "net_usd": -40.70400000019606,
+        "stress_usd": -481.7670000001858,
+        "mt5_15pt_usd": 122.54850000006877,
+        "profit_factor": 0.9827428827745557,
+        "mean_r": {
+          "gross": 0.08441486520676313,
+          "base": -0.013301598572055267,
+          "stress": -0.12177304782533813,
+          "mt5_15pt": 0.027273805192198183
+        },
+        "null_p95": 0.08712261000936761,
+        "weekly_p05": -0.15805809086027492,
+        "without_top5_r": -0.06976017504308261,
+        "max_dd_pct": 5.963256966353225,
+        "daily_dd_pct": 0.6184885635100335,
+        "median_dist_usd": 4.682500000000346,
+        "median_entry_spread_usd": 0.3799999999996544,
+        "reasons": {
+          "stop": 98,
+          "target": 46,
+          "time": 35
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 72,
+          "stop_too_tight": 1
+        }
+      },
+      "pure_both_1R": {
+        "trades": 249,
+        "win_rate": 0.41767068273092367,
+        "net_usd": -984.8760000001673,
+        "stress_usd": -1584.1045000001577,
+        "mt5_15pt_usd": -818.0134999998961,
+        "profit_factor": 0.6661586667986001,
+        "mean_r": {
+          "gross": -0.08478212031810432,
+          "base": -0.17567201492548154,
+          "stress": -0.2913997471958533,
+          "mt5_15pt": -0.1442506160489548
+        },
+        "null_p95": -0.03729835319383863,
+        "weekly_p05": -0.2721581458911525,
+        "without_top5_r": -0.19926053722095355,
+        "max_dd_pct": 11.503734194770054,
+        "daily_dd_pct": 0.5558865769452526,
+        "median_dist_usd": 4.625,
+        "median_entry_spread_usd": 0.3799999999996544,
+        "reasons": {
+          "stop": 135,
+          "target": 102,
+          "time": 12
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "stop_too_tight": 2,
+          "no_break_or_gap": 1
+        }
+      },
+      "pure_both_2R": {
+        "trades": 249,
+        "win_rate": 0.3293172690763052,
+        "net_usd": -626.0880000002046,
+        "stress_usd": -1243.1505000001932,
+        "mt5_15pt_usd": -372.97599999986187,
+        "profit_factor": 0.8146502800281584,
+        "mean_r": {
+          "gross": -0.00010338778750638548,
+          "base": -0.1066502407333059,
+          "stress": -0.22247797126554536,
+          "mt5_15pt": -0.05957188351835689
+        },
+        "null_p95": 0.02290445969978806,
+        "weekly_p05": -0.23421168166378956,
+        "without_top5_r": -0.14899498648630746,
+        "max_dd_pct": 8.936067756844313,
+        "daily_dd_pct": 0.7057498373874149,
+        "median_dist_usd": 4.625,
+        "median_entry_spread_usd": 0.3799999999996544,
+        "reasons": {
+          "stop": 150,
+          "target": 60,
+          "time": 39
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "stop_too_tight": 2,
+          "no_break_or_gap": 1
+        }
+      }
+    },
+    "2025_H1": {
+      "pure_long_1R": {
+        "trades": 85,
+        "win_rate": 0.43529411764705883,
+        "net_usd": -318.1115000000656,
+        "stress_usd": -514.2650000000754,
+        "mt5_15pt_usd": -247.23849999997856,
+        "profit_factor": 0.676972342073979,
+        "mean_r": {
+          "gross": -0.09965258634943279,
+          "base": -0.18062316308639495,
+          "stress": -0.2892092508615745,
+          "mt5_15pt": -0.14059514381418983
+        },
+        "null_p95": 0.019377899836761445,
+        "weekly_p05": -0.30300409092753483,
+        "without_top5_r": -0.2530722539824331,
+        "max_dd_pct": 3.732249573313684,
+        "daily_dd_pct": 0.4540512648936068,
+        "median_dist_usd": 6.539999999999964,
+        "median_entry_spread_usd": 0.5670000000000073,
+        "reasons": {
+          "target": 31,
+          "stop": 46,
+          "time": 8
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": true,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 37
+        }
+      },
+      "pure_long_2R": {
+        "trades": 85,
+        "win_rate": 0.4,
+        "net_usd": -42.29400000005983,
+        "stress_usd": -242.53650000006544,
+        "mt5_15pt_usd": 56.235500000036154,
+        "profit_factor": 0.9602567234865746,
+        "mean_r": {
+          "gross": 0.060088960426308846,
+          "base": -0.03523168212355066,
+          "stress": -0.14442250059647113,
+          "mt5_15pt": 0.019146402961551817
+        },
+        "null_p95": 0.09086747600190938,
+        "weekly_p05": -0.19972161166795097,
+        "without_top5_r": -0.16022432523813462,
+        "max_dd_pct": 2.1980984913046675,
+        "daily_dd_pct": 0.5739759895975638,
+        "median_dist_usd": 6.539999999999964,
+        "median_entry_spread_usd": 0.5670000000000073,
+        "reasons": {
+          "time": 17,
+          "target": 19,
+          "stop": 49
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": true,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 37
+        }
+      },
+      "pure_both_1R": {
+        "trades": 120,
+        "win_rate": 0.45,
+        "net_usd": -324.9735000000863,
+        "stress_usd": -616.3195000000942,
+        "mt5_15pt_usd": -236.65899999996873,
+        "profit_factor": 0.7586320227097009,
+        "mean_r": {
+          "gross": -0.06523070837977928,
+          "base": -0.14226666250261105,
+          "stress": -0.25718762674655105,
+          "mt5_15pt": -0.10654030108083791
+        },
+        "null_p95": -0.039695569777711825,
+        "weekly_p05": -0.28437931491891977,
+        "without_top5_r": -0.1910970760613583,
+        "max_dd_pct": 5.891238880345329,
+        "daily_dd_pct": 0.4542331293880042,
+        "median_dist_usd": 6.608250000000453,
+        "median_entry_spread_usd": 0.5920000000000982,
+        "reasons": {
+          "target": 50,
+          "stop": 65,
+          "time": 5
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 1,
+          "below_min_lot": 1
+        }
+      },
+      "pure_both_2R": {
+        "trades": 120,
+        "win_rate": 0.36666666666666664,
+        "net_usd": -218.51100000008267,
+        "stress_usd": -511.5835000000902,
+        "mt5_15pt_usd": -81.86999999994532,
+        "profit_factor": 0.8624213999822007,
+        "mean_r": {
+          "gross": 0.002768337317108675,
+          "base": -0.09220268651899238,
+          "stress": -0.2064420898767308,
+          "mt5_15pt": -0.03854125538394996
+        },
+        "null_p95": 0.039857439695921745,
+        "weekly_p05": -0.2751337237418005,
+        "without_top5_r": -0.18163438997736694,
+        "max_dd_pct": 5.1390497030157185,
+        "daily_dd_pct": 0.6596454567574517,
+        "median_dist_usd": 6.608250000000453,
+        "median_entry_spread_usd": 0.5920000000000982,
+        "reasons": {
+          "time": 16,
+          "target": 29,
+          "stop": 75
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 1,
+          "below_min_lot": 1
+        }
+      }
+    },
+    "2026_12M": {
+      "pure_long_1R": {
+        "trades": 155,
+        "win_rate": 0.44516129032258067,
+        "net_usd": -329.36750000006583,
+        "stress_usd": -541.015500000065,
+        "mt5_15pt_usd": -243.08199999996668,
+        "profit_factor": 0.7880452549370565,
+        "mean_r": {
+          "gross": -0.07132740098459447,
+          "base": -0.1240720257074772,
+          "stress": -0.19541032601447406,
+          "mt5_15pt": -0.09430901029069892
+        },
+        "null_p95": 0.05414401515048254,
+        "weekly_p05": -0.24222661636169102,
+        "without_top5_r": -0.16116541112444593,
+        "max_dd_pct": 4.382792698433413,
+        "daily_dd_pct": 0.4688469919810978,
+        "median_dist_usd": 11.728500000000167,
+        "median_entry_spread_usd": 0.6399999999994179,
+        "reasons": {
+          "stop": 79,
+          "target": 64,
+          "time": 12
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": true,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 82,
+          "below_min_lot": 14
+        }
+      },
+      "pure_long_2R": {
+        "trades": 154,
+        "win_rate": 0.3116883116883117,
+        "net_usd": -415.4600000000761,
+        "stress_usd": -622.8985000000755,
+        "mt5_15pt_usd": -299.0389999999675,
+        "profit_factor": 0.7762002852845424,
+        "mean_r": {
+          "gross": -0.08180058303195183,
+          "base": -0.1455372814872561,
+          "stress": -0.21719568191094857,
+          "mt5_15pt": -0.10486356232564058
+        },
+        "null_p95": 0.0437156587204221,
+        "weekly_p05": -0.30253501620618906,
+        "without_top5_r": -0.21688821680403514,
+        "max_dd_pct": 5.826692829055135,
+        "daily_dd_pct": 0.726079949971159,
+        "median_dist_usd": 11.709250000000338,
+        "median_entry_spread_usd": 0.6349999999997635,
+        "reasons": {
+          "stop": 95,
+          "target": 35,
+          "time": 24
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 82,
+          "below_min_lot": 15
+        }
+      },
+      "pure_both_1R": {
+        "trades": 221,
+        "win_rate": 0.4434389140271493,
+        "net_usd": -493.31000000008834,
+        "stress_usd": -789.8440000000795,
+        "mt5_15pt_usd": -383.85399999997753,
+        "profit_factor": 0.7802630019928396,
+        "mean_r": {
+          "gross": -0.07541377100589651,
+          "base": -0.12524556722273028,
+          "stress": -0.19576503068654275,
+          "mt5_15pt": -0.09894232569926234
+        },
+        "null_p95": 0.012131799481151544,
+        "weekly_p05": -0.24624113310945836,
+        "without_top5_r": -0.1510502017472509,
+        "max_dd_pct": 6.611288809592519,
+        "daily_dd_pct": 0.48445896583871884,
+        "median_dist_usd": 11.614999999999782,
+        "median_entry_spread_usd": 0.6100000000001273,
+        "reasons": {
+          "target": 95,
+          "stop": 118,
+          "time": 8
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 1,
+          "below_min_lot": 29
+        }
+      },
+      "pure_both_2R": {
+        "trades": 217,
+        "win_rate": 0.31797235023041476,
+        "net_usd": -515.9330000000895,
+        "stress_usd": -804.0885000000865,
+        "mt5_15pt_usd": -366.7804999999744,
+        "profit_factor": 0.8058123105388839,
+        "mean_r": {
+          "gross": -0.06304864499310435,
+          "base": -0.12396208612239133,
+          "stress": -0.1951626289044088,
+          "mt5_15pt": -0.0868189665814975
+        },
+        "null_p95": 0.026617574117217633,
+        "weekly_p05": -0.28284592510118084,
+        "without_top5_r": -0.17361118123676292,
+        "max_dd_pct": 7.793726471282603,
+        "daily_dd_pct": 0.6438426756615101,
+        "median_dist_usd": 11.570000000000618,
+        "median_entry_spread_usd": 0.6099999999996726,
+        "reasons": {
+          "target": 55,
+          "time": 21,
+          "stop": 141
+        },
+        "checks": {
+          "min_trades": true,
+          "net_base": false,
+          "net_stress": false,
+          "beats_null": false,
+          "weekly_p05_positive": false,
+          "max_dd_le_5pct": false,
+          "daily_dd_le_2pct": true,
+          "robust_without_top5": false
+        },
+        "passed": false,
+        "rejections": {
+          "no_break_or_gap": 1,
+          "below_min_lot": 33
+        }
+      }
+    }
+  },
+  "combined": {
+    "pure_long_1R": {
+      "trades": 419,
+      "win_rate": 0.43914081145584727,
+      "net_usd": -1209.6165000002914,
+      "stress_usd": -2038.6815000002946,
+      "mt5_15pt_usd": -945.174999999884,
+      "profit_factor": 0.740151073795525,
+      "mean_r": {
+        "gross": -0.06784683843209292,
+        "base": -0.13985584798890313,
+        "stress": -0.23422516613072378,
+        "mt5_15pt": -0.1090652550658821
+      },
+      "null_p95": -0.020340615969494203,
+      "weekly_p05": -0.2092212008424308,
+      "without_top5_r": -0.15348610625931963,
+      "max_dd_pct": 6.76750429970483,
+      "daily_dd_pct": 0.4688469919810978,
+      "median_dist_usd": 6.7885000000005675,
+      "median_entry_spread_usd": 0.49699999999984357,
+      "reasons": {
+        "stop": 217,
+        "target": 171,
+        "time": 31
+      },
+      "checks": {
+        "min_trades": true,
+        "net_base": false,
+        "net_stress": false,
+        "beats_null": false,
+        "weekly_p05_positive": false,
+        "max_dd_le_5pct": false,
+        "daily_dd_le_2pct": true,
+        "robust_without_top5": false
+      },
+      "passed": false
+    },
+    "pure_long_2R": {
+      "trades": 418,
+      "win_rate": 0.35406698564593303,
+      "net_usd": -498.45800000033194,
+      "stress_usd": -1347.2020000003267,
+      "mt5_15pt_usd": -120.25499999986255,
+      "profit_factor": 0.9055816819468704,
+      "mean_r": {
+        "gross": 0.018230939524703987,
+        "base": -0.06647947481803146,
+        "stress": -0.16153450508545847,
+        "mt5_15pt": -0.023061084251227913
+      },
+      "null_p95": 0.004889209229378924,
+      "weekly_p05": -0.15879621005106712,
+      "without_top5_r": -0.09126397924624924,
+      "max_dd_pct": 5.963256966353225,
+      "daily_dd_pct": 0.726079949971159,
+      "median_dist_usd": 6.784250000000384,
+      "median_entry_spread_usd": 0.4964999999999691,
+      "reasons": {
+        "stop": 242,
+        "target": 100,
+        "time": 76
+      },
+      "checks": {
+        "min_trades": true,
+        "net_base": false,
+        "net_stress": false,
+        "beats_null": false,
+        "weekly_p05_positive": false,
+        "max_dd_le_5pct": false,
+        "daily_dd_le_2pct": true,
+        "robust_without_top5": false
+      },
+      "passed": false
+    },
+    "pure_both_1R": {
+      "trades": 590,
+      "win_rate": 0.43389830508474575,
+      "net_usd": -1803.1595000003422,
+      "stress_usd": -2990.268000000331,
+      "mt5_15pt_usd": -1438.5264999998424,
+      "profit_factor": 0.7243514347438341,
+      "mean_r": {
+        "gross": -0.07729640060522817,
+        "base": -0.14998915520844341,
+        "stress": -0.24861885431030434,
+        "mt5_15pt": -0.11960931102614793
+      },
+      "null_p95": -0.06394238895447965,
+      "weekly_p05": -0.21696453963831222,
+      "without_top5_r": -0.15972850392164858,
+      "max_dd_pct": 11.503734194770054,
+      "daily_dd_pct": 0.5558865769452526,
+      "median_dist_usd": 6.888250000000198,
+      "median_entry_spread_usd": 0.5020000000001801,
+      "reasons": {
+        "stop": 318,
+        "target": 247,
+        "time": 25
+      },
+      "checks": {
+        "min_trades": true,
+        "net_base": false,
+        "net_stress": false,
+        "beats_null": false,
+        "weekly_p05_positive": false,
+        "max_dd_le_5pct": false,
+        "daily_dd_le_2pct": true,
+        "robust_without_top5": false
+      },
+      "passed": false
+    },
+    "pure_both_2R": {
+      "trades": 586,
+      "win_rate": 0.33276450511945393,
+      "net_usd": -1360.5320000003767,
+      "stress_usd": -2558.8225000003704,
+      "mt5_15pt_usd": -821.6264999997816,
+      "profit_factor": 0.8215231112623674,
+      "mean_r": {
+        "gross": -0.022824401099897074,
+        "base": -0.11010239763384162,
+        "stress": -0.20907910597710785,
+        "mt5_15pt": -0.06535506039305429
+      },
+      "null_p95": -0.028103587076902563,
+      "weekly_p05": -0.1983648900407476,
+      "without_top5_r": -0.12809948837704987,
+      "max_dd_pct": 8.936067756844313,
+      "daily_dd_pct": 0.7057498373874149,
+      "median_dist_usd": 6.813500000000431,
+      "median_entry_spread_usd": 0.5,
+      "reasons": {
+        "stop": 366,
+        "target": 144,
+        "time": 76
+      },
+      "checks": {
+        "min_trades": true,
+        "net_base": false,
+        "net_stress": false,
+        "beats_null": false,
+        "weekly_p05_positive": false,
+        "max_dd_le_5pct": false,
+        "daily_dd_le_2pct": true,
+        "robust_without_top5": false
+      },
+      "passed": false
+    }
+  },
+  "phase13": {
+    "oos_2004_2017": {
+      "trades": 380,
+      "win_rate": 0.3684210526315789,
+      "mean_r": {
+        "gross": 0.2661735492847757,
+        "base": 0.21734388519648798,
+        "swap": 0.1827919869343496,
+        "stress": 0.09941042458392348
+      },
+      "null_p95": 0.1442412826834004,
+      "side": {
+        "short": {
+          "trades": 174,
+          "mean_r": 0.2756742733015727
+        },
+        "long": {
+          "trades": 206,
+          "mean_r": 0.10433801689601557
+        }
+      },
+      "years": {
+        "2004": {
+          "trades": 16,
+          "net_r": -9.899274182070005,
+          "max_dd_pct": 2.5157749261685165
+        },
+        "2005": {
+          "trades": 26,
+          "net_r": 0.9406212830360221,
+          "max_dd_pct": 1.1161974699213095
+        },
+        "2006": {
+          "trades": 21,
+          "net_r": 15.605433104307401,
+          "max_dd_pct": 0.48061409648813513
+        },
+        "2007": {
+          "trades": 21,
+          "net_r": -2.441756542368708,
+          "max_dd_pct": 1.6279759642961773
+        },
+        "2008": {
+          "trades": 24,
+          "net_r": 9.013986696928601,
+          "max_dd_pct": 1.0335248786248867
+        },
+        "2009": {
+          "trades": 30,
+          "net_r": 2.2312285288430576,
+          "max_dd_pct": 0.821751922113296
+        },
+        "2010": {
+          "trades": 24,
+          "net_r": 0.8837126716842809,
+          "max_dd_pct": 0.9821581939093631
+        },
+        "2011": {
+          "trades": 27,
+          "net_r": 13.217528625382661,
+          "max_dd_pct": 0.4947517722921311
+        },
+        "2012": {
+          "trades": 27,
+          "net_r": -6.008108626646289,
+          "max_dd_pct": 1.7240194339863681
+        },
+        "2013": {
+          "trades": 37,
+          "net_r": 23.182967746629394,
+          "max_dd_pct": 1.3135230210621192
+        },
+        "2014": {
+          "trades": 27,
+          "net_r": 4.6554887390027115,
+          "max_dd_pct": 1.1393425881996984
+        },
+        "2015": {
+          "trades": 37,
+          "net_r": 0.7945181717560937,
+          "max_dd_pct": 2.015684042580114
+        },
+        "2016": {
+          "trades": 37,
+          "net_r": 16.138638918393642,
+          "max_dd_pct": 2.219976196042534
+        },
+        "2017": {
+          "trades": 26,
+          "net_r": 1.1459699001739898,
+          "max_dd_pct": 1.5295144887970136
+        }
+      },
+      "without_top5": 0.06880867746267048,
+      "median_hold_days": 3.083333333333333,
+      "checks": {
+        "net_base": true,
+        "net_after_swap": true,
+        "net_stress": true,
+        "beats_null": true,
+        "years_positive": "True",
+        "short_side_nonnegative": true,
+        "year_max_dd": true,
+        "robust_without_top5": true
+      },
+      "passed": true
+    },
+    "same_period_2024_2026": {
+      "trades": 83,
+      "win_rate": 0.3253012048192771,
+      "mean_r": {
+        "gross": 0.4955208194574913,
+        "base": 0.48150192027342864,
+        "swap": 0.42740628260865804,
+        "stress": 0.35929174575982464
+      },
+      "null_p95": 0.34299014770186964,
+      "side": {
+        "short": {
+          "trades": 33,
+          "mean_r": -0.22440090834129944
+        },
+        "long": {
+          "trades": 50,
+          "mean_r": 0.85759902863563
+        }
+      },
+      "years": {
+        "2024": {
+          "trades": 29,
+          "net_r": 6.574578001757767,
+          "max_dd_pct": 1.8114427756919185
+        },
+        "2025": {
+          "trades": 23,
+          "net_r": 18.39974733478772,
+          "max_dd_pct": 0.6384332980200682
+        },
+        "2026": {
+          "trades": 31,
+          "net_r": 10.500396119973129,
+          "max_dd_pct": 1.253449085575538
+        }
+      },
+      "without_top5": -0.007466219340333037,
+      "median_hold_days": 2.6666666666666665,
+      "checks": {
+        "net_base": true,
+        "net_after_swap": true,
+        "net_stress": true,
+        "beats_null": true,
+        "years_positive": "True",
+        "short_side_nonnegative": false,
+        "year_max_dd": true,
+        "robust_without_top5": false
+      },
+      "passed": false
+    }
+  },
+  "any_pure_orb_passed": false,
+  "promoted": false,
+  "broker_verified": false
+}

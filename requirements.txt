@@ -1,0 +1,21 @@
+# Target: CPython 3.14 x64 on Windows. Direct dependencies, not a lockfile.
+# Step 1: schema checks (sqlite3, datetime and unittest are in Python).
+jsonschema==4.26.0
+
+# Step 3: terminal data, features, training and validation
+MetaTrader5==5.0.5640
+numpy==2.4.4
+pandas==2.3.3
+pyarrow==23.0.1
+tzdata==2026.1
+scikit-learn==1.8.0
+lightgbm==4.6.0
+pandas-market-calendars==5.7.2
+
+# Steps 4-5: external APIs, settings, web server and WebSockets
+httpx==0.28.1
+pydantic==2.13.3
+pydantic-settings==2.14.1
+fastapi==0.136.0
+uvicorn==0.45.0
+websockets==16.0

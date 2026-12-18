@@ -1,0 +1,24 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "account_ref": "demo-lab",
+  "daily_dd_pct": 0.5,
+  "dd_limit_pct": 2.0,
+  "market_asof_utc": "2026-12-15T09:14:30Z",
+  "dxy_change_pct": 0.2,
+  "us10y_change_bp": -2,
+  "calendar_asof_utc": "2026-12-15T09:14:00Z",
+  "events": [
+    {"name": "Simulated CPI", "release_utc": "2026-12-15T10:00:00Z", "source": "fixture"}
+  ],
+  "H4": {
+    "bar_close_utc": "2026-12-15T08:00:00Z",
+    "support": 2590, "resistance": 2610, "atr": 9,
+    "liquidity_zones": [{"low": 2608, "high": 2611}]
+  },
+  "D1": {
+    "bar_close_utc": "2026-12-15T00:00:00Z",
+    "support": 2550, "resistance": 2640, "atr": 38,
+    "liquidity_zones": []
+  }
+}

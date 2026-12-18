@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "ea_health": {
+    "status": "UNKNOWN",
+    "last_seen_utc": null
+  },
+  "ml_health": {
+    "status": "UNKNOWN",
+    "last_seen_utc": null
+  },
+  "desk_health": {
+    "status": "UNKNOWN",
+    "last_seen_utc": null
+  },
+  "account": null,
+  "signal": null,
+  "desk": null,
+  "control": null,
+  "performance": [],
+  "recent_audit": []
+}

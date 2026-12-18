@@ -1,0 +1,94 @@
+{
+  "0": {
+    "trades": 236,
+    "net_pnl": -20.938161943154483,
+    "sharpe": -0.053492224662442245,
+    "profit_factor": 0.989154925725877,
+    "win_rate": 0.4279661016949153,
+    "gaps_over_60s": 0,
+    "max_dd_pct": 4.933271859220813,
+    "day_dd_pct": 1.1163322180821822,
+    "rejections": {
+      "spread": 175,
+      "stale": 0,
+      "size": 0,
+      "news": 6,
+      "dd": 0
+    },
+    "gross": 425.38850000000707,
+    "spread_cost": 293.0605000000163,
+    "slippage": 79.0,
+    "commission": 55.300000000000004,
+    "additional_stress": 0.0,
+    "limit_cap": 18.96616194314513
+  },
+  "5": {
+    "trades": 239,
+    "net_pnl": 32.888950802938865,
+    "sharpe": 0.11903143443936574,
+    "profit_factor": 1.017345267160937,
+    "win_rate": 0.4309623430962343,
+    "gaps_over_60s": 0,
+    "max_dd_pct": 5.007970690693446,
+    "day_dd_pct": 1.1188489149458247,
+    "rejections": {
+      "spread": 171,
+      "stale": 0,
+      "size": 0,
+      "news": 6,
+      "dd": 0
+    },
+    "gross": 477.4935000000164,
+    "spread_cost": 292.5905000000064,
+    "slippage": 79.30000000000001,
+    "commission": 55.510000000000005,
+    "additional_stress": 0.0,
+    "limit_cap": 17.204049197071104
+  },
+  "15": {
+    "trades": 244,
+    "net_pnl": -68.45454452383633,
+    "sharpe": -0.19299418555627984,
+    "profit_factor": 0.9670125924386845,
+    "win_rate": 0.4098360655737705,
+    "gaps_over_60s": 0,
+    "max_dd_pct": 4.945255947253551,
+    "day_dd_pct": 1.1256897994522346,
+    "rejections": {
+      "spread": 142,
+      "stale": 0,
+      "size": 0,
+      "news": 6,
+      "dd": 0
+    },
+    "gross": 396.6365000000062,
+    "spread_cost": 304.52950000000874,
+    "slippage": 82.9,
+    "commission": 58.03,
+    "additional_stress": 0.0,
+    "limit_cap": 19.631544523833732
+  },
+  "31": {
+    "trades": 0,
+    "net_pnl": 0.0,
+    "sharpe": null,
+    "profit_factor": null,
+    "win_rate": null,
+    "gaps_over_60s": 0,
+    "max_dd_pct": 0.0,
+    "day_dd_pct": 0.0,
+    "rejections": {
+      "spread": 0,
+      "stale": 934,
+      "size": 0,
+      "news": 9,
+      "dd": 0
+    },
+    "gross": 0,
+    "spread_cost": 0,
+    "slippage": 0,
+    "commission": 0,
+    "additional_stress": 0,
+    "limit_cap": 0
+  }
+}

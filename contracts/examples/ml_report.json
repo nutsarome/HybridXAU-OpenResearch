@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-12-15T09:15:00Z",
+  "symbol": "XAUUSD",
+  "bar_close_utc": "2026-12-15T09:15:00Z",
+  "valid_until_utc": "2026-12-15T09:30:00Z",
+  "model_id": "lgbm-test-01",
+  "ml_layer": {
+    "regime": "SIDEWAY",
+    "direction_bias": "NEUTRAL",
+    "confidence": 0.78
+  }
+}

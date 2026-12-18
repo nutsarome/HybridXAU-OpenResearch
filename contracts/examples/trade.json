@@ -1,0 +1,12 @@
+{
+  "run_id": "shadow-01",
+  "trade_id": "demo-01",
+  "opened_utc": "2026-12-15T09:15:00Z",
+  "closed_utc": "2026-12-15T10:00:00Z",
+  "side": "BUY",
+  "lots": 0.1,
+  "entry_price": 2600.25,
+  "exit_price": 2602.25,
+  "net_pnl": 19,
+  "signal_timestamp_utc": null
+}

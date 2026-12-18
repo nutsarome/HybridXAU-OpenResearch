@@ -1,0 +1,186 @@
+{
+  "model": "lgb-14014ad427d0",
+  "time": "2026-12-15T03:33:09Z",
+  "dataset": "31f6ed1ddad27766234d3e1c1b3e809e2f234b931250e1189e9db059852601b2",
+  "source_hashes": {
+    "XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "events.csv": "bfc89e2721deda8cf65ad2c307544853856a610eb649e33d5250096b792f7bd1",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "train.py": "3eb280ff3707e00dd0d2c4a1630dcb92f5122c81b7f41b45fbd7bfceb72c7cc8",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba"
+  },
+  "lookahead": [
+    {
+      "cutoff": "2025-07-31T02:00:00Z",
+      "kind": "truncated",
+      "rows": 2017,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 19464
+    },
+    {
+      "cutoff": "2025-07-31T02:00:00Z",
+      "kind": "future_changed",
+      "rows": 2017,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 19464
+    },
+    {
+      "cutoff": "2025-10-01T11:45:00Z",
+      "kind": "truncated",
+      "rows": 2062,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 15387
+    },
+    {
+      "cutoff": "2025-10-01T11:45:00Z",
+      "kind": "future_changed",
+      "rows": 2062,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 15387
+    },
+    {
+      "cutoff": "2025-12-02T00:00:00Z",
+      "kind": "truncated",
+      "rows": 1917,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 11409
+    },
+    {
+      "cutoff": "2025-12-02T00:00:00Z",
+      "kind": "future_changed",
+      "rows": 1917,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 11409
+    },
+    {
+      "cutoff": "2026-01-30T10:45:00Z",
+      "kind": "truncated",
+      "rows": 1877,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 7617
+    },
+    {
+      "cutoff": "2026-01-30T10:45:00Z",
+      "kind": "future_changed",
+      "rows": 1877,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 7617
+    },
+    {
+      "cutoff": "2026-03-31T10:30:00Z",
+      "kind": "truncated",
+      "rows": 1982,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 3760
+    },
+    {
+      "cutoff": "2026-03-31T10:30:00Z",
+      "kind": "future_changed",
+      "rows": 1982,
+      "feature_diffs": 0,
+      "decision_diffs": 0,
+      "future_rows": 3760
+    }
+  ],
+  "range_checks": {
+    "EA_ONLY": {
+      "count": 809,
+      "outside_range": [],
+      "zero_volume": [],
+      "gap_fills": [
+        "18",
+        "25",
+        "125",
+        "145",
+        "152",
+        "262",
+        "268",
+        "399",
+        "433",
+        "444",
+        "452",
+        "468",
+        "481",
+        "551",
+        "577",
+        "700",
+        "731",
+        "745",
+        "795"
+      ],
+      "spread_violations": [],
+      "ambiguous_stop_first": 5
+    },
+    "EA_ML": {
+      "count": 318,
+      "outside_range": [],
+      "zero_volume": [],
+      "gap_fills": [
+        "3",
+        "30",
+        "41",
+        "119",
+        "136",
+        "149",
+        "153",
+        "161",
+        "256",
+        "303",
+        "316"
+      ],
+      "spread_violations": [],
+      "ambiguous_stop_first": 1
+    },
+    "EA_ML_AGENT": {
+      "count": 316,
+      "outside_range": [],
+      "zero_volume": [],
+      "gap_fills": [
+        "3",
+        "30",
+        "41",
+        "119",
+        "136",
+        "149",
+        "153",
+        "161",
+        "254",
+        "301",
+        "314"
+      ],
+      "spread_violations": [],
+      "ambiguous_stop_first": 1
+    }
+  },
+  "alignment": "UTC open plus timeframe. Backward joins. Purged train labels. Event timestamps proxy scheduled releases, no vintage data.",
+  "execution": "OHLC. Delay one full bar. Stops first, price gaps at adverse open. Fixed simulated spread. Target gains capped at limit even on favorable gaps.",
+  "missing": [
+    "actual traded lots and executable volume",
+    "quote-level spread",
+    "tick path",
+    "depth",
+    "broker fill reconciliation and conditional bias",
+    "calendar publication vintages",
+    "financing"
+  ],
+  "stress": {
+    "trades": 312,
+    "win_rate": 0.4423076923076923,
+    "profit_factor": 0.8884714604843909,
+    "sharpe": -1.1179011698488583,
+    "max_dd_pct": 5.756614033101646,
+    "net_pnl": -317.67235867518684,
+    "ambiguous": 1,
+    "gap_bars": 59
+  },
+  "decision": "RESEARCH_ONLY"
+}

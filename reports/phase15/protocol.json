@@ -1,0 +1,60 @@
+{
+  "id": "phase15-multi-asset-ichimoku-h4-v1",
+  "purpose": "Exact replication of frozen Phase 13 Ichimoku H4 (9/26/52 TK cross + Kijun exit, SL 2 ATR) across EURUSD, USDJPY, US100, WTI, BTC alongside XAUUSD benchmark with zero parameter tuning.",
+  "assets": [
+    "XAUUSD",
+    "EURUSD",
+    "USDJPY",
+    "US100",
+    "WTI",
+    "BTC"
+  ],
+  "costs": {
+    "XAUUSD": {
+      "kind": "fixed",
+      "value": 0.47,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5"
+    },
+    "EURUSD": {
+      "kind": "fixed",
+      "value": 0.00018,
+      "swap_long": "2.5",
+      "swap_short": "2.5"
+    },
+    "USDJPY": {
+      "kind": "fixed",
+      "value": 0.02,
+      "swap_long": "2.5",
+      "swap_short": "2.5"
+    },
+    "US100": {
+      "kind": "bps",
+      "value": 2.5,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5"
+    },
+    "WTI": {
+      "kind": "fixed",
+      "value": 0.05,
+      "swap_long": "tbill+2.5",
+      "swap_short": "2.5"
+    },
+    "BTC": {
+      "kind": "bps",
+      "value": 12.0,
+      "swap_long": "tbill+5.0",
+      "swap_short": "tbill+5.0"
+    }
+  },
+  "gates": "Exact same 8 gates as Phase 13 per asset (net_base>0, net_after_swap>0, net_stress>0, beats_null P95, >=60% positive years, short>=0, every year max DD<=5% @0.25%, robust without top 5 trades). Portfolio includes ONLY assets passing all 8 gates. No EA/VETO changes or promotion.",
+  "code": {
+    "phase15.py": "2f5aef7541f43057f626f825027a30408de7f8f153f6d2a551f24a91655ffda2",
+    "phase15_data.py": "3b09aefdf307a1256ad52c51c33fba4d9b924feef232b2c031bf6f9ffc6284d7",
+    "phase13.py": "60287f6d9abd0f87bc9b720551c571088c7cc4450f62a756f1230574063a3fbe",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "manifest.json": "8965cec21cc6c452ef4d68de47027a4226303f7ac9e85dd02c160c70bc197646",
+    "bill.csv": "edf20a29557c3c2a186a9442c38e8da1e28fd7ef90d1f4d5d3394a1770cdcbe4"
+  }
+}

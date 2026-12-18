@@ -1,0 +1,93 @@
+{
+  "id": "phase10-v1",
+  "purpose": "(A) quantify tail risk of the averaging/grid style seen in a TikTok clip; (B) test fixed-rule H1 engines with ATR stops.",
+  "data": "Dukascopy-derived M15 2018-01..2025-11 + Phase 8 verified M15 2025-12..2026-11; H1 resampled. Bar-level, no tick replay.",
+  "cost_usd_per_oz_round_trip": 0.47000000000000003,
+  "cost_parts": {
+    "spread": 0.3,
+    "slip": 0.05,
+    "commission": 7.0,
+    "contract": 100.0,
+    "lot_cap": 0.1,
+    "risk": 0.0025,
+    "dd_limit": 2.0,
+    "min_confidence": 0.6
+  },
+  "engines": {
+    "bbw_breakout": {
+      "sl_atr": 2.0,
+      "tp_atr": 4.0,
+      "max_hold_h1": 48
+    },
+    "rsi_revert": {
+      "sl_atr": 2.0,
+      "tp_atr": 2.0,
+      "max_hold_h1": 24
+    },
+    "adx_pullback": {
+      "sl_atr": 2.0,
+      "tp_atr": 4.0,
+      "max_hold_h1": 48
+    }
+  },
+  "engine_rules": {
+    "bbw_breakout": "Prior-bar BB(20,2) width <= its 120-bar 20th percentile, close beyond the band -> trade the break",
+    "rsi_revert": "ADX(14) < 20 and RSI(14) < 30 buy / > 70 sell",
+    "adx_pullback": "ADX(14) > 25, EMA20 vs EMA50 direction, bar touches EMA20 and closes back on the trend side",
+    "execution": "Signal at H1 close, entry next H1 open, one position per engine, SL before TP inside a bar, gaps fill at open"
+  },
+  "sizing": "0.25% of 10,000 USD per trade (25 USD), lot cap 0.10; fractional lots allowed and counted as below_min_lot",
+  "periods": {
+    "development": [
+      2018,
+      2023
+    ],
+    "validation": [
+      2024,
+      2026
+    ],
+    "reset": "10,000 USD fresh every calendar year"
+  },
+  "modes": {
+    "base": {
+      "cost": 0.47000000000000003,
+      "delay_bars": 0
+    },
+    "stress": {
+      "cost": 0.9400000000000001,
+      "delay_bars": 0
+    },
+    "delay": {
+      "cost": 0.47000000000000003,
+      "delay_bars": 1
+    }
+  },
+  "gates": "Per split and per engine/portfolio: >=70% of years net>0 in base; summed yearly net>0 in base, stress and delay; pooled PF>=1.1; every year max DD<=5% and worst day<=2%; pooled mean R beats random-entry null P95 (200 sims). Both splits must pass. No promotion or EA change either way.",
+  "grid": {
+    "variants": {
+      "flat": {
+        "mult": 1.0,
+        "cap": null
+      },
+      "martingale": {
+        "mult": 1.5,
+        "cap": null
+      },
+      "capped": {
+        "mult": 1.0,
+        "cap": 10
+      }
+    },
+    "rules": "RSI(14) M15 <30 opens buy basket, >70 opens sell basket; add 1 level per 2*ATR(14) M15 against; close basket at avg +/-0.5 step; stop-out at worst intrabar equity <= 50% margin, leverage 1:500",
+    "start_equity": 30000,
+    "reset": "fresh 30,000 USD every calendar year, plus one continuous run 2018-2026 and the clip window"
+  },
+  "code": {
+    "phase10.py": "cbca733549ad2a2842d08d9a906014755333ce3a67cb0e4ceb1fc8bc17f47ba6",
+    "phase10_sim.py": "37249e21768f93409ddfaf3b1fc53eec0565f4aac921903133b1140071d524e1",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "simulation.py": "031fa04b1d181e4e5c0d9c1ef3b5c9024af3586bd6852ab93172fee066d4bdba",
+    "XAUUSD_M15.parquet": "252a193f6cc509cb92f13edfc49e48c0ad99a18597f94c7c81dd0cf16813446f",
+    "bars.parquet": "028b31b6b895110cc5be8fd78e92481291a1f484877be0fe14ba44ad459e9a19"
+  }
+}

@@ -1,0 +1,2 @@
+server,symbol,digits,point,contract,lot_min,lot_step,inferred_server_utc_offset_sec,ticks,first_utc,last_utc,median_points,p95_points,pass40_pct,persist_1000ms_rate,continuous_1000ms_rate,deals_90d,mixed_deals,entry_lots,exit_lots,entry_cost_usd,exit_cost_usd,swap_signed_usd,estimated_commission_fee_rt_usd_lot
+MetaQuotes-Demo,XAUUSD,2,0.01,100.0,0.01,0.01,7200,3110917,2026-11-30T06:29:35Z,2026-12-16T08:29:41Z,15.0,23.0,99.0206,0.9934,0.9924,220,0,1.22,1.22,0.0,0.0,-1.49,0.0

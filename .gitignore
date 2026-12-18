@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.ex5
+*.tmp
+*.log
+runtime/
+artifacts/
+.ruff_cache/

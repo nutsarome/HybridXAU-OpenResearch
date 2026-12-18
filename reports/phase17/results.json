@@ -1,0 +1,627 @@
+{
+  "protocol": "69f819e0cc2177ba50e863baf745875496febf39893c1aeb2f9318fd54da07f1",
+  "runs": {
+    "xau_btc_sol": [
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": null,
+        "forced_slip_pct": 0.0,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2481,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.9,
+        "first_half_cagr_pct": 10.2,
+        "second_half_cagr_pct": 15.67,
+        "max_intraday_dd_pct": 7.24,
+        "worst_daily_dd_pct": 3.46,
+        "monthly_sharpe": 1.15,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9422,
+          "step2_pass_rate": 0.9504,
+          "combined_pass_rate": 0.8955,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0566,
+          "median_months_s1": 7.4,
+          "median_months_s2": 3.4,
+          "median_months_total": 10.8,
+          "iqr_months_total": [
+            5.7,
+            19.7
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 3.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2405,
+        "guard_triggers": 2,
+        "forced_exits": 3,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.48,
+        "first_half_cagr_pct": 9.82,
+        "second_half_cagr_pct": 15.2,
+        "max_intraday_dd_pct": 7.1,
+        "worst_daily_dd_pct": 3.26,
+        "monthly_sharpe": 1.12,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9378,
+          "step2_pass_rate": 0.947,
+          "combined_pass_rate": 0.8881,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.061,
+          "median_months_s1": 7.3,
+          "median_months_s2": 3.4,
+          "median_months_total": 10.7,
+          "iqr_months_total": [
+            5.7,
+            20.0
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 3.5,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2481,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.9,
+        "first_half_cagr_pct": 10.2,
+        "second_half_cagr_pct": 15.67,
+        "max_intraday_dd_pct": 7.24,
+        "worst_daily_dd_pct": 3.46,
+        "monthly_sharpe": 1.15,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9422,
+          "step2_pass_rate": 0.9504,
+          "combined_pass_rate": 0.8955,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0566,
+          "median_months_s1": 7.4,
+          "median_months_s2": 3.4,
+          "median_months_total": 10.8,
+          "iqr_months_total": [
+            5.7,
+            19.7
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 4.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2481,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.9,
+        "first_half_cagr_pct": 10.2,
+        "second_half_cagr_pct": 15.67,
+        "max_intraday_dd_pct": 7.24,
+        "worst_daily_dd_pct": 3.46,
+        "monthly_sharpe": 1.15,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9422,
+          "step2_pass_rate": 0.9504,
+          "combined_pass_rate": 0.8955,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0566,
+          "median_months_s1": 7.4,
+          "median_months_s2": 3.4,
+          "median_months_total": 10.8,
+          "iqr_months_total": [
+            5.7,
+            19.7
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": null,
+        "forced_slip_pct": 0.0,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2481,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 1,
+        "cagr_pct": 19.37,
+        "first_half_cagr_pct": 15.13,
+        "second_half_cagr_pct": 23.76,
+        "max_intraday_dd_pct": 10.62,
+        "worst_daily_dd_pct": 5.08,
+        "monthly_sharpe": 1.14,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.8104,
+          "step2_pass_rate": 0.8704,
+          "combined_pass_rate": 0.7054,
+          "fail_daily_s1": 0.0604,
+          "fail_max_s1": 0.1292,
+          "median_months_s1": 3.9,
+          "median_months_s2": 1.8,
+          "median_months_total": 5.8,
+          "iqr_months_total": [
+            3.0,
+            10.9
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 3.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2382,
+        "guard_triggers": 6,
+        "forced_exits": 11,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 18.54,
+        "first_half_cagr_pct": 14.79,
+        "second_half_cagr_pct": 22.4,
+        "max_intraday_dd_pct": 10.62,
+        "worst_daily_dd_pct": 3.28,
+        "monthly_sharpe": 1.12,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.854,
+          "step2_pass_rate": 0.893,
+          "combined_pass_rate": 0.7626,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.146,
+          "median_months_s1": 4.2,
+          "median_months_s2": 1.9,
+          "median_months_total": 6.1,
+          "iqr_months_total": [
+            3.1,
+            11.6
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 3.5,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2365,
+        "guard_triggers": 4,
+        "forced_exits": 8,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 18.39,
+        "first_half_cagr_pct": 14.93,
+        "second_half_cagr_pct": 21.94,
+        "max_intraday_dd_pct": 11.08,
+        "worst_daily_dd_pct": 3.78,
+        "monthly_sharpe": 1.11,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.8536,
+          "step2_pass_rate": 0.893,
+          "combined_pass_rate": 0.7623,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.1464,
+          "median_months_s1": 4.3,
+          "median_months_s2": 1.9,
+          "median_months_total": 6.2,
+          "iqr_months_total": [
+            3.1,
+            11.6
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC",
+          "SOL"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 4.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2020-08-11",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 6.31,
+        "trades": 653,
+        "mean_r": 0.2427,
+        "guard_triggers": 2,
+        "forced_exits": 3,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 18.91,
+        "first_half_cagr_pct": 14.74,
+        "second_half_cagr_pct": 23.22,
+        "max_intraday_dd_pct": 10.43,
+        "worst_daily_dd_pct": 4.27,
+        "monthly_sharpe": 1.12,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.8536,
+          "step2_pass_rate": 0.8932,
+          "combined_pass_rate": 0.7624,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.1464,
+          "median_months_s1": 4.2,
+          "median_months_s2": 1.9,
+          "median_months_total": 6.1,
+          "iqr_months_total": [
+            3.1,
+            11.5
+          ]
+        }
+      }
+    ],
+    "xau_btc": [
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": null,
+        "forced_slip_pct": 0.0,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3633,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 1,
+        "cagr_pct": 12.12,
+        "first_half_cagr_pct": 16.5,
+        "second_half_cagr_pct": 7.9,
+        "max_intraday_dd_pct": 14.29,
+        "worst_daily_dd_pct": 14.29,
+        "monthly_sharpe": 1.14,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9406,
+          "step2_pass_rate": 0.9718,
+          "combined_pass_rate": 0.9141,
+          "fail_daily_s1": 0.038,
+          "fail_max_s1": 0.0202,
+          "median_months_s1": 7.8,
+          "median_months_s2": 4.0,
+          "median_months_total": 11.8,
+          "iqr_months_total": [
+            6.1,
+            20.9
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 3.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3565,
+        "guard_triggers": 4,
+        "forced_exits": 5,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 11.85,
+        "first_half_cagr_pct": 16.24,
+        "second_half_cagr_pct": 7.62,
+        "max_intraday_dd_pct": 7.57,
+        "worst_daily_dd_pct": 3.32,
+        "monthly_sharpe": 1.16,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9752,
+          "step2_pass_rate": 0.9778,
+          "combined_pass_rate": 0.9536,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0232,
+          "median_months_s1": 8.3,
+          "median_months_s2": 4.1,
+          "median_months_total": 12.4,
+          "iqr_months_total": [
+            6.4,
+            21.8
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 3.5,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3706,
+        "guard_triggers": 3,
+        "forced_exits": 4,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.33,
+        "first_half_cagr_pct": 16.95,
+        "second_half_cagr_pct": 7.9,
+        "max_intraday_dd_pct": 7.57,
+        "worst_daily_dd_pct": 3.82,
+        "monthly_sharpe": 1.17,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9752,
+          "step2_pass_rate": 0.978,
+          "combined_pass_rate": 0.9537,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0236,
+          "median_months_s1": 8.1,
+          "median_months_s2": 4.0,
+          "median_months_total": 12.1,
+          "iqr_months_total": [
+            6.3,
+            21.2
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.5,
+        "guard_pct": 4.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3696,
+        "guard_triggers": 2,
+        "forced_exits": 2,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 12.3,
+        "first_half_cagr_pct": 16.88,
+        "second_half_cagr_pct": 7.9,
+        "max_intraday_dd_pct": 7.57,
+        "worst_daily_dd_pct": 4.28,
+        "monthly_sharpe": 1.17,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9758,
+          "step2_pass_rate": 0.9774,
+          "combined_pass_rate": 0.9537,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.023,
+          "median_months_s1": 8.0,
+          "median_months_s2": 4.0,
+          "median_months_total": 12.1,
+          "iqr_months_total": [
+            6.2,
+            21.3
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": null,
+        "forced_slip_pct": 0.0,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3633,
+        "guard_triggers": 0,
+        "forced_exits": 0,
+        "days_over_5pct_dd": 3,
+        "cagr_pct": 18.28,
+        "first_half_cagr_pct": 25.17,
+        "second_half_cagr_pct": 11.77,
+        "max_intraday_dd_pct": 19.58,
+        "worst_daily_dd_pct": 19.58,
+        "monthly_sharpe": 1.14,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.8644,
+          "step2_pass_rate": 0.9172,
+          "combined_pass_rate": 0.7928,
+          "fail_daily_s1": 0.0668,
+          "fail_max_s1": 0.0688,
+          "median_months_s1": 4.6,
+          "median_months_s2": 2.2,
+          "median_months_total": 6.8,
+          "iqr_months_total": [
+            3.4,
+            12.8
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 3.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 641,
+        "mean_r": 0.3264,
+        "guard_triggers": 12,
+        "forced_exits": 16,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 16.48,
+        "first_half_cagr_pct": 22.19,
+        "second_half_cagr_pct": 11.04,
+        "max_intraday_dd_pct": 11.2,
+        "worst_daily_dd_pct": 3.92,
+        "monthly_sharpe": 1.18,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.9192,
+          "step2_pass_rate": 0.9308,
+          "combined_pass_rate": 0.8556,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.0808,
+          "median_months_s1": 5.1,
+          "median_months_s2": 2.4,
+          "median_months_total": 7.6,
+          "iqr_months_total": [
+            3.8,
+            14.3
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 3.5,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.323,
+        "guard_triggers": 10,
+        "forced_exits": 14,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 16.23,
+        "first_half_cagr_pct": 21.92,
+        "second_half_cagr_pct": 10.8,
+        "max_intraday_dd_pct": 11.2,
+        "worst_daily_dd_pct": 3.92,
+        "monthly_sharpe": 1.14,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.911,
+          "step2_pass_rate": 0.9268,
+          "combined_pass_rate": 0.8443,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.089,
+          "median_months_s1": 5.2,
+          "median_months_s2": 2.4,
+          "median_months_total": 7.7,
+          "iqr_months_total": [
+            3.8,
+            14.5
+          ]
+        }
+      },
+      {
+        "assets": [
+          "XAUUSD",
+          "BTC"
+        ],
+        "risk_pct": 0.75,
+        "guard_pct": 4.0,
+        "forced_slip_pct": 0.25,
+        "overlap_start": "2016-01-01",
+        "overlap_end": "2026-11-30",
+        "overlap_years": 9.71,
+        "trades": 640,
+        "mean_r": 0.3574,
+        "guard_triggers": 7,
+        "forced_exits": 9,
+        "days_over_5pct_dd": 0,
+        "cagr_pct": 17.87,
+        "first_half_cagr_pct": 24.66,
+        "second_half_cagr_pct": 11.44,
+        "max_intraday_dd_pct": 11.2,
+        "worst_daily_dd_pct": 4.35,
+        "monthly_sharpe": 1.15,
+        "ftmo": {
+          "risk_pct": 100.0,
+          "step1_pass_rate": 0.917,
+          "step2_pass_rate": 0.9326,
+          "combined_pass_rate": 0.8552,
+          "fail_daily_s1": 0.0,
+          "fail_max_s1": 0.083,
+          "median_months_s1": 4.9,
+          "median_months_s2": 2.3,
+          "median_months_total": 7.2,
+          "iqr_months_total": [
+            3.6,
+            13.5
+          ]
+        }
+      }
+    ]
+  },
+  "promoted": false,
+  "broker_verified": false
+}

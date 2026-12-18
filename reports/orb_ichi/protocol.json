@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "purpose": "Offline only. No optimisation, promotion or live order. A short December sample is insufficient for acceptance.",
+  "periods": {
+    "orb_unseen": ["2025-07-01", "2026-06-01"],
+    "new_dates": ["2026-12-01", "2026-12-05"]
+  },
+  "source": "Phase 8 public Dukascopy tick feed pinned by year manifest, include only complete sessions. Previous M15 history for warmup. No PnL in Jun-Nov 2026.",
+  "comparison": "sell = first ORB breakout of the day must be down as in prior both arm. hybrid = sell and any active Phase 13 H4 short. Reset USD 10000 per period and arm.",
+  "filter": "UTC H4 Phase 13 TK cross below displaced cloud. Virtual short from next H4 open until 2 H4 ATR stop, first close above Kijun after entry bar, or 300 bars. Only closed bars and highs observed strictly before ORB decision. No extra H4 position.",
+  "intraday": "Prior day_trader ORB, same Phase 6 confidence and regime model fit on 6 months with 4h embargo every 2 months, even partial final folds. Skip blocked events. Same M15 risk, costs, stress, SL/TP and intraday exit as prior protocol. No trades after DD >=5%.",
+  "acceptance": "Apply day_trader.summarize unchanged per period. >=30 total and >=10 each Trend/Sideway, positive base and stressed net in both groups, weekly bootstrap mean R p05 >0, DD <=5%, daily <=2%, no size/gap/late flags. Require both periods and clean causality and execution audits. Report small sample separately."
+}

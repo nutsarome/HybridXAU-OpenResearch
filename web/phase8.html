@@ -1,0 +1,116 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>HybridXAU · Phase 8</title><link rel="stylesheet" href="style.css">
+    <style>.wrap{width:94%;max-width:1110px;padding:28px 0}.row{flex-wrap:wrap}h1{font-size:clamp(22px,4vw,34px);margin:26px 0 4px}
+    article{padding:20px;margin:16px 0;min-width:0}.note{font-size:13px;line-height:1.8}.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .scores article{margin:0}strong{display:block;font:600 26px var(--mono);margin:8px 0}.selected{background:#172536}
+    .view{display:none}#first:checked~#oos,#second:checked~#holdout{display:block}
+    .pick{position:absolute;opacity:0;pointer-events:none}label{cursor:pointer;display:inline-block;padding:10px 14px;color:var(--dim);border-bottom:2px solid var(--edge);margin:5px 0 12px}
+    .pick:focus-visible+label{outline:2px solid var(--blue)}.pick:checked+label{color:var(--gold);border-color:var(--gold)}a:hover{text-decoration:underline}
+    .bar{display:inline-block;width:96px;background:linear-gradient(90deg,transparent 49%,#526075 49% 51%,transparent 51%);height:16px;position:relative}
+    .bar b{position:absolute;height:8px;top:4px;border-radius:2px}@media(max-width:900px){.scores{grid-template-columns:repeat(2,1fr)}article{padding:14px}}
+    @media(max-width:510px){.scores{gap:6px}.scores article{padding:10px;font-size:12px}strong{font-size:18px}label{font-size:12px;padding:8px}}</style></head>
+    <body><main class="wrap"><div class="row between"><a class="gold" href="/#model">← HybridXAU Dashboard</a>
+    <a class="muted" href="phase7.html">Phase 7 · 2025</a><span class="tag gold">RESEARCH ONLY</span></div>
+    <h1>XAUUSD <span class="gold">/</span> Phase 8</h1>
+    <p class="down">ไม่ผ่านเกณฑ์ · 19 มิ.ย. มีไม้ Trend Sell ที่ปิดตามเวลาไม่ได้เพราะขาดราคาประมาณ 53 ชั่วโมง ผล OOS รวมกำไรจำลอง 13.28 USD จากไม้ดังกล่าวเมื่อราคาเปิดอีกครั้ง ยังไม่รวมค่าถือข้ามคืน</p>
+    <p class="note">ราคา tick สาธารณะ 46,257,022 รายการในช่วงทดสอบ · Walk-Forward ฝึก 6 เดือน ทดสอบ 2 เดือน · ผล IUX ยังไม่มีข้อมูลยืนยัน</p>
+    <input class="pick" type="radio" name="period" id="first" checked><label for="first">OOS · มิ.ย.–ก.ย.</label>
+    <input class="pick" type="radio" name="period" id="second"><label for="second">Holdout · ต.ค.–พ.ย.</label>
+    <section class="view" id="oos"><div class="row between"><h2>มิ.ย.–ก.ย. 2026 · พอร์ตรวม</h2><span class="tag gold">ไม่ผ่านเกณฑ์</span></div>
+    <div class="scores">
+    <article>สุทธิหลังต้นทุน · USD<strong><span class="down">-15.19</span></strong><small>เทรด 84 ไม้ · Max DD 2.16%</small></article>
+    <article>ผลจากการรอราคา<strong><span class="down">-45.79</span></strong><small>เทียบกับตรวจครั้งเดียว · USD</small></article>
+    <article>ผลเพิ่มจากโมเดล<strong><span class="up">+99.96</span></strong><small>เทียบกับรออย่างเดียว · USD</small></article>
+    <article>เส้นทางที่ขาดทุน<strong>55.0%</strong><small>Monte Carlo จากยอดปิดวัน</small></article>
+    </div>
+    <article><h2>แยกทดสอบ 4 กลยุทธ์ · USD</h2>
+    <div class="scroll"><table><thead><tr><th>กลยุทธ์</th><th>ไม้เดี่ยว</th><th></th><th>สุทธิเดี่ยว</th>
+    <th>Max DD</th><th>เพิ่มต้นทุน</th><th>ช้า 1 วิ</th><th>ไม้ในพอร์ต</th><th>สุทธิในพอร์ต</th></tr></thead>
+    <tbody><tr><td>Trend Buy</td><td>5</td><td><span class="bar"><b style="left:27.306%;width:22.694%;background:var(--red)"></b></span></td>
+        <td><span class="down">-16.98</span></td><td>0.39%</td>
+        <td><span class="down">-20.42</span></td><td><span class="muted">+0.00</span></td>
+        <td>5</td><td><span class="down">-16.98</span></td></tr><tr><td>Trend Sell</td><td>56</td><td><span class="bar"><b style="left:50.000%;width:49.000%;background:var(--green)"></b></span></td>
+        <td><span class="up">+36.66</span></td><td>1.35%</td>
+        <td><span class="down">-17.38</span></td><td><span class="down">-59.92</span></td>
+        <td>56</td><td><span class="up">+36.66</span></td></tr><tr><td>Sideway Buy</td><td>1</td><td><span class="bar"><b style="left:23.310%;width:26.690%;background:var(--red)"></b></span></td>
+        <td><span class="down">-19.97</span></td><td>0.21%</td>
+        <td><span class="down">-20.57</span></td><td><span class="muted">+0.00</span></td>
+        <td>1</td><td><span class="down">-20.20</span></td></tr><tr><td>Sideway Sell</td><td>22</td><td><span class="bar"><b style="left:30.397%;width:19.603%;background:var(--red)"></b></span></td>
+        <td><span class="down">-14.67</span></td><td>1.06%</td>
+        <td><span class="down">-38.58</span></td><td><span class="muted">+0.00</span></td>
+        <td>22</td><td><span class="down">-14.67</span></td></tr></tbody></table></div>
+    <p class="note">ทุนเดี่ยวกลุ่มละ 10,000 USD · พอร์ตรวมใช้ทุนก้อนเดียวและถือได้ครั้งละหนึ่งไม้ จึงบวกยอดเดี่ยวแทนผลพอร์ตรวมไม่ได้ · ขั้นต่ำ 30 ไม้ต่อกลุ่ม</p></article>
+    <article><h2>เปรียบเทียบการรับราคา</h2>
+    <div class="scroll"><table><thead><tr><th>วิธีจำลอง</th><th>สัญญาณ</th><th>เทรด</th><th>สุทธิ USD</th>
+    <th>Max DD</th><th>DD รายวันสูงสุด</th><th>ไม้ที่มีช่วงห่าง &gt;60 วิ</th></tr></thead>
+    <tbody><tr class=""><td>ตรวจครั้งเดียว</td>
+        <td>1155</td><td>8</td><td><span class="down">-69.35</span></td>
+        <td>1.08%</td><td>0.30%</td><td>0</td></tr><tr class=""><td>รอไม่เกิน 30 วินาที</td>
+        <td>1155</td><td>136</td><td><span class="down">-115.14</span></td>
+        <td>3.41%</td><td>0.65%</td><td>1</td></tr><tr class="selected"><td>รอ + โมเดลสภาพคล่อง</td>
+        <td>453</td><td>84</td><td><span class="down">-15.19</span></td>
+        <td>2.16%</td><td>0.46%</td><td>1</td></tr><tr class=""><td>เพิ่มต้นทุนสองเท่า</td>
+        <td>453</td><td>81</td><td><span class="down">-100.05</span></td>
+        <td>2.36%</td><td>0.48%</td><td>1</td></tr><tr class=""><td>ยืนยันราคาช้าขึ้น 1 วินาที</td>
+        <td>453</td><td>6</td><td><span class="down">-59.92</span></td>
+        <td>0.62%</td><td>0.27%</td><td>0</td></tr></tbody></table></div>
+    <p class="note">สองแถวสุดท้ายใช้โมเดลสภาพคล่องร่วมด้วย · หากตัดไม้ที่ได้ผลดีที่สุดออกจากรายการฐาน ยอดสุทธิจะเหลือ <span class="down">-61.38</span> USD</p></article>
+    <article><h2>Monte Carlo · 10,000 เส้นทาง</h2>
+    <div class="scroll"><table><thead><tr><th>กรณีฐาน</th><th>สัดส่วนขาดทุน</th><th>ช่วงกลาง 95% · USD</th><th>DD สิ้นวัน P95</th></tr></thead>
+    <tbody><tr class="selected"><td>พอร์ตรวม</td><td>55.0%</td><td>-338.07 ถึง +337.14</td><td>3.44%</td></tr><tr><td>Trend Buy</td><td>75.5%</td><td>-67.11 ถึง +23.90</td><td>0.61%</td></tr><tr><td>Trend Sell</td><td>42.2%</td><td>-250.14 ถึง +358.17</td><td>2.61%</td></tr><tr><td>Sideway Buy</td><td>63.8%</td><td>-59.91 ถึง +0.00</td><td>0.60%</td></tr><tr><td>Sideway Sell</td><td>58.3%</td><td>-144.43 ถึง +113.62</td><td>1.46%</td></tr></tbody></table></div>
+    <p class="note">สุ่มบล็อก 5 วัน รวมวันที่มีราคาแต่ไม่มีเทรด ใช้ยอดกำไรขาดทุนเดิมและไม่ปรับขนาด lot ตามเส้นทางจำลอง ความเสี่ยงระหว่างวันอาจสูงกว่าที่เห็นจากยอดปิดวัน ข้อมูลปริมาณน้อยทำให้ค่าประมาณไม่แน่นอน</p></article>
+    </section><section class="view" id="holdout"><div class="row between"><h2>ต.ค.–พ.ย. 2026 · พอร์ตรวม</h2><span class="tag gold">ไม่ผ่านเกณฑ์</span></div>
+    <div class="scores">
+    <article>สุทธิหลังต้นทุน · USD<strong><span class="up">+249.49</span></strong><small>เทรด 60 ไม้ · Max DD 1.06%</small></article>
+    <article>ผลจากการรอราคา<strong><span class="up">+197.24</span></strong><small>เทียบกับตรวจครั้งเดียว · USD</small></article>
+    <article>ผลเพิ่มจากโมเดล<strong><span class="down">-18.94</span></strong><small>เทียบกับรออย่างเดียว · USD</small></article>
+    <article>เส้นทางที่ขาดทุน<strong>6.8%</strong><small>Monte Carlo จากยอดปิดวัน</small></article>
+    </div>
+    <article><h2>แยกทดสอบ 4 กลยุทธ์ · USD</h2>
+    <div class="scroll"><table><thead><tr><th>กลยุทธ์</th><th>ไม้เดี่ยว</th><th></th><th>สุทธิเดี่ยว</th>
+    <th>Max DD</th><th>เพิ่มต้นทุน</th><th>ช้า 1 วิ</th><th>ไม้ในพอร์ต</th><th>สุทธิในพอร์ต</th></tr></thead>
+    <tbody><tr><td>Trend Buy</td><td>14</td><td><span class="bar"><b style="left:43.001%;width:6.999%;background:var(--red)"></b></span></td>
+        <td><span class="down">-39.50</span></td><td>0.76%</td>
+        <td><span class="down">-62.96</span></td><td><span class="up">+16.93</span></td>
+        <td>15</td><td><span class="down">-59.19</span></td></tr><tr><td>Trend Sell</td><td>34</td><td><span class="bar"><b style="left:50.000%;width:49.000%;background:var(--green)"></b></span></td>
+        <td><span class="up">+276.56</span></td><td>0.76%</td>
+        <td><span class="up">+265.36</span></td><td><span class="up">+91.06</span></td>
+        <td>34</td><td><span class="up">+276.56</span></td></tr><tr><td>Sideway Buy</td><td>0</td><td><span class="bar"><b style="left:50.000%;width:0.000%;background:var(--green)"></b></span></td>
+        <td><span class="muted">+0.00</span></td><td>0.00%</td>
+        <td><span class="muted">+0.00</span></td><td><span class="muted">+0.00</span></td>
+        <td>0</td><td><span class="muted">+0.00</span></td></tr><tr><td>Sideway Sell</td><td>10</td><td><span class="bar"><b style="left:50.000%;width:3.980%;background:var(--green)"></b></span></td>
+        <td><span class="up">+22.46</span></td><td>0.33%</td>
+        <td><span class="up">+17.38</span></td><td><span class="up">+14.64</span></td>
+        <td>11</td><td><span class="up">+32.12</span></td></tr></tbody></table></div>
+    <p class="note">ทุนเดี่ยวกลุ่มละ 10,000 USD · พอร์ตรวมใช้ทุนก้อนเดียวและถือได้ครั้งละหนึ่งไม้ จึงบวกยอดเดี่ยวแทนผลพอร์ตรวมไม่ได้ · ขั้นต่ำ 10 ไม้ต่อกลุ่ม</p></article>
+    <article><h2>เปรียบเทียบการรับราคา</h2>
+    <div class="scroll"><table><thead><tr><th>วิธีจำลอง</th><th>สัญญาณ</th><th>เทรด</th><th>สุทธิ USD</th>
+    <th>Max DD</th><th>DD รายวันสูงสุด</th><th>ไม้ที่มีช่วงห่าง &gt;60 วิ</th></tr></thead>
+    <tbody><tr class=""><td>ตรวจครั้งเดียว</td>
+        <td>321</td><td>18</td><td><span class="up">+71.19</span></td>
+        <td>0.50%</td><td>0.46%</td><td>0</td></tr><tr class=""><td>รอไม่เกิน 30 วินาที</td>
+        <td>321</td><td>65</td><td><span class="up">+268.43</span></td>
+        <td>1.09%</td><td>0.64%</td><td>0</td></tr><tr class="selected"><td>รอ + โมเดลสภาพคล่อง</td>
+        <td>292</td><td>60</td><td><span class="up">+249.49</span></td>
+        <td>1.06%</td><td>0.65%</td><td>0</td></tr><tr class=""><td>เพิ่มต้นทุนสองเท่า</td>
+        <td>292</td><td>59</td><td><span class="up">+216.28</span></td>
+        <td>0.96%</td><td>0.66%</td><td>0</td></tr><tr class=""><td>ยืนยันราคาช้าขึ้น 1 วินาที</td>
+        <td>292</td><td>15</td><td><span class="up">+122.62</span></td>
+        <td>0.60%</td><td>0.25%</td><td>0</td></tr></tbody></table></div>
+    <p class="note">สองแถวสุดท้ายใช้โมเดลสภาพคล่องร่วมด้วย · หากตัดไม้ที่ได้ผลดีที่สุดออกจากรายการฐาน ยอดสุทธิจะเหลือ <span class="up">+202.87</span> USD</p></article>
+    <article><h2>Monte Carlo · 10,000 เส้นทาง</h2>
+    <div class="scroll"><table><thead><tr><th>กรณีฐาน</th><th>สัดส่วนขาดทุน</th><th>ช่วงกลาง 95% · USD</th><th>DD สิ้นวัน P95</th></tr></thead>
+    <tbody><tr class="selected"><td>พอร์ตรวม</td><td>6.8%</td><td>-69.22 ถึง +599.37</td><td>1.83%</td></tr><tr><td>Trend Buy</td><td>66.4%</td><td>-198.52 ถึง +70.54</td><td>1.75%</td></tr><tr><td>Trend Sell</td><td>3.1%</td><td>-11.17 ถึง +600.89</td><td>0.98%</td></tr><tr><td>Sideway Buy</td><td colspan="3">ไม่มีรายการให้สุ่ม</td></tr><tr><td>Sideway Sell</td><td>23.9%</td><td>-36.28 ถึง +89.03</td><td>0.49%</td></tr></tbody></table></div>
+    <p class="note">สุ่มบล็อก 5 วัน รวมวันที่มีราคาแต่ไม่มีเทรด ใช้ยอดกำไรขาดทุนเดิมและไม่ปรับขนาด lot ตามเส้นทางจำลอง ความเสี่ยงระหว่างวันอาจสูงกว่าที่เห็นจากยอดปิดวัน ข้อมูลปริมาณน้อยทำให้ค่าประมาณไม่แน่นอน</p></article>
+    </section>
+    <article><h2>สภาพคล่องรายเดือน · ทุกสัญญาณก่อนคิวพอร์ต</h2><div class="scroll"><table>
+    <thead><tr><th>เดือน</th><th>สัญญาณ</th><th>ทันที ≤0.40</th><th>รอ ≤0.40</th><th>ผ่านโมเดล</th><th>ผ่านทั้งคู่</th><th>รอ ≤0.040</th></tr></thead>
+    <tbody><tr><td>2026-06</td><td>321</td><td>2</td>
+    <td>168</td><td>147</td><td>99</td><td>0</td></tr><tr><td>2026-07</td><td>272</td><td>1</td>
+    <td>68</td><td>61</td><td>34</td><td>0</td></tr><tr><td>2026-08</td><td>219</td><td>8</td>
+    <td>88</td><td>94</td><td>68</td><td>0</td></tr><tr><td>2026-09</td><td>343</td><td>2</td>
+    <td>123</td><td>151</td><td>86</td><td>0</td></tr><tr><td>2026-10</td><td>69</td><td>4</td>
+    <td>52</td><td>55</td><td>49</td><td>0</td></tr><tr><td>2026-11</td><td>252</td><td>55</td>
+    <td>228</td><td>237</td><td>216</td><td>0</td></tr></tbody></table></div><p class="note">สเปรด 40 points แปลงเป็น 0.40 เมื่อ point = 0.01 หรือ 0.040 เมื่อ point = 0.001 ตารางนี้ยังไม่หักสถานะที่ถืออยู่และการตรวจความเสี่ยงครั้งสุดท้าย</p></article>
+    <p class="note">ข้อมูล Dukascopy ผ่าน <a class="gold" href="https://github.com/Touhid-HZ/xauusd-tick-data-2026">Touhid-HZ</a> · ค่าคอมมิชชันสมมติ 7 USD/lot ไปกลับ ค่าไถล 0.05 ต่อขา ไม่มีการเชื่อมบัญชีหรือส่งคำสั่งซื้อขายจากหน้านี้</p>
+    </main></body></html>
