@@ -1,0 +1,32 @@
+{
+  "id": "phase19-cme-23y-and-databento-audit-v1",
+  "purpose": "Test Phase 18 GC_GOLD VA Breakout + Order Flow across 23 full years (2004-2026) plus real CME exchange volume H1 (GC=F & NQ=F 2023-2026) and real Databento tick-by-tick CME Order Flow (14.85M NQ.c.0 trades & 247k BTC.c.0 trades on M15) with strict PIT + DSR.",
+  "cme_costs": {
+    "GC_23Y": [
+      "fixed",
+      0.25
+    ],
+    "GC_CME_H1": [
+      "fixed",
+      0.25
+    ],
+    "NQ_CME_H1": [
+      "fixed",
+      0.75
+    ],
+    "NQ_DATABENTO_M15": [
+      "fixed",
+      0.75
+    ],
+    "BTC_DATABENTO_M15": [
+      "bps",
+      8.0
+    ]
+  },
+  "go_gate": "Gold 23Y must be positive in untouched 2004-2017 OOS AND 2018-2022 AND 2023-2026 with Stress 2x > 0 and DSR >= 0.95. Real Databento NQ/BTC M15 must beat pure VA Breakout after real CME fees and survive Stress 2x.",
+  "code": {
+    "phase19_cme_audit.py": "a278fd70ddd2144b566f61c0be14fba4c633395d7afe39a7e129d8b3078550d9",
+    "phase18_orderflow.py": "4a39bcb9219eee40137eb64ce7769016301c8c0eed22905bc71ed29c7a818181",
+    "quant_kit.py": "06c89629c940689d3df35cf4040e61a7b6fcfc76fb547c1951f6255440c5fa64"
+  }
+}

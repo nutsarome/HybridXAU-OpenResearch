@@ -1,0 +1,531 @@
+{
+  "protocol": "b1aec2ca460ca9f5069c1cc0ac65d87313d8c2a7c9a083979cef4637f4ba09da",
+  "pit_all_passed": true,
+  "pit_checks": {
+    "GC_23Y": {
+      "passed": true,
+      "cutoffs_checked": [
+        500,
+        1000
+      ],
+      "problems": [],
+      "non_vacuous": true
+    },
+    "GC_CME_H1": {
+      "passed": true,
+      "cutoffs_checked": [
+        500,
+        1000
+      ],
+      "problems": [],
+      "non_vacuous": true
+    },
+    "NQ_CME_H1": {
+      "passed": true,
+      "cutoffs_checked": [
+        500,
+        1000
+      ],
+      "problems": [],
+      "non_vacuous": true
+    },
+    "NQ_DATABENTO_M15": {
+      "passed": true,
+      "cutoffs_checked": [
+        1329,
+        2658
+      ],
+      "problems": [],
+      "non_vacuous": true
+    },
+    "BTC_DATABENTO_M15": {
+      "passed": true,
+      "cutoffs_checked": [
+        1282,
+        2564
+      ],
+      "problems": [],
+      "non_vacuous": true
+    }
+  },
+  "gold_23y": {
+    "va_breakout_pure": {
+      "stress_2x": {
+        "2004-2017": -0.0136,
+        "2018-2022": -0.0167,
+        "2023-2026": 0.0811,
+        "2004-2026": 0.0026
+      },
+      "2004-2017": {
+        "period": "2004-2017",
+        "trades": 3480,
+        "mean_r": 0.0417,
+        "sum_r": 145.0,
+        "win_rate": 0.3049,
+        "pos_years": "10/14",
+        "audit": {
+          "n_obs": 4952,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.01868,
+          "sr_ann": 0.296,
+          "skew": 4.774,
+          "pearson_kurt": 66.486,
+          "psr": 0.9151,
+          "dsr": 0.6078,
+          "min_trl_obs": 7110.3,
+          "min_trl_years": 28.22,
+          "passed_dsr": false
+        }
+      },
+      "2018-2022": {
+        "period": "2018-2022",
+        "trades": 1337,
+        "mean_r": 0.0221,
+        "sum_r": 29.55,
+        "win_rate": 0.2723,
+        "pos_years": "3/5",
+        "audit": {
+          "n_obs": 1826,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.01373,
+          "sr_ann": 0.218,
+          "skew": 2.777,
+          "pearson_kurt": 17.423,
+          "psr": 0.7249,
+          "dsr": 0.3175,
+          "min_trl_obs": 13826.5,
+          "min_trl_years": 54.87,
+          "passed_dsr": false
+        }
+      },
+      "2023-2026": {
+        "period": "2023-2026",
+        "trades": 1045,
+        "mean_r": 0.0999,
+        "sum_r": 104.39,
+        "win_rate": 0.3043,
+        "pos_years": "4/4",
+        "audit": {
+          "n_obs": 1430,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.05342,
+          "sr_ann": 0.848,
+          "skew": 2.759,
+          "pearson_kurt": 17.412,
+          "psr": 0.9851,
+          "dsr": 0.8509,
+          "min_trl_obs": 820.5,
+          "min_trl_years": 3.26,
+          "passed_dsr": false
+        }
+      },
+      "2004-2026": {
+        "period": "2004-2026",
+        "trades": 5862,
+        "mean_r": 0.0476,
+        "sum_r": 278.94,
+        "win_rate": 0.2973,
+        "pos_years": "17/23",
+        "audit": {
+          "n_obs": 8208,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.02342,
+          "sr_ann": 0.372,
+          "skew": 4.001,
+          "pearson_kurt": 47.753,
+          "psr": 0.9868,
+          "dsr": 0.8685,
+          "min_trl_obs": 4504.9,
+          "min_trl_years": 17.88,
+          "passed_dsr": false
+        }
+      }
+    },
+    "va_breakout_orderflow": {
+      "stress_2x": {
+        "2004-2017": 0.0146,
+        "2018-2022": -0.0305,
+        "2023-2026": 0.1286,
+        "2004-2026": 0.0252
+      },
+      "2004-2017": {
+        "period": "2004-2017",
+        "trades": 2758,
+        "mean_r": 0.0701,
+        "sum_r": 193.34,
+        "win_rate": 0.3194,
+        "pos_years": "12/14",
+        "audit": {
+          "n_obs": 4952,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.02758,
+          "sr_ann": 0.438,
+          "skew": 5.666,
+          "pearson_kurt": 88.088,
+          "psr": 0.9818,
+          "dsr": 0.8309,
+          "min_trl_obs": 3061.9,
+          "min_trl_years": 12.15,
+          "passed_dsr": false
+        }
+      },
+      "2018-2022": {
+        "period": "2018-2022",
+        "trades": 1038,
+        "mean_r": 0.0085,
+        "sum_r": 8.78,
+        "win_rate": 0.2707,
+        "pos_years": "3/5",
+        "audit": {
+          "n_obs": 1826,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.00728,
+          "sr_ann": 0.116,
+          "skew": 3.453,
+          "pearson_kurt": 23.181,
+          "psr": 0.6236,
+          "dsr": 0.2265,
+          "min_trl_obs": 49775.4,
+          "min_trl_years": 197.52,
+          "passed_dsr": false
+        }
+      },
+      "2023-2026": {
+        "period": "2023-2026",
+        "trades": 842,
+        "mean_r": 0.1472,
+        "sum_r": 123.9,
+        "win_rate": 0.3183,
+        "pos_years": "4/4",
+        "audit": {
+          "n_obs": 1430,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.06682,
+          "sr_ann": 1.061,
+          "skew": 3.373,
+          "pearson_kurt": 23.866,
+          "psr": 0.9976,
+          "dsr": 0.9503,
+          "min_trl_obs": 485.9,
+          "min_trl_years": 1.93,
+          "passed_dsr": true
+        }
+      },
+      "2004-2026": {
+        "period": "2004-2026",
+        "trades": 4638,
+        "mean_r": 0.0703,
+        "sum_r": 326.02,
+        "win_rate": 0.3083,
+        "pos_years": "19/23",
+        "audit": {
+          "n_obs": 8208,
+          "periods_per_year": 252.0,
+          "n_trials": 4,
+          "sr_per_period": 0.02992,
+          "sr_ann": 0.475,
+          "skew": 4.821,
+          "pearson_kurt": 64.301,
+          "psr": 0.9982,
+          "dsr": 0.9623,
+          "min_trl_obs": 2630.6,
+          "min_trl_years": 10.44,
+          "passed_dsr": true
+        }
+      }
+    }
+  },
+  "cme_h1_real_vol": [
+    {
+      "market": "GC_CME_H1",
+      "strategy": "va_breakout_pure",
+      "trades": 641,
+      "mean_r": 0.0289,
+      "stress_r": 0.0143,
+      "sum_r": 18.52,
+      "audit": {
+        "n_obs": 876,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": 0.01696,
+        "sr_ann": 0.269,
+        "skew": 3.26,
+        "pearson_kurt": 27.182,
+        "psr": 0.6969,
+        "dsr": 0.2857,
+        "min_trl_obs": 8910.0,
+        "min_trl_years": 35.36,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "GC_CME_H1",
+      "strategy": "va_breakout_orderflow",
+      "trades": 498,
+      "mean_r": 0.0361,
+      "stress_r": 0.0213,
+      "sum_r": 17.96,
+      "audit": {
+        "n_obs": 876,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": 0.01773,
+        "sr_ann": 0.281,
+        "skew": 4.028,
+        "pearson_kurt": 35.614,
+        "psr": 0.7066,
+        "dsr": 0.2923,
+        "min_trl_obs": 8015.9,
+        "min_trl_years": 31.81,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "NQ_CME_H1",
+      "strategy": "va_breakout_pure",
+      "trades": 616,
+      "mean_r": -0.056,
+      "stress_r": -0.0623,
+      "sum_r": -34.51,
+      "audit": {
+        "n_obs": 876,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.03124,
+        "sr_ann": -0.496,
+        "skew": 2.531,
+        "pearson_kurt": 19.257,
+        "psr": 0.1873,
+        "dsr": 0.0288,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "NQ_CME_H1",
+      "strategy": "va_breakout_orderflow",
+      "trades": 483,
+      "mean_r": -0.0134,
+      "stress_r": -0.0198,
+      "sum_r": -6.48,
+      "audit": {
+        "n_obs": 876,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.00664,
+        "sr_ann": -0.105,
+        "skew": 2.618,
+        "pearson_kurt": 19.108,
+        "psr": 0.4228,
+        "dsr": 0.1079,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    }
+  ],
+  "databento_m15": [
+    {
+      "market": "NQ_DATABENTO_M15",
+      "bars_m15": 3987,
+      "strategy": "va_breakout_pure",
+      "trades": 85,
+      "mean_r": 0.3528,
+      "stress_r": 0.344,
+      "sum_r": 29.99,
+      "win_rate": 0.2941,
+      "audit": {
+        "n_obs": 60,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": 0.15921,
+        "sr_ann": 2.527,
+        "skew": 0.784,
+        "pearson_kurt": 4.351,
+        "psr": 0.9018,
+        "dsr": 0.5716,
+        "min_trl_obs": 96.7,
+        "min_trl_years": 0.38,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "NQ_DATABENTO_M15",
+      "bars_m15": 3987,
+      "strategy": "va_breakout_orderflow",
+      "trades": 49,
+      "mean_r": 0.547,
+      "stress_r": 0.5375,
+      "sum_r": 26.8,
+      "win_rate": 0.2857,
+      "audit": {
+        "n_obs": 60,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": 0.16372,
+        "sr_ann": 2.599,
+        "skew": 1.436,
+        "pearson_kurt": 6.332,
+        "psr": 0.9201,
+        "dsr": 0.5908,
+        "min_trl_obs": 81.8,
+        "min_trl_years": 0.32,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "NQ_DATABENTO_M15",
+      "bars_m15": 3987,
+      "strategy": "va_reversion_orderflow",
+      "trades": 53,
+      "mean_r": -0.5202,
+      "stress_r": -0.5342,
+      "sum_r": -27.57,
+      "win_rate": 0.3396,
+      "audit": {
+        "n_obs": 60,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.37124,
+        "sr_ann": -5.893,
+        "skew": -1.808,
+        "pearson_kurt": 8.469,
+        "psr": 0.0001,
+        "dsr": 0.0,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "NQ_DATABENTO_M15",
+      "bars_m15": 3987,
+      "strategy": "orderflow_cvd_breakout",
+      "trades": 20,
+      "mean_r": -0.1573,
+      "stress_r": -0.1686,
+      "sum_r": -3.15,
+      "win_rate": 0.45,
+      "audit": {
+        "n_obs": 60,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.09409,
+        "sr_ann": -1.494,
+        "skew": 1.385,
+        "pearson_kurt": 13.388,
+        "psr": 0.2509,
+        "dsr": 0.0495,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "BTC_DATABENTO_M15",
+      "bars_m15": 3846,
+      "strategy": "va_breakout_pure",
+      "trades": 89,
+      "mean_r": -0.106,
+      "stress_r": -0.2348,
+      "sum_r": -9.44,
+      "win_rate": 0.236,
+      "audit": {
+        "n_obs": 59,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.06397,
+        "sr_ann": -1.016,
+        "skew": 0.595,
+        "pearson_kurt": 2.891,
+        "psr": 0.3164,
+        "dsr": 0.0656,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "BTC_DATABENTO_M15",
+      "bars_m15": 3846,
+      "strategy": "va_breakout_orderflow",
+      "trades": 64,
+      "mean_r": 0.0728,
+      "stress_r": -0.0567,
+      "sum_r": 4.66,
+      "win_rate": 0.2656,
+      "audit": {
+        "n_obs": 59,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": 0.0362,
+        "sr_ann": 0.575,
+        "skew": 0.963,
+        "pearson_kurt": 4.081,
+        "psr": 0.6104,
+        "dsr": 0.2148,
+        "min_trl_obs": 1995.6,
+        "min_trl_years": 7.92,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "BTC_DATABENTO_M15",
+      "bars_m15": 3846,
+      "strategy": "va_reversion_orderflow",
+      "trades": 55,
+      "mean_r": -0.2586,
+      "stress_r": -0.4419,
+      "sum_r": -14.22,
+      "win_rate": 0.4727,
+      "audit": {
+        "n_obs": 59,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.21562,
+        "sr_ann": -3.423,
+        "skew": -0.412,
+        "pearson_kurt": 4.601,
+        "psr": 0.0463,
+        "dsr": 0.0029,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    },
+    {
+      "market": "BTC_DATABENTO_M15",
+      "bars_m15": 3846,
+      "strategy": "orderflow_cvd_breakout",
+      "trades": 94,
+      "mean_r": -0.1123,
+      "stress_r": -0.2579,
+      "sum_r": -10.56,
+      "win_rate": 0.2872,
+      "audit": {
+        "n_obs": 59,
+        "periods_per_year": 252.0,
+        "n_trials": 4,
+        "sr_per_period": -0.0845,
+        "sr_ann": -1.341,
+        "skew": 1.431,
+        "pearson_kurt": 5.744,
+        "psr": 0.2724,
+        "dsr": 0.0553,
+        "min_trl_obs": null,
+        "min_trl_years": null,
+        "passed_dsr": false
+      }
+    }
+  ],
+  "verdict": "PASS \u2014 \u0e1c\u0e48\u0e32\u0e19\u0e17\u0e38\u0e01\u0e22\u0e38\u0e04 23 \u0e1b\u0e35\u0e41\u0e25\u0e30 DSR \u2265 0.95",
+  "promoted": false
+}
