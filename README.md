@@ -1,10 +1,10 @@
-# HybridXAU · Open Quantitative Research & MT5 EA Framework (Phases 1–17)
+# HybridXAU · Open Quantitative Research & MT5 EA Framework (Phases 1–20)
 
 > **Open Research Notice:** โปรเจกต์นี้เป็นงานวิจัยเชิงปริมาณแบบเปิด (Open Research) สำหรับการศึกษา ทดสอบซ้ำ และพัฒนาต่อยอดใน **Offline Backtest / MT5 Strategy Tester / Demo เท่านั้น** ไม่ใช่คำแนะนำการลงทุน EA ทุกตัวบล็อกบัญชี Real โดยอัตโนมัติ
 
 **AI ทุกตัวเริ่มที่ [AI_HANDOFF.md](AI_HANDOFF.md)** อ่านบริบทและรายการล่าสุดทุกครั้งก่อนรับงาน บันทึกเมื่อเริ่มงาน หลังทำงานแต่ละส่วนหรือเมื่อข้อมูลเปลี่ยน และก่อนส่งต่อ ใช้ไฟล์เดียวกันทั้ง Antigravity, Claude Code และ Codex
 
-## สรุปผลการวิจัยฉบับสมบูรณ์ (Phases 6–17)
+## สรุปผลการวิจัยฉบับสมบูรณ์ (Phases 6–20)
 
 | Phase | แนวทางที่ทดสอบ | ผลลัพธ์ | รายงาน |
 |---|---|---|---|
@@ -14,10 +14,14 @@
 | **Phase 14** | Day Trader ORB (Pure 100% & กรองด้วย Phase 6/Ichimoku) บน Real Ticks | ❌ ไม่ผ่านทุกแบบ (0/4, ขาดทุนสุทธิ 12/12 ช่อง) | [Phase 14](reports/phase14/RESULTS.md) · [ORB](reports/day_trader/RESULTS.md) |
 | **Phase 15–16** | นำกฎ Phase 13 ตัวเดิมเป๊ะ (ไม่จูนค่า) สแกนเพิ่ม **13 ตลาดใหม่** + FTMO Daily MTM | ✅ ผ่านเพิ่ม **`BTC`** และ **`SOL`** (รวมพอร์ต 3 ตลาด `XAUUSD+BTC+SOL` ได้ ~9 ไม้/เดือน, Sharpe `1.25`) · Non-Crypto ใหม่ตก 10/10 | [Phase 15](reports/phase15/RESULTS.md) · [Phase 16](reports/phase16/RESULTS.md) |
 | **Phase 17** | **Daily Equity Lock Guard (`-3.0%/-3.5%/-4.0%`)** แบบ State-Machine ทีละแท่ง H4 + **`Phase17Portfolio.mq5`** | ✅ Guard ลด Daily DD Fail เหลือ `0.0%` โดยไม่ทำลาย edge · เหมาะเป็น **พอร์ตส่วนตัว `XAUUSD+BTC+SOL`** (`0.50%` CAGR ~`12.9%`, Max DD `7.24%`) | [Phase 17](reports/phase17/RESULTS.md) · [MT5 Tester](reports/phase17_mt5/RESULTS.md) |
+| **Quant Kit** | **Point-in-Time Audit + Deflated Sharpe (`DSR`) + Volatility Targeting (`CME_PRESETS`)** | ✅ ชุดเครื่องมือ Standalone สำหรับ Futures / Order Flow (`GC/MGC/NQ/MNQ/ES`) | [quant_kit.py](src/research/quant_kit.py) · [Blueprint](reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md) |
+| **Phase 18–19** | **Futures Prior-Day VA Breakout + Order Flow (Delta/CVD)** ทองคำ **23 ปี (`2004–2026`)** + Databento CME แท้ (`NQ` 14.85M เทรด) | ✅ **`GC` 23 ปี ผ่านครบ (`4,638` ไม้, `+326R`, บวก `19/23` ปี, `DSR = 0.962`, PIT 100%)** · `NQ` Databento M15 `+0.547R` (60 วัน) | [Phase 18](reports/phase18/RESULTS.md) · [Phase 19](reports/phase19/RESULTS.md) |
+| **Phase 20** | **พอร์ตรวม Phase 13 (H4) + Phase 19 (H1)** + **`Phase19VABreakout.mq5`** บน MT5 (รวม 11.1M Real Ticks) | ✅ ทอง 23 ปี `corr = -0.011`, **`DSR = 0.998`** · พอร์ตเต็ม `P13(3 ตลาด)+P19(GC 0.5x)` Sharpe `1.31`, CAGR `18.73%/ปี` · MT5 Real Ticks PF `1.30` | [Phase 20](reports/phase20/RESULTS.md) · [MT5 Tester](reports/phase19_mt5/RESULTS.md) |
 
 ## MT5 Expert Advisors & Scripts พร้อมทดสอบซ้ำ
 
-- **[Phase17Portfolio.mq5](mql5/Experts/Phase17Portfolio/Phase17Portfolio.mq5)** *(แนะนำล่าสุด)* — Phase 13 Ichimoku H4 + **Phase 17 Daily Equity Lock Guard** แชร์ `InpMagic` ข้ามหลายกราฟ (`XAUUSD`, `BTCUSD`, `SOLUSD`), รองรับ `InpMaxSpreadBps` สำหรับหลายสินทรัพย์, บล็อกบัญชี Real และค่าเริ่มต้น Demo เป็น log-only
+- **[Phase17Portfolio.mq5](mql5/Experts/Phase17Portfolio/Phase17Portfolio.mq5)** — Phase 13 Ichimoku H4 + **Daily Equity Lock Guard** แชร์ `InpMagic = 17001` ข้ามหลายกราฟ (`XAUUSD`, `BTCUSD`, `SOLUSD`), รองรับ `InpMaxSpreadBps`, บล็อกบัญชี Real และค่าเริ่มต้น Demo เป็น log-only
+- **[Phase19VABreakout.mq5](mql5/Experts/Phase19VABreakout/Phase19VABreakout.mq5)** — Phase 19 **Prior-Day 70% Value Area Breakout + H1 Delta/CVD** (`InpMagic = 19001`, Strictly PIT) + Daily Equity Lock Guard, รันคู่กับ `Phase17Portfolio` ได้ทันที
 - **[Phase13Tester.mq5](mql5/Experts/Phase13Tester/Phase13Tester.mq5)** — รุ่น Strategy Tester มาตรฐานสำหรับ Phase 13 (ไม่มี Daily Lock)
 - **[DemoCosts.mq5](mql5/Scripts/DemoCosts.mq5)** — สคริปต์วัด Spread, Swap, Commission, Contract Spec จริงจากบัญชี MT5 Demo ทุกโบรกเกอร์
 - **[HybridXAU.mq5](mql5/Experts/HybridXAU/HybridXAU.mq5)** — โครงสร้าง EA 3-Layer เดิม (Step 2–5) สำหรับงานวิจัยสถาปัตยกรรม
