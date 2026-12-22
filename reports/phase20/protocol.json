@@ -1,0 +1,11 @@
+{
+  "id": "phase20-combined-p13-p19-portfolio-v1",
+  "purpose": "Combine the two DSR>=0.95 verified Gold edges \u2014 Phase 13 (Ichimoku H4) and Phase 19 (Prior-Day VA Breakout + Order Flow H1) \u2014 over 23 full years (2004-2026) and alongside BTC+SOL (2020-2026) with zero parameter re-tuning.",
+  "code": {
+    "phase20_combined.py": "0224971cf82614d3d763cdddc6e54e423082f6db7c564caf7cd44f4283778895",
+    "phase19_cme_audit.py": "a278fd70ddd2144b566f61c0be14fba4c633395d7afe39a7e129d8b3078550d9",
+    "phase18_orderflow.py": "4a39bcb9219eee40137eb64ce7769016301c8c0eed22905bc71ed29c7a818181",
+    "phase16.py": "efb8d6adfeceee6aefc196956a59039a134a9cbf3a958e1ba75f5140ade846f5",
+    "quant_kit.py": "06c89629c940689d3df35cf4040e61a7b6fcfc76fb547c1951f6255440c5fa64"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "protocol": "9a485bb8f8a812119c8f3a681dfcf58c9410f8a10b4b59f3d1a2727a6cc1a1ef",
+  "gold_corr_daily": -0.0115,
+  "gold_corr_monthly": 0.2643,
+  "gold_23y_comparison": [
+    {
+      "label": "Phase 13 \u0e40\u0e14\u0e35\u0e48\u0e22\u0e27 (Ichimoku H4)",
+      "start": "2004-06-01",
+      "end": "2026-11-30",
+      "years": 22.5,
+      "risk_pct": 0.5,
+      "r_per_year": 5.4,
+      "cagr_pct": 2.6,
+      "max_dd_pct": 9.1,
+      "worst_day_pct": 1.04,
+      "pos_years": "16/23",
+      "monthly_sharpe": 0.54,
+      "daily_sharpe": 0.428,
+      "dsr": 0.9533,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.7312,
+        "step2_pass_rate": 0.8774,
+        "combined_pass_rate": 0.6416,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0424,
+        "median_months_s1": 25.2,
+        "median_months_s2": 13.7,
+        "median_months_total": 38.9,
+        "iqr_months_total": [
+          21.6,
+          64.3
+        ]
+      }
+    },
+    {
+      "label": "Phase 19 \u0e40\u0e14\u0e35\u0e48\u0e22\u0e27 (GC VA Breakout H1)",
+      "start": "2004-06-01",
+      "end": "2026-11-30",
+      "years": 22.5,
+      "risk_pct": 0.5,
+      "r_per_year": 14.49,
+      "cagr_pct": 6.67,
+      "max_dd_pct": 26.06,
+      "worst_day_pct": 3.06,
+      "pos_years": "19/23",
+      "monthly_sharpe": 0.63,
+      "daily_sharpe": 0.475,
+      "dsr": 0.9623,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.7622,
+        "step2_pass_rate": 0.8374,
+        "combined_pass_rate": 0.6383,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.2374,
+        "median_months_s1": 7.0,
+        "median_months_s2": 3.0,
+        "median_months_total": 10.0,
+        "iqr_months_total": [
+          5.1,
+          18.9
+        ]
+      }
+    },
+    {
+      "label": "\u0e23\u0e27\u0e21 P13 (1.0x) + P19 (0.5x)",
+      "start": "2004-06-01",
+      "end": "2026-11-30",
+      "years": 22.5,
+      "risk_pct": 0.5,
+      "r_per_year": 12.65,
+      "cagr_pct": 6.18,
+      "max_dd_pct": 19.55,
+      "worst_day_pct": 1.55,
+      "pos_years": "18/23",
+      "monthly_sharpe": 0.74,
+      "daily_sharpe": 0.642,
+      "dsr": 0.9982,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.894,
+        "step2_pass_rate": 0.9176,
+        "combined_pass_rate": 0.8203,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0932,
+        "median_months_s1": 12.3,
+        "median_months_s2": 5.3,
+        "median_months_total": 17.5,
+        "iqr_months_total": [
+          9.3,
+          32.2
+        ]
+      }
+    },
+    {
+      "label": "\u0e23\u0e27\u0e21 P13 (1.0x) + P19 (1.0x)",
+      "start": "2004-06-01",
+      "end": "2026-11-30",
+      "years": 22.5,
+      "risk_pct": 0.5,
+      "r_per_year": 19.89,
+      "cagr_pct": 9.45,
+      "max_dd_pct": 30.95,
+      "worst_day_pct": 3.06,
+      "pos_years": "18/23",
+      "monthly_sharpe": 0.73,
+      "daily_sharpe": 0.605,
+      "dsr": 0.9954,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.7774,
+        "step2_pass_rate": 0.8358,
+        "combined_pass_rate": 0.6498,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.2226,
+        "median_months_s1": 5.6,
+        "median_months_s2": 2.4,
+        "median_months_total": 8.0,
+        "iqr_months_total": [
+          4.0,
+          14.9
+        ]
+      }
+    }
+  ],
+  "full_portfolio_2020_2026": [
+    {
+      "label": "P13 (XAU+BTC+SOL) @0.50%",
+      "start": "2020-08-15",
+      "end": "2026-11-30",
+      "years": 6.29,
+      "risk_pct": 0.5,
+      "r_per_year": 28.2,
+      "cagr_pct": 14.44,
+      "max_dd_pct": 5.79,
+      "worst_day_pct": 1.6,
+      "pos_years": "7/7",
+      "monthly_sharpe": 1.22,
+      "daily_sharpe": 1.047,
+      "dsr": 0.9634,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.9548,
+        "step2_pass_rate": 0.9608,
+        "combined_pass_rate": 0.9174,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0444,
+        "median_months_s1": 7.4,
+        "median_months_s2": 3.6,
+        "median_months_total": 11.0,
+        "iqr_months_total": [
+          5.6,
+          19.9
+        ]
+      }
+    },
+    {
+      "label": "P13(3\u0e15\u0e25\u0e32\u0e14) + P19(GC 0.5x) @0.35%",
+      "start": "2020-08-15",
+      "end": "2026-11-30",
+      "years": 6.29,
+      "risk_pct": 0.35,
+      "r_per_year": 35.91,
+      "cagr_pct": 12.95,
+      "max_dd_pct": 9.6,
+      "worst_day_pct": 1.27,
+      "pos_years": "5/7",
+      "monthly_sharpe": 1.31,
+      "daily_sharpe": 1.177,
+      "dsr": 0.9845,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.35,
+        "step1_pass_rate": 0.9758,
+        "step2_pass_rate": 0.9778,
+        "combined_pass_rate": 0.9541,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0234,
+        "median_months_s1": 7.9,
+        "median_months_s2": 3.8,
+        "median_months_total": 11.7,
+        "iqr_months_total": [
+          6.5,
+          20.6
+        ]
+      }
+    },
+    {
+      "label": "P13(3\u0e15\u0e25\u0e32\u0e14) + P19(GC 0.5x) @0.50%",
+      "start": "2020-08-15",
+      "end": "2026-11-30",
+      "years": 6.29,
+      "risk_pct": 0.5,
+      "r_per_year": 35.91,
+      "cagr_pct": 18.73,
+      "max_dd_pct": 13.51,
+      "worst_day_pct": 1.81,
+      "pos_years": "5/7",
+      "monthly_sharpe": 1.31,
+      "daily_sharpe": 1.177,
+      "dsr": 0.9845,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.9292,
+        "step2_pass_rate": 0.943,
+        "combined_pass_rate": 0.8762,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0706,
+        "median_months_s1": 5.0,
+        "median_months_s2": 2.5,
+        "median_months_total": 7.5,
+        "iqr_months_total": [
+          4.0,
+          13.6
+        ]
+      }
+    },
+    {
+      "label": "P13(3\u0e15\u0e25\u0e32\u0e14) + P19(GC 1.0x) @0.35%",
+      "start": "2020-08-15",
+      "end": "2026-11-30",
+      "years": 6.29,
+      "risk_pct": 0.35,
+      "r_per_year": 43.63,
+      "cagr_pct": 15.74,
+      "max_dd_pct": 16.24,
+      "worst_day_pct": 2.03,
+      "pos_years": "5/7",
+      "monthly_sharpe": 1.22,
+      "daily_sharpe": 1.104,
+      "dsr": 0.9589,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.35,
+        "step1_pass_rate": 0.9222,
+        "step2_pass_rate": 0.935,
+        "combined_pass_rate": 0.8623,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.0778,
+        "median_months_s1": 5.4,
+        "median_months_s2": 2.5,
+        "median_months_total": 7.9,
+        "iqr_months_total": [
+          4.2,
+          14.5
+        ]
+      }
+    },
+    {
+      "label": "P13(3\u0e15\u0e25\u0e32\u0e14) + P19(GC 1.0x) @0.50%",
+      "start": "2020-08-15",
+      "end": "2026-11-30",
+      "years": 6.29,
+      "risk_pct": 0.5,
+      "r_per_year": 43.63,
+      "cagr_pct": 22.74,
+      "max_dd_pct": 22.51,
+      "worst_day_pct": 2.9,
+      "pos_years": "5/7",
+      "monthly_sharpe": 1.22,
+      "daily_sharpe": 1.104,
+      "dsr": 0.9589,
+      "passed_dsr": true,
+      "ftmo": {
+        "risk_pct": 0.5,
+        "step1_pass_rate": 0.8446,
+        "step2_pass_rate": 0.883,
+        "combined_pass_rate": 0.7458,
+        "fail_daily_s1": 0.0,
+        "fail_max_s1": 0.1554,
+        "median_months_s1": 3.3,
+        "median_months_s2": 1.5,
+        "median_months_total": 4.7,
+        "iqr_months_total": [
+          2.4,
+          8.7
+        ]
+      }
+    }
+  ],
+  "promoted": false
+}
