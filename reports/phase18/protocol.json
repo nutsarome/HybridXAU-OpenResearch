@@ -1,0 +1,27 @@
+{
+  "id": "phase18-futures-orderflow-pilot-v1",
+  "purpose": "Pilot evaluation of Prior-Day Volume Profile VA Breakout + Real Exchange Order Flow (Taker Buy/Sell Delta & CVD) across BTCUSDT, ETHUSDT, SOLUSDT (2020-2026) and Gold GC (2018-2026) enforcing quant_kit PIT Leakage Audit, Deflated Sharpe Ratio (n_trials=16), and VolTargetSizer.",
+  "markets": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "GC_GOLD"
+  ],
+  "strategies": [
+    "va_breakout_pure",
+    "va_breakout_orderflow",
+    "va_reversion_orderflow",
+    "orderflow_cvd_breakout"
+  ],
+  "is_oos_split": {
+    "crypto": "IS 2020-2023 / OOS 2024-2026",
+    "GC_GOLD": "IS 2018-2022 / OOS 2023-2026"
+  },
+  "go_gate": "PIT audit PASS + OOS net_r > 0 + Stress 2x > 0 + OOS DSR >= 0.95 (penalizing n_trials=16).",
+  "code": {
+    "phase18_orderflow.py": "4a39bcb9219eee40137eb64ce7769016301c8c0eed22905bc71ed29c7a818181",
+    "quant_kit.py": "06c89629c940689d3df35cf4040e61a7b6fcfc76fb547c1951f6255440c5fa64",
+    "market.py": "458d50fe81652fcf98cf1221143f89d2aec3e28e31357e5eda29b1d0fc895a4e",
+    "manifest.json": "69d0aa28b6540753f1f37056f2393633968c68cab7926fe5ef95d861a67540c9"
+  }
+}

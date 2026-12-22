@@ -23,6 +23,8 @@ Get-Content -LiteralPath .\AI_HANDOFF.md -Encoding UTF8 -Tail 20
 
 ## สถานะโครงการ ณ 22 ธันวาคม 2026
 
+- **Phase 18 (22 ธ.ค. 2026, Antigravity) · นำร่องสาย Futures / Order Flow (`VA Breakout + Real Delta/CVD + quant_kit`) — 0/16 ผ่าน DSR≥0.95 แต่พบหลักฐานสำคัญ 2 ข้อ** — [รายงาน](reports/phase18/RESULTS.md) · [phase18_orderflow.py](src/research/phase18_orderflow.py), [test_phase18.py](tests/test_phase18.py) · ผ่าน `quant_kit.audit_point_in_time` **100% ทั้ง 4 ตลาด** (`BTCUSDT`, `ETHUSDT`, `SOLUSDT` ใช้ real `taker_buy_vol` 7 ปี 2020–2026; `GC_GOLD` ใช้ H1 ทอง 2018–2026) · **ข้อค้นพบสำคัญ:** (1) การเติม Order Flow (`va_breakout_orderflow`) **ดีกว่า `va_breakout_pure` ครบทั้ง 4/4 ตลาดใน OOS** (`BTC -0.014→+0.024R`, `ETH +0.017→+0.033R`, `SOL -0.077→+0.013R`, `GC +0.100→+0.147R`) ขณะที่ `va_reversion_orderflow` ขาดทุนทุกตลาด 4/4; (2) **`GC_GOLD va_breakout_orderflow` ใกล้ผ่านที่สุด** (OOS 2023–2026 `842` ไม้: **`+0.147R`, Stress 2x `$50/contract` ยัง `+0.129R`, OOS Sharpe `+1.06`, DSR `0.791`** ที่ `n_trials=16`) เพราะค่าธรรมเนียม CME Futures ต่ำกว่า Crypto taker 15 เท่า (~0.8 bps vs 12 bps) · ยังไม่มีตัวใดผ่าน `DSR≥0.95` บนแท่ง H1 เปล่า ขั้นต่อไปหากจะลุย Futures จริงต้องใช้ข้อมูล CME MBO/L2 จริง (`GC`/`NQ`/`ES` จาก Databento/Sierra) · ผ่าน 122/122 tests + `ruff` ไม่แตะ EA/VETO
+
 - **Quant Kit สำหรับต่อยอด Futures / Order Flow (22 ธ.ค. 2026, Antigravity) · สกัด 3 ชั้นจาก Aurum v2 (`zero-was-here/tradingbot`) เป็นชุดเครื่องมือ Standalone พร้อมใช้** — [quant_kit.py](src/research/quant_kit.py) · [test_quant_kit.py](tests/test_quant_kit.py) · [Blueprint](reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md) · รวม (1) Point-in-Time `asof_join` + `audit_point_in_time` (ยืนยัน `phase13.signals` ผ่าน 100% ไม่รั่วอนาคต), (2) Deflated Sharpe (`DSR`) + `PSR` + `MinTRL` พร้อมเตือน excess kurtosis (ตรวจกับ Phase 13 OOS 2004–2017 ได้ `DSR=0.9874` และพอร์ต `XAUUSD+BTC+SOL` หลังลงโทษ 13 ตลาดได้ `DSR=0.9693`), และ (3) `VolTargetSizer` + `CME_PRESETS` (`GC`, `MGC`, `NQ`, `MNQ`, `ES`, `MES`, `XAUUSD`) พร้อม Drawdown De-Risking และ Rebalance Deadband · ผ่านครบ 120/120 unit tests + `ruff` ไม่แตะ EA/VETO
 
 ## สถานะโครงการ ณ 18 ธันวาคม 2026
@@ -782,3 +784,17 @@ EA ส่ง `account_state.json` ให้ Python และรับ `regime_si
 - งาน — สร้างชุดเครื่องมือ quant_kit แบบ Standalone (Point-in-Time Audit + Deflated Sharpe/MinTRL + Volatility Targeting สำหรับ CME Futures & Order Flow) ตามแนวคิด Aurum v2: src/research/quant_kit.py, tests/test_quant_kit.py, reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md และอัปเดต AI_HANDOFF.md + push ขึ้น GitHub ไม่แตะ EA/VETO
 - หลักฐาน — 120/120 unit tests และ ruff ผ่านครบ; audit_point_in_time ยืนยัน phase13.signals ไม่รั่วอนาคตและจับ negative controls ทั้ง shift(-1)/full-sample-z/centered ได้ครบ; sharpe_audit ยืนยัน Phase 13 OOS (2004-2017) DSR=0.9874 และพอร์ต XAUUSD+BTC+SOL (ลงโทษ 13 ตลาด) DSR=0.9693
 - ต่อไป — พร้อมคัดลอก src/research/quant_kit.py ไปใช้เป็นแกนวิจัยในโปรเจกต์ Futures / Order Flow ใหม่ได้ทันที
+
+
+### 2026-12-22 14:39:08+07:00 · Antigravity · START
+
+- งาน — Phase 18 ตามคำสั่งผู้ใช้: ทดสอบนำร่องสาย Futures / Order Flow (Prior-Day Volume Profile VA Breakout + Real Exchange Order Flow Delta/CVD) ร่วมกับ quant_kit.py (PIT Audit + DSR + VolTargetSizer) บนข้อมูลจริง (Binance Real Taker-Buy/Sell Order Flow BTCUSDT/ETHUSDT/SOLUSDT 2020-2026 + Gold M15 2018-2026) ใน src/research/phase18_orderflow.py, tests/test_phase18.py, reports/phase18/ แยกจาก EA/VETO
+- หลักฐาน — อ่าน AI_HANDOFF.md ล่าสุดถึง quant_kit DONE (120/120 tests) และอ่านบริบท GC Market Maker (VA Breakout) จาก wiki แล้ว
+- ต่อไป — ดึงข้อมูล H1 พร้อม real taker_buy_volume (Delta/CVD จริง) สำหรับ BTCUSDT/ETHUSDT/SOLUSDT และตรวจข้อมูล Gold M15 ในเครื่อง
+
+
+### 2026-12-22 14:44:37+07:00 · Antigravity · DONE
+
+- งาน — ส่งมอบ Phase 18 (นำร่องสาย Futures / Order Flow: Prior-Day VA Breakout + Real Exchange Delta/CVD + quant_kit PIT/DSR/VolTargetSizer): src/research/phase18_orderflow.py, tests/test_phase18.py, reports/phase18/{protocol.json,results.json,RESULTS.md} และอัปเดต AI_HANDOFF.md + push ขึ้น GitHub ไม่แตะ EA/VETO
+- หลักฐาน — 122/122 unit tests และ ruff ผ่าน; protocol sha 41c9b515...; PIT Audit ผ่าน 100% ทั้ง 4 ตลาด; va_breakout_orderflow ชนะ va_breakout_pure 4/4 ตลาดใน OOS; GC_GOLD va_breakout_orderflow ใกล้สุด (OOS 842 ไม้ +0.147R, Stress 2x +0.129R, Sharpe +1.06, DSR 0.791 ที่ N=16) ส่วน Crypto H1 โดน taker fee 12-18 bps กินจน DSR 0.05-0.08 และ va_reversion ตก 4/4 -> 0/16 ผ่าน DSR>=0.95 บนแท่ง H1
+- ต่อไป — หากจะไปต่อสาย Futures จริงให้ใช้ข้อมูล CME MBO/L2 จริง (GC/MGC/NQ/ES จาก Databento หรือ Sierra Chart) ที่ค่าคอม ~0.8 bps และตรวจด้วย quant_kit.py เหมือนเดิม
