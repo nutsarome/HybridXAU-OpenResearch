@@ -21,6 +21,10 @@ Get-Content -LiteralPath .\AI_HANDOFF.md -Encoding UTF8
 Get-Content -LiteralPath .\AI_HANDOFF.md -Encoding UTF8 -Tail 20
 ~~~
 
+## สถานะโครงการ ณ 22 ธันวาคม 2026
+
+- **Quant Kit สำหรับต่อยอด Futures / Order Flow (22 ธ.ค. 2026, Antigravity) · สกัด 3 ชั้นจาก Aurum v2 (`zero-was-here/tradingbot`) เป็นชุดเครื่องมือ Standalone พร้อมใช้** — [quant_kit.py](src/research/quant_kit.py) · [test_quant_kit.py](tests/test_quant_kit.py) · [Blueprint](reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md) · รวม (1) Point-in-Time `asof_join` + `audit_point_in_time` (ยืนยัน `phase13.signals` ผ่าน 100% ไม่รั่วอนาคต), (2) Deflated Sharpe (`DSR`) + `PSR` + `MinTRL` พร้อมเตือน excess kurtosis (ตรวจกับ Phase 13 OOS 2004–2017 ได้ `DSR=0.9874` และพอร์ต `XAUUSD+BTC+SOL` หลังลงโทษ 13 ตลาดได้ `DSR=0.9693`), และ (3) `VolTargetSizer` + `CME_PRESETS` (`GC`, `MGC`, `NQ`, `MNQ`, `ES`, `MES`, `XAUUSD`) พร้อม Drawdown De-Risking และ Rebalance Deadband · ผ่านครบ 120/120 unit tests + `ruff` ไม่แตะ EA/VETO
+
 ## สถานะโครงการ ณ 18 ธันวาคม 2026
 
 - **Phase 17 (18 ธ.ค. 2026, Antigravity) · ปิดงานวิจัยสาย MT5 + เผยแพร่ขึ้น GitHub แล้ว: ทดสอบ Daily Equity Lock Guard ทีละแท่ง H4 + สร้าง EA `Phase17Portfolio.mq5`** — [GitHub Repo](https://github.com/nutsarome/HybridXAU-OpenResearch) · [รายงานวิจัย](reports/phase17/RESULTS.md) · [รายงาน MT5](reports/phase17_mt5/RESULTS.md) · [Phase17Portfolio.mq5](mql5/Experts/Phase17Portfolio/Phase17Portfolio.mq5) · [phase17.py](src/research/phase17.py), [test_phase17.py](tests/test_phase17.py) · คอมไพล์ `Phase17Portfolio.mq5` ผ่าน `0 errors 0 warnings` และติดตั้ง `.ex5` ใน MT5 พร้อมทดสอบจริงบน MT5 Strategy Tester (`XAUUSD`, `2023–2026`, `MetaQuotes-Demo`): Risk `0.50%` Lock `-3.5%` = 107 ไม้ **+24,773.74 USD (+24.77%, PF 2.15, Sharpe 2.28, Max Equity DD 4.90%, lock=0)**; Risk `1.00%` Lock `-3.5%` = 107 ไม้ **+58,856.28 USD (+58.86%, PF 2.22, Sharpe 2.38, Max Equity DD 9.56%, `daily_lock_exits=1` ยืนยันทำงานจริงใน MT5)** · ผลวิจัย state-machine H4: Guard ลด Daily DD Fail เหลือ `0.0%` โดยไม่ทำลาย edge แต่ไม่ผ่านเป้า FTMO พร้อมกัน (`≥90% ใน ≤9.5 เดือน` = 0/16) จึงสรุปเก็บ **`XAUUSD + BTC + SOL` @ 0.50%** เป็นแผน **พอร์ตส่วนตัว** · อัปเดต [README.md](README.md), ตรวจ privacy/secret แล้วสะอาด และอัปโหลดขึ้น GitHub Public Repo (`https://github.com/nutsarome/HybridXAU-OpenResearch`) เรียบร้อย · ไม่แตะ `HybridXAU`/VETO
@@ -722,3 +726,59 @@ EA ส่ง `account_state.json` ให้ Python และรับ `regime_si
 - งาน — สร้าง Public GitHub Repo https://github.com/nutsarome/HybridXAU-OpenResearch และ push งานวิจัย Phases 1-17 + EA Phase17Portfolio.mq5 + Phase13Tester.mq5 + รายงาน MT5 ขึ้น branch main เรียบร้อย พร้อมปิดงานวิจัยสาย MT5
 - หลักฐาน — gh repo create & push สำเร็จ (branch main -> origin/main); privacy scan สะอาด; 116/116 unit tests และ ruff ผ่าน; MT5 Strategy Tester ยืนยัน Phase17Portfolio.ex5 ทำงานจริง
 - ต่อไป — งานสาย MT5 ปิดสมบูรณ์และเผยแพร่บน GitHub แล้ว
+
+
+### 2026-12-22 12:25:34+07:00 · Codex · START
+
+- งาน — ประเมิน 8 GitHub repos แก้เฉพาะ AI_HANDOFF.md
+- หลักฐาน — อ่านบันทึกล่าสุดแล้ว
+- ต่อไป — เทียบกับงานวิจัย
+
+
+### 2026-12-22 12:26:03+07:00 · Codex · UPDATE
+
+- งาน — เทียบ README.md กับ GitHub และเอกสาร OpenClaw
+- หลักฐาน — เหมาะกับรายงานตามเวลาเมื่อมีงานซ้ำ
+- ต่อไป — สรุปคำแนะนำ
+
+
+### 2026-12-22 12:26:04+07:00 · Codex · DONE
+
+- งาน — แนะนำรายการอ้างอิงและทางเลือก automation
+- หลักฐาน — ตรวจ README และเอกสารต้นทาง ไม่มีการติดตั้งหรือเปลี่ยนระบบเทรด
+- ต่อไป — ไม่มีงานค้าง
+
+
+### 2026-12-22 12:26:33+07:00 · Codex · START
+
+- งาน — เลือกติดตั้งเฉพาะเครื่องมือจำเป็นจาก 8 รายการ
+- หลักฐาน — ตรวจบันทึกล่าสุด
+- ต่อไป — ตรวจเครื่องมือเดิม
+
+
+### 2026-12-22 12:26:59+07:00 · Codex · UPDATE
+
+- งาน — ไม่พบ pyproject.toml จึงตรวจ requirements.txt และ requirements-export.txt
+- หลักฐาน — เวอร์ชันที่ปักหมุดตรงและ pip check ผ่าน มี schtasks.exe
+- ต่อไป — ไม่มีรายการจำเป็นเพิ่ม
+
+
+### 2026-12-22 12:27:00+07:00 · Codex · DONE
+
+- งาน — ไม่ติดตั้งเพิ่มจาก 8 รายการตามเกณฑ์จำเป็นเท่านั้น
+- หลักฐาน — ตรวจ .venv และ src แล้ว ไม่เปลี่ยนระบบ
+- ต่อไป — ไม่มีงานค้าง
+
+
+### 2026-12-22 12:37:37+07:00 · Antigravity · START
+
+- งาน — สกัดและสร้างชุดเครื่องมือ quant_kit (Volatility Targeting + Deflated Sharpe Ratio / PBO + Point-in-Time Leakage Audit) โดยศึกษาแนวคิดจาก zero-was-here/tradingbot (Aurum v2) สำหรับต่อยอดงานวิจัยสาย Futures / Order Flow ในอนาคต ใน src/research/quant_kit.py, tests/test_quant_kit.py, reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md แยกจาก EA/VETO
+- หลักฐาน — อ่าน AI_HANDOFF.md ล่าสุดถึง Phase 17 + GitHub upload DONE แล้ว
+- ต่อไป — ตรวจโครงสร้างโค้ดส่วน Volatility Targeting, DSR และ Point-in-time Audit ใน zero-was-here/tradingbot
+
+
+### 2026-12-22 12:41:30+07:00 · Antigravity · DONE
+
+- งาน — สร้างชุดเครื่องมือ quant_kit แบบ Standalone (Point-in-Time Audit + Deflated Sharpe/MinTRL + Volatility Targeting สำหรับ CME Futures & Order Flow) ตามแนวคิด Aurum v2: src/research/quant_kit.py, tests/test_quant_kit.py, reports/quant_kit/FUTURES_ORDERFLOW_BLUEPRINT.md และอัปเดต AI_HANDOFF.md + push ขึ้น GitHub ไม่แตะ EA/VETO
+- หลักฐาน — 120/120 unit tests และ ruff ผ่านครบ; audit_point_in_time ยืนยัน phase13.signals ไม่รั่วอนาคตและจับ negative controls ทั้ง shift(-1)/full-sample-z/centered ได้ครบ; sharpe_audit ยืนยัน Phase 13 OOS (2004-2017) DSR=0.9874 และพอร์ต XAUUSD+BTC+SOL (ลงโทษ 13 ตลาด) DSR=0.9693
+- ต่อไป — พร้อมคัดลอก src/research/quant_kit.py ไปใช้เป็นแกนวิจัยในโปรเจกต์ Futures / Order Flow ใหม่ได้ทันที
